@@ -130,6 +130,8 @@ h3{font-size:clamp(25px,2.6vw,32px);font-weight:700;margin-top:1.2em}
 
 .okuma{display:grid;grid-template-columns:0 minmax(0,1fr);gap:0;max-width:1500px;margin:0 auto;transition:grid-template-columns .25s ease,gap .25s}
 .okuma.panelli{grid-template-columns:minmax(340px,440px) minmax(0,1fr);gap:22px}
+.okuma>.panel{grid-column:1;grid-row:1}
+.okuma>.metin-kagit{grid-column:2;grid-row:1}
 .metin-kagit{background:var(--par);border-radius:18px;padding:clamp(22px,4vw,64px) clamp(20px,5vw,80px);box-shadow:0 0 0 6px rgba(217,180,101,.25),0 18px 40px rgba(0,0,0,.35);
   background-image:radial-gradient(ellipse at top,rgba(255,255,255,.6),transparent 60%),radial-gradient(ellipse at bottom left,rgba(185,145,70,.14),transparent 55%);position:relative}
 .metin-kagit header{text-align:center;margin-bottom:22px}
@@ -244,6 +246,7 @@ h3{font-size:clamp(25px,2.6vw,32px);font-weight:700;margin-top:1.2em}
   .iki{grid-template-columns:minmax(0,1fr)}
   .portre{max-width:320px;margin:0 auto}
   .okuma,.okuma.panelli{grid-template-columns:minmax(0,1fr);gap:0}
+  .okuma>.metin-kagit{grid-column:1}
   .panel{position:fixed;display:block;left:0;right:0;bottom:0;top:auto;max-height:78vh;border-radius:20px 20px 0 0;border-width:3px 0 0;z-index:60;
     transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
   .okuma.panelli .panel{transform:none;visibility:visible}
