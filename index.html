@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huzur – Etkileşimli Okuma</title>
+<meta name="claude:search" content="Ahmet Hamdi Tanpınar'ın Huzur romanından seçilmiş bir bölüm için etkileşimli dijital okuma uygulaması. Öğrenci renkli kelimelere dokunur, solda kelimenin anlamı, metindeki kullanımı, tarihî ve kültürel arka planı ile görseli açılır. Lacivert ve parşömen tonlarında, yazar ve dönem sayfaları olan bir edebiyat eğitim sitesi.">
+<meta name="description" content="Ahmet Hamdi Tanpınar – Huzur: 9. sınıf öğrencileri için etkileşimli, bütüncül anlamaya dayalı dijital okuma uygulaması.">
+<meta name="theme-color" content="#0e2747">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-gorunum="giris">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="kitap" viewBox="0 0 120 90"><path d="M60 18C46 8 24 6 6 10v66c18-4 40-2 54 8 14-10 36-12 54-8V10C96 6 74 8 60 18z" fill="#f7eedb"/><path d="M60 18v66" stroke="#0e2747" stroke-width="3"/><path d="M70 30c10-5 24-6 34-4M70 42c10-5 24-6 34-4M70 54c10-5 24-6 34-4M16 26c10-2 24-1 34 4M16 38c10-2 24-1 34 4M16 50c10-2 24-1 34 4" stroke="#0e2747" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 64c8-6 16-8 22-6" stroke="#b88a2e" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="susleme" viewBox="0 0 200 14"><path d="M0 7h80M120 7h80" stroke="currentColor" stroke-width="1.5"/><path d="M100 1l7 6-7 6-7-6z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="84" cy="7" r="2" fill="currentColor"/><circle cx="116" cy="7" r="2" fill="currentColor"/></symbol>
+  <symbol id="i-ev" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></symbol>
+  <symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" fill="currentColor"/></symbol>
+  <symbol id="i-donem" viewBox="0 0 24 24"><path d="M12 2l10 5H2zM4 9h3v9H4zm6.5 0h3v9h-3zM17 9h3v9h-3zM2 20h20v2H2z" fill="currentColor"/></symbol>
+  <symbol id="i-oku" viewBox="0 0 24 24"><path d="M12 6C9.5 4 6 3.5 2 4.2v14c4-.7 7.5-.2 10 1.8 2.5-2 6-2.5 10-1.8v-14C18 3.5 14.5 4 12 6zm-1 11.4C9 16.3 6.6 16 4 16.2V6c2.6-.2 5 .3 7 1.6zm9-1.2c-2.6-.2-5 .1-7 1.2V7.6c2-1.3 4.4-1.8 7-1.6z" fill="currentColor"/></symbol>
+  <symbol id="i-dokun" viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4.5c0 3.6-2.4 6.5-6 6.5-2.6 0-4.1-1.2-5.4-3.2L4.2 15a1.5 1.5 0 0 1 2.4-1.8L9 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- Masaüstü / akıllı tahta yan menüsü -->
+<aside class="yan" aria-label="Ana menü">
+  <a class="marka" href="#giris"><svg><use href="#kitap"/></svg><b>YENİ NESİL OKUMA</b><span>Keşfet - Anla - Öğren</span></a>
+  <svg class="sus"><use href="#susleme"/></svg>
+  <nav class="menu">
+    <a href="#giris"><svg><use href="#i-ev"/></svg>Ana Sayfa</a>
+    <a href="#yazar"><svg><use href="#i-kisi"/></svg>Yazar Hakkında</a>
+    <a href="#donem"><svg><use href="#i-donem"/></svg>Dönem ve Eser</a>
+    <a href="#okuma"><svg><use href="#i-oku"/></svg>Etkileşimli Okuma</a>
+  </nav>
+  <svg class="sus"><use href="#susleme"/></svg>
+  <p class="alt">TÜBİTAK 2204-A Araştırma Projesi<br>“Yeni Nesil Dijital Okuma: Etkileşimli Metinlerle Bütüncül Anlama”</p>
+</aside>
+
+<!-- Telefon üst çubuğu -->
+<header class="ust">
+  <a class="marka" href="#giris"><svg><use href="#kitap"/></svg><b>Huzur</b></a>
+  <nav aria-label="Sayfalar">
+    <a href="#yazar">Yazar</a><a href="#donem">Eser</a><a href="#okuma">Okuma</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ 1. ANA SAYFA ============ -->
+<section class="sayfa" id="s-giris" aria-label="Ana sayfa">
+  <div class="kapak">
+    <svg class="sahne" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1c38"/><stop offset=".45" stop-color="#243a66"/><stop offset=".78" stop-color="#b9805a"/><stop offset="1" stop-color="#f1c27e"/></linearGradient>
+        <linearGradient id="deniz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6c8f"/><stop offset=".25" stop-color="#22385f"/><stop offset="1" stop-color="#081830"/></linearGradient>
+        <radialGradient id="isik" cx=".5" cy="0" r=".6"><stop offset="0" stop-color="#f6cf8a" stop-opacity=".75"/><stop offset="1" stop-color="#f6cf8a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1600" height="560" fill="url(#gok)"/>
+      <g fill="#fbe9c4" opacity=".8"><circle cx="210" cy="90" r="1.6"/><circle cx="420" cy="150" r="1.2"/><circle cx="640" cy="70" r="1.4"/><circle cx="900" cy="120" r="1.1"/><circle cx="1080" cy="60" r="1.5"/><circle cx="1430" cy="110" r="1.3"/><circle cx="1520" cy="230" r="1"/><circle cx="330" cy="250" r="1"/></g>
+      <path d="M1262 128a52 52 0 1 0 38 88 44 44 0 1 1-38-88z" fill="#f7e6bd"/>
+      <!-- karşı kıyı: Rumeli tepeleri, hisar, cami -->
+      <path d="M0 470C120 430 210 448 320 420s190-10 290 12 160 10 250 0 170-36 260-22 160 30 260 24 140-20 220-6v132H0z" fill="#2d3e63"/>
+      <g fill="#24345a">
+        <rect x="250" y="392" width="34" height="62"/><path d="M246 394l21-30 21 30z"/>
+        <rect x="318" y="404" width="26" height="46"/><path d="M314 406l17-24 17 24z"/>
+        <rect x="200" y="420" width="170" height="30"/>
+        <path d="M1090 440a46 40 0 0 1 92 0z"/><rect x="1086" y="438" width="100" height="22"/>
+        <rect x="1070" y="372" width="7" height="80"/><path d="M1069 374l4.5-20 4.5 20z"/>
+        <rect x="1196" y="372" width="7" height="80"/><path d="M1195 374l4.5-20 4.5 20z"/>
+      </g>
+      <g fill="#33466e" opacity=".9"><ellipse cx="520" cy="430" rx="9" ry="30"/><ellipse cx="545" cy="436" rx="7" ry="24"/><ellipse cx="1400" cy="430" rx="9" ry="30"/><ellipse cx="1422" cy="438" rx="7" ry="22"/></g>
+      <!-- deniz -->
+      <rect y="556" width="1600" height="344" fill="url(#deniz)"/>
+      <rect x="500" y="556" width="600" height="300" fill="url(#isik)"/>
+      <g stroke="#f3cf91" stroke-linecap="round" opacity=".7">
+        <path d="M700 590h200" stroke-width="3"/><path d="M640 622h320" stroke-width="2.5"/><path d="M720 652h170" stroke-width="2"/><path d="M600 690h240" stroke-width="2"/><path d="M880 700h120" stroke-width="2"/><path d="M680 740h220" stroke-width="1.6" opacity=".6"/>
+        <path d="M1240 610h40M1230 640h70M1250 670h30" stroke="#f7e6bd" stroke-width="2"/>
+      </g>
+      <!-- vapur -->
+      <g transform="translate(1010 570)">
+        <path d="M0 22h210l-18 22H14z" fill="#0b1a33"/><rect x="34" y="6" width="132" height="16" fill="#e9dcc0"/><rect x="58" y="-6" width="86" height="12" fill="#d8c8a6"/>
+        <rect x="92" y="-30" width="14" height="26" fill="#0b1a33"/><rect x="92" y="-30" width="14" height="6" fill="#b3263a"/>
+        <g fill="#f3cf91"><rect x="44" y="11" width="8" height="6"/><rect x="62" y="11" width="8" height="6"/><rect x="80" y="11" width="8" height="6"/><rect x="116" y="11" width="8" height="6"/><rect x="134" y="11" width="8" height="6"/><rect x="152" y="11" width="8" height="6"/></g>
+        <path d="M99-34c-10-16 10-22 0-40s14-22 6-40" stroke="#c9c2b8" stroke-width="10" fill="none" opacity=".25" stroke-linecap="round"/>
+      </g>
+      <!-- bu kıyı: yalılar ve serviler -->
+      <path d="M0 760c80-14 200-18 330-12s250 30 330 58v94H0z" fill="#081328"/>
+      <g fill="#0a1830">
+        <rect x="30" y="690" width="150" height="82"/><path d="M20 692l90-36 90 36z"/>
+        <rect x="200" y="706" width="120" height="70"/><path d="M192 708l68-28 68 28z"/>
+        <rect x="340" y="720" width="110" height="64"/><path d="M332 722l63-24 63 24z"/>
+        <ellipse cx="480" cy="730" rx="12" ry="64"/><ellipse cx="505" cy="744" rx="9" ry="50"/><ellipse cx="186" cy="690" rx="10" ry="56"/>
+      </g>
+      <g fill="#f3cf91">
+        <rect x="48" y="712" width="12" height="18"/><rect x="74" y="712" width="12" height="18"/><rect x="100" y="712" width="12" height="18"/><rect x="126" y="712" width="12" height="18"/><rect x="152" y="712" width="12" height="18" opacity=".4"/>
+        <rect x="216" y="726" width="10" height="16" opacity=".5"/><rect x="240" y="726" width="10" height="16"/><rect x="290" y="726" width="10" height="16"/>
+        <rect x="360" y="738" width="10" height="15"/><rect x="408" y="738" width="10" height="15" opacity=".6"/>
+      </g>
+      <g stroke="#f3cf91" stroke-width="2" opacity=".35"><path d="M50 790v40M76 794v30M128 792v44M244 800v34M364 806v30"/></g>
+    </svg>
+    <div class="ic">
+      <div class="ust-yazi">YENİ NESİL OKUMA · Etkileşimli Roman Okuma</div>
+      <h1>Huzur</h1>
+      <p class="yazar">Ahmet Hamdi Tanpınar</p>
+      <p class="slogan">Keşfet - Anla - Öğren</p>
+      <div class="dugmeler">
+        <a class="dugme" href="#okuma">Okumaya Başla</a>
+        <a class="dugme ikincil" href="#yazar">Yazarı Tanı</a>
+        <a class="dugme ikincil" href="#donem">Dönem ve Eser</a>
+      </div>
+    </div>
+    <p class="dize">“Ne içindeyim zamanın, / Ne de büsbütün dışında”<small>Ahmet Hamdi Tanpınar · mezar taşındaki dizeler</small></p>
+  </div>
+</section>
+
+<!-- ============ 2. YAZAR ============ -->
+<section class="sayfa" id="s-yazar" aria-label="Yazar hakkında">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Ahmet Hamdi Tanpınar</h2>
+      <p>(1901–1962) · Şair, romancı, hikâyeci, deneme yazarı ve edebiyat tarihçisi</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+    <div class="iki">
+      <div>
+        <div class="portre" id="portre"><span class="monogram">AHT</span></div>
+        <p class="figalt" id="portre-alt">Ahmet Hamdi Tanpınar</p>
+        <div class="dize-kutu">“Ne içindeyim zamanın,<br>Ne de büsbütün dışında;<br>Yekpare, geniş bir anın<br>Parçalanmaz akışında.”<small>“Ne İçindeyim Zamanın” şiirinden. İlk iki dize, Rumelihisarı’ndaki mezar taşında yazılıdır.</small></div>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Hayatı</h3>
+        <ul class="zaman">
+          <li><b>1901</b>23 Haziran’da İstanbul’da doğdu. Babası Hüseyin Fikri Efendi bir kadıydı (hâkim).</li>
+          <li><b>Çocukluk</b>Babasının görevi nedeniyle Sinop, Siirt, Musul, Kerkük ve Antalya gibi pek çok şehirde yaşadı. Annesini 1915’te, çocuk yaşta kaybetti. Bu yer değiştirmeler onun “şehir” ve “hatıra” duygusunu besledi.</li>
+          <li><b>1923</b>İstanbul Darülfünunu Edebiyat Fakültesi’nden mezun oldu. Burada hocası <b>Yahya Kemal</b>’den derinden etkilendi.</li>
+          <li><b>1923–1939</b>Erzurum, Konya, Ankara ve İstanbul’da edebiyat öğretmenliği yaptı; sanat tarihi ve estetik dersleri verdi.</li>
+          <li><b>1939</b>İstanbul Üniversitesi’nde Yeni Türk Edebiyatı profesörü oldu.</li>
+          <li><b>1942–1946</b>Maraş milletvekili olarak Meclis’te bulundu.</li>
+          <li><b>1949</b><i>Huzur</i> kitap olarak yayımlandı.</li>
+          <li><b>1962</b>24 Ocak’ta İstanbul’da öldü. Rumelihisarı’ndaki Aşiyan Mezarlığı’na, Boğaz’a bakan bir yamaca gömüldü.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Edebî kişiliği</h3>
+    <p>Tanpınar, Türk edebiyatında Doğu ile Batı’yı, gelenek ile moderni bir arada düşünen en önemli yazarlardan biridir. Fransız şair Paul Valéry ve Baudelaire’i, filozof Henri Bergson’u ve romancı Marcel Proust’u okumuş; aynı zamanda Divan şiirini, eski musikiyi ve İstanbul kültürünü derinden sevmiştir. Eserlerinde şu kavramlar sürekli karşımıza çıkar:</p>
+    <div class="kavramlar">
+      <div class="kavram"><h4>Zaman</h4><p>Geçmiş, şimdi ve gelecek iç içe geçer. Hatıralar insanın içinde yaşamaya devam eder.</p></div>
+      <div class="kavram"><h4>Rüya ve iç dünya</h4><p>Karakterlerin düşünceleri, hayalleri ve rüyaları olaylardan daha geniş yer tutar.</p></div>
+      <div class="kavram"><h4>Musiki</h4><p>Itrî’den Dede Efendi’ye klasik Türk musikisi, bir medeniyetin ruhunu anlatan sanat olarak görülür.</p></div>
+      <div class="kavram"><h4>Değişerek devam</h4><p>Ne geçmişe dönmek ne de onu atmak: Geleneği yeni bir hayatın içinde sürdürmek.</p></div>
+      <div class="kavram"><h4>Şiirli dil</h4><p>Düzyazısı bile imgelerle, renklerle ve seslerle doludur; cümleleri ritmik ve uzun soluklu olabilir.</p></div>
+    </div>
+
+    <h3>Başlıca eserleri</h3>
+    <div class="eserler">
+      <div><h4>Roman</h4><ul><li><i>Huzur</i> (1949)</li><li><i>Saatleri Ayarlama Enstitüsü</i> (1961)</li><li><i>Sahnenin Dışındakiler</i></li><li><i>Mahur Beste</i></li><li><i>Aydaki Kadın</i> (yarım kaldı)</li></ul></div>
+      <div><h4>Şiir ve hikâye</h4><ul><li><i>Şiirler</i> (1961)</li><li><i>Abdullah Efendi’nin Rüyaları</i> (1943)</li><li><i>Yaz Yağmuru</i> (1955)</li></ul></div>
+      <div><h4>Deneme ve inceleme</h4><ul><li><i>Beş Şehir</i> (1946)</li><li><i>XIX. Asır Türk Edebiyatı Tarihi</i></li><li><i>Yaşadığım Gibi</i></li><li><i>Edebiyat Üzerine Makaleler</i></li></ul></div>
+    </div>
+    <div class="devam"><a class="dugme" href="#donem">Dönem ve Eser →</a><a class="dugme ikincil" href="#okuma">Okumaya geç</a></div>
+  </article>
+  <p class="altbilgi">Kaynaklar: TDV İslâm Ansiklopedisi, “Tanpınar, Ahmet Hamdi”; Kültür ve Turizm Bakanlığı yazar biyografileri; Dergâh Yayınları Tanpınar külliyatı.</p>
+ </div>
+</section>
+
+<!-- ============ 3. DÖNEM VE ESER ============ -->
+<section class="sayfa" id="s-donem" aria-label="Dönem ve eser bilgisi">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Huzur: Dönem ve Eser</h2>
+      <p>İkinci Dünya Savaşı’nın arifesinde İstanbul’da bir aşk, bir kuşak ve iki medeniyet arasında kalmış bir ruh</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+    <div class="kunye">
+      <div><b>1948</b><span>Cumhuriyet gazetesinde tefrika edildi.</span></div>
+      <div><b>1949</b><span>Kitap olarak yayımlandı (Remzi Kitabevi).</span></div>
+      <div><b>1939</b><span>Romanın şimdiki zamanı: savaşın başlamasından hemen önceki günler.</span></div>
+      <div><b>İstanbul</b><span>Boğaziçi, eski semtler, vapurlar ve mehtap.</span></div>
+    </div>
+
+    <h3>Romanın yapısı: Dört bölüm</h3>
+    <p>Roman, her biri bir karakterin adını taşıyan dört bölümden oluşur. Birinci ve dördüncü bölüm 1939 yazının son günlerinde, tek bir gün içinde geçer; ikinci ve üçüncü bölümde geriye dönülerek Mümtaz ile Nuran’ın aşkı anlatılır.</p>
+    <div class="bolumler">
+      <div><small>I. bölüm</small><h4>İhsan</h4><p>Mümtaz’ın amcasının oğlu ve hocası İhsan hastadır. Mümtaz, savaş haberleri arasında yalnız ve endişelidir.</p></div>
+      <div class="secili"><small>II. bölüm</small><h4>Nuran</h4><p>Mümtaz ile Nuran’ın tanışması, Boğaz’da geçen aşkları ve ortak musiki zevkleri anlatılır.</p><span class="etiket">Seçilen bölüm bu dünyadan</span></div>
+      <div><small>III. bölüm</small><h4>Suad</h4><p>Hasta ve karamsar Suad’ın ortaya çıkışıyla aşkın huzuru bozulmaya başlar.</p></div>
+      <div><small>IV. bölüm</small><h4>Mümtaz</h4><p>Yeniden 1939’a dönülür. Mümtaz’ın iç dünyası, kaygıları ve hesaplaşmaları öne çıkar.</p></div>
+    </div>
+
+    <div class="iki" style="margin-top:10px">
+      <div>
+        <h3>Başlıca kişiler</h3>
+        <ul class="liste">
+          <li><b>Mümtaz:</b> Genç bir edebiyat araştırmacısı. Çocukken anne ve babasını kaybetmiş, İhsan’ın yanında büyümüştür.</li>
+          <li><b>Nuran:</b> Eski bir İstanbul ailesinden, musikiye yakın, zarif ve bağımsız bir kadın. Mümtaz’ın büyük aşkı.</li>
+          <li><b>İhsan:</b> Mümtaz’ın ağabeyi gibi olan aydın; tarih ve kültür üzerine düşünür.</li>
+          <li><b>Suad:</b> Hayata karşı kuşkulu ve karamsar bir aydın.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Temalar ve anlatım</h3>
+        <ul class="liste">
+          <li><b>Aşk ve özgürlük:</b> Sevgi, karşıdakinin bağımsızlığını yok etmeden yaşanabilir mi?</li>
+          <li><b>Doğu–Batı sentezi:</b> Debussy ve Wagner’i seven, Mahur Beste’yi yaşayan bir kuşak.</li>
+          <li><b>Zaman ve hatıra:</b> Geçmiş, bugünün içinde yaşar; geriye dönüşler sık kullanılır.</li>
+          <li><b>İstanbul ve musiki:</b> Şehir ve musiki, karakterler kadar önemlidir.</li>
+          <li><b>Anlatım:</b> İç monolog, bilinç akışı, geriye dönüş; şiirli ve imgeli bir dil.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Dönemin edebî ortamı</h3>
+    <p>Huzur, Cumhuriyet döneminin ilk yarısında, 1940’ların sonunda yazıldı. Bu yıllarda roman ve hikâyede köy hayatını, toplumsal sorunları ve sınıf meselelerini anlatan <b>toplumcu gerçekçi</b> eserler güçlüydü. Tanpınar ise bireyin iç dünyasına, zamana, sanata ve kültürel kimliğe yöneldi. Bu yüzden Huzur ilk yayımlandığında az ilgi gördü; sonraki kuşaklar tarafından yeniden keşfedilerek <b>Türk romanının en önemli eserlerinden biri</b> kabul edildi. Roman, Türkçede “psikolojik roman” ve “modernist roman” denince akla gelen ilk örneklerdendir.</p>
+    <h3>Seçilen bölüm hakkında</h3>
+    <p>Okuyacağınız bölüm, Mümtaz ile Nuran’ın aşkının anlatıldığı dünyadan alınmış parçalardan oluşur; parçalar arasındaki geçiş <b>*</b> işaretiyle gösterilmiştir. İlk parçada Nuran’ın sevgi anlayışı, sonrakilerde ise bir fotoğraf üzerine yapılan konuşma, Kandilli’ye birlikte yapılan ilk yolculuk ve Debussy plakları için yapılan davet yer alır.</p>
+    <div class="devam"><a class="dugme" href="#okuma">Etkileşimli okumaya başla →</a><a class="dugme ikincil" href="#yazar">← Yazar</a></div>
+  </article>
+  <p class="altbilgi">Kaynaklar: A. H. Tanpınar, <i>Huzur</i> (Dergâh Yayınları); TDV İslâm Ansiklopedisi, “Tanpınar, Ahmet Hamdi”; Berna Moran, <i>Türk Romanına Eleştirel Bir Bakış</i> I.</p>
+ </div>
+</section>
+
+<!-- ============ 4. ETKİLEŞİMLİ OKUMA ============ -->
+<section class="sayfa" id="s-okuma" aria-label="Etkileşimli okuma">
+ <div class="zemin">
+  <div class="okuma-ust">
+    <h2>Huzur <small>Ahmet Hamdi Tanpınar · Seçilen bölüm</small></h2>
+    <div class="araclar">
+      <div class="ilerleme" aria-live="polite"><span>Keşfedilen: <b id="sayac">0</b>/17</span><span class="cubuk"><i id="cubuk"></i></span></div>
+      <button class="arac" id="kucult" aria-label="Yazıyı küçült">A−</button>
+      <button class="arac" id="buyut" aria-label="Yazıyı büyüt">A+</button>
+      <button class="arac" id="tamekran" aria-label="Tam ekran">⛶</button>
+    </div>
+  </div>
+  <div class="anahtar" aria-label="Renk anahtarı">
+    <span><i style="background:var(--kirmizi)"></i>Kavram ve kelime</span>
+    <span><i style="background:var(--mavi)"></i>Tarih</span>
+    <span><i style="background:var(--yesil)"></i><i style="background:var(--yesilkoyu)"></i>Mekân</span>
+    <span><i style="background:var(--mor)"></i>Edebiyat</span>
+    <span><i style="background:var(--altinr)"></i>Müzik</span>
+    <span><i style="background:var(--bordo)"></i><i style="background:var(--kahve)"></i>Eski kelime</span>
+  </div>
+  <p class="tebrik" id="tebrik">Tebrikler! 17 ifadenin tamamını keşfettiniz. Şimdi aşağıdaki “Bütüncül anlama” sorularıyla metni bir bütün olarak düşünün.</p>
+
+  <div class="okuma" id="okuma">
+    <aside class="panel" id="panel" aria-label="Açıklama paneli" aria-live="polite" tabindex="-1"></aside>
+    <div class="perde" id="perde"></div>
+    <article class="metin-kagit">
+      <header><h3>Huzur</h3><p>Seçilen bölüm · Renkli ifadelere dokunun</p><svg class="ss"><use href="#susleme"/></svg></header>
+      <p class="ipucu"><svg><use href="#i-dokun"/></svg><span>Renkli ve altı noktalı ifadelere dokunun ya da tıklayın. Açıklama, görsel ve düşünme sorusu <b>solda</b> (telefonda <b>alttan</b>) açılır. Okuduğunuz ifadelerin yanında küçük bir nokta belirir.</span></p>
+      <div class="roman" id="roman">
+<p>Hiçbir meselede Nuran, Mümtaz’ın hayatını <span class="w" data-id="tasarruf"><span class="r">tasarrufa</span></span> kalkmamıştı. Sevginin insan hürriyetine bir <span class="w" data-id="tecavuz"><span class="r">tecavüz</span></span> olmamasını istiyordu. Mümtaz, ömrünü ve hayatını ona hediye ettikçe, o tıpkı <span class="w" data-id="abbasi"><span class="r">eski ve cömert Abbasi halifeleri</span></span> gibi hepsini birden kabul ediyor, sonra yine ona iade ediyordu. “Benimdir, fakat sende kalsın…” Hâlbuki bu <span class="w" data-id="istigna"><span class="r">latif istiğnanın</span></span> sahibi hiç bahsetmeden sözünü bile açmadan bütün ömrünü, günleri gibi Mümtaz’a vermişti. Fakat Mümtaz bu cömertliğin yanı başında, hiçbir kuvvetin, hatta aşkın bile zorlayamayacağı bir iç kalenin, bir <span class="w" data-id="istiklal"><span class="r">istiklal</span> fikrinin</span> hiç olmazsa kendisine sadık kalma, kendi kendisini yalancı çıkarmama arzusunun bulunduğunu seziyordu.</p>
+<p class="yildiz">*</p>
+<p>Onu çektirdiğim zaman babam hala yaşıyordu. Fakat <span class="w" data-id="bogaz"><span class="r">Boğaz</span>’da</span> değildik. <span class="w" data-id="libade"><span class="r">Libade</span>'de</span> oturuyorduk. Bilmem, <span class="w" data-id="camlica"><span class="r">Çamlıca</span>'yı</span> tanır mısınız?</p>
+<p>Fakat Mümtaz düşüncesini fotoğraftan ayıramıyordu:</p>
+<p class="konusma">- Tuhaf bir resimdi; eski minyatürlere benziyordunuz... Elbise hiç de aynı olmamakla beraber, mesela, <span class="w" data-id="nevai"><span class="r">Ali Şir Nevai</span>'ye</span> şarap kadehini sunan gence... Gülerek ilave etti: O oturuşu nereden buldunuz?..</p>
+<p class="konusma">- Dedim ya, ecdat mirası... <span class="w" data-id="uzviyet"><span class="r">Uzviyetimde</span></span> var. Onlarla doğmuşum.  Biraz sonra o günün üçüncü mühim hadisesi oldu. <span class="w" data-id="kandilli"><span class="r">Kandilli</span>'ye</span> beraber çıktılar. Sanki her zaman böyle oluyormuş gibi iskelenin tahta döşemesi üzerinde beraberce yürüdüler, Mümtaz kapıdaki memura ikisinin biletini birden verdi ve adam hiç şaşırmadan aldı. <span class="w" data-id="iskele"><span class="r">İskele meydanından</span></span> beraberce geçtiler: Yokuş yukarı yürümeğe başladılar. Birbirlerinin varlığına sarılmış yürüyorlardı. Biraz sonra genç kadının ayağı bir taşa takıldı; Mümtaz koluna girdi. Solda bir sokağa saptılar. Sonra küçük bir yokuş daha çıktılar. Acaba yüzümden herkes ne yaptığımı okuyor mu?- diye düşündü. Ağlayacak gibiydi. Çocukluk ve genç kızlık yıllarında yapmadığı bir şeyi yapıyordu.</p>
+<p class="konusma">- Dönsem mi?- diye gişenin önünde dolaştı. Fakat aşk bilinmeyenin sihriyle onu davet ediyordu.- Yeni <span class="w" data-id="debussy"><span class="r">Debussy'</span>ler</span> aldım. <span class="w" data-id="behemehal"><span class="r">Behemehal</span></span> gelin...</p>
+<p class="konusma">- Telefonda böyle söylemişti. Debussy'yi <span class="w" data-id="wagner"><span class="r">Wagner</span>'i</span> sevmek ve <span class="w" data-id="mahur"><span class="r">Mahur Beste'yi</span></span> yaşamak, bu bizim <span class="w" data-id="talih"><span class="r">talihimizdi</span></span>.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="butun" aria-label="Bütüncül anlama">
+    <div class="parsomen">
+      <div class="sayfa-bas"><h2>Bütüncül anlama</h2><p>Kelimeleri tek tek keşfettiniz. Şimdi onları birbirine bağlayarak metnin bütününü düşünün. İfadelere dokunarak açıklamalara geri dönebilirsiniz.</p><svg class="ss"><use href="#susleme"/></svg></div>
+      <div class="temalar">
+        <div class="tema"><h4>Sevgi ve özgürlük</h4><p>Dört kavram, Nuran’ın sevgi anlayışını adım adım kurar.</p>
+          <div class="cipler" data-grup="tasarruf,tecavuz,istigna,istiklal"></div>
+          <ol><li>Nuran, Mümtaz’ın hayatına neden “tasarruf” etmek istemez?</li><li>“İç kale” ve “istiklal fikri” Nuran hakkında ne söylüyor?</li><li>Sizce sevgi ile özgürlük birbirine engel midir? Metinden bir cümleyle destekleyin.</li></ol></div>
+        <div class="tema"><h4>İstanbul’un haritası</h4><p>Mekânlar, Nuran’ın geçmişini (Libade, Çamlıca) ve aşkın şimdisini (Boğaz, Kandilli) ayırır.</p>
+          <div class="cipler" data-grup="bogaz,libade,camlica,kandilli,iskele"></div>
+          <div class="harita" id="genel-harita"></div>
+          <ol><li>Nuran’ın çocukluk mekânları ile Mümtaz’la yürüdüğü yerler arasında nasıl bir fark var?</li><li>İskele meydanından geçerken Nuran neden “herkes ne yaptığımı okuyor mu?” diye düşünüyor?</li></ol></div>
+        <div class="tema"><h4>İki musiki, bir talih</h4><p>Son cümle romanın ana düşüncesini özetler: Doğu ile Batı arasında bir kuşak.</p>
+          <div class="cipler" data-grup="nevai,abbasi,uzviyet,debussy,wagner,mahur,behemehal,talih"></div>
+          <ol><li>Batı’dan (Debussy, Wagner) ve Doğu’dan (Nevâî, Abbasîler, Mahur Beste) gelen göndermeleri iki sütunda listeleyin.</li><li>“Sevmek” ve “yaşamak” fiilleri arasındaki farkı açıklayın.</li><li>“Talih” kelimesi bu ikiliği bir şans olarak mı, bir yük olarak mı sunuyor?</li></ol></div>
+      </div>
+      <details class="ogretmen">
+        <summary>Öğretmen için: kullanım önerisi</summary>
+        <ol>
+          <li><b>Okuma öncesi (5 dk):</b> “Dönem ve Eser” sayfasındaki dört bölümlük yapıyı akıllı tahtada gösterin; öğrencilerden “huzur” kelimesinden beklentilerini isteyin.</li>
+          <li><b>İlk okuma (10 dk):</b> Metni panel açmadan sesli okuyun. Öğrenciler anlamını tahmin ettikleri renkli ifadeleri not etsin.</li>
+          <li><b>Keşif (15 dk):</b> Öğrenciler kendi telefonlarında ifadelere dokunarak tahminlerini açıklamalarla karşılaştırsın. Sayaç, ilerlemeyi gösterir.</li>
+          <li><b>Bütüncül anlama (15 dk):</b> Üç tema grubunu üç öğrenci grubuna dağıtın; grupların bulgularını tahtada birleştirin.</li>
+        </ol>
+        <p><b>Türkiye Yüzyılı Maarif Modeli ile ilişki:</b> Uygulama; bağlamdan anlam çıkarma, söz varlığını geliştirme, metinler arası ve kültürler arası bağlantı kurma, eleştirel ve yaratıcı düşünme becerilerini öne çıkarır. Her açıklamadaki “Düşün” sorusu öğrenciyi bilgi alıcısı olmaktan çıkarıp anlam kuran bir okura dönüştürmeyi amaçlar. Kültürel miras unsurları (musiki, minyatür, İstanbul) değerler eğitimiyle ilişkilendirilebilir.</p>
+      </details>
+    </div>
+  </section>
+  <p class="altbilgi">Metin: Ahmet Hamdi Tanpınar, <i>Huzur</i>. Seçilen bölüm, proje ekibinin hazırladığı ders metninden değiştirilmeden aktarılmıştır. Açıklamalar eğitim amaçlıdır.<br>TÜBİTAK 2204-A · “Yeni Nesil Dijital Okuma: Etkileşimli Metinlerle Bütüncül Anlama”</p>
+ </div>
+</section>
+
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/gorseller.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
