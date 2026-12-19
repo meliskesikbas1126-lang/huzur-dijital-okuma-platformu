@@ -273,6 +273,15 @@ body:not([data-eser=huzur]) [data-icin=huzur],body:not([data-eser=sanat]) [data-
 .ses .lis{margin:6px 0 0;font-size:12.5px;color:#aebbd0}
 .ses.yok .ses-arac button,.ses.yok .ses-ilerle{opacity:.4;pointer-events:none}
 
+/* gömülü video */
+.video-kutu{background:var(--lac);color:var(--par);border-radius:14px;padding:14px 16px}
+.video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#06101f radial-gradient(circle at 50% 40%,rgba(217,180,101,.25),transparent 60%)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-oynat{position:absolute;inset:0;width:100%;border:0;background:transparent;color:var(--par);font-weight:700;font-size:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.video-oynat span{width:72px;height:72px;border-radius:50%;background:var(--altin2);color:#1b1306;display:grid;place-items:center;font-size:28px;padding-left:5px}
+.video.oynuyor .video-oynat{display:none}
+.video-kutu .ses-not a{color:var(--altin2);white-space:nowrap}
+
 /* sen–biz karşıtlık tablosu */
 .karsit{background:#fffaf0;border:1px solid var(--par3);border-radius:12px;padding:10px 12px;overflow-x:auto}
 .karsit table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.4}

@@ -141,7 +141,24 @@
       a.addEventListener('error', () => { s.classList.add('yok'); z.textContent = 'Ses dosyası yüklenemedi'; });
     });
   }
-  const sesleriDurdur = kap => $$('audio', kap).forEach(a => a.pause());
+  const sesleriDurdur = kap => {
+    $$('audio', kap).forEach(a => a.pause());
+    $$('.video.oynuyor', kap).forEach(v => { v.querySelector('iframe')?.remove(); v.classList.remove('oynuyor'); }); // gömülü videoyu durdur
+  };
+  /* YouTube videosu: dokununca yüklenir (sayfa açılışını yavaşlatmaz, izlenmeden YouTube'a bağlanmaz) */
+  const videoHTML = m => `<div class="video-kutu"><p class="ses-bas">${esc(m.baslik)}</p>
+      <div class="video" data-yt="${esc(m.yt)}"><button type="button" class="video-oynat" aria-label="Videoyu oynat"><span>▶</span>Videoyu oynat</button></div>
+      <p class="ses-not">${esc(m.aciklama)} <a href="https://www.youtube.com/watch?v=${esc(m.yt)}" target="_blank" rel="noopener">YouTube’da aç ↗</a></p></div>`;
+  function videoBagla(kap) {
+    $$('.video', kap).forEach(v => v.querySelector('.video-oynat').onclick = () => {
+      $$('audio').forEach(a => a.pause());
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1&rel=0`;
+      f.title = 'Mahur makamında bir eser (YouTube videosu)';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      v.appendChild(f); v.classList.add('oynuyor');
+    });
+  }
 
   /* ---------------- okuyucu: her eser için bir tane ---------------- */
   const RENK = { altin: 'altinr', zamir: 'mor', bati: 'mavi', anadolu: 'kirmizi', sonuc: 'yesilkoyu' };
@@ -161,6 +178,7 @@
       if (m.tur === 'dizi') return `<div class="harita">${dizi()}</div>`;
       if (m.tur === 'harita') return `<div class="harita">${harita(m.odak)}</div>`;
       if (m.tur === 'ses') return sesHTML(m);
+      if (m.tur === 'video') return videoHTML(m);
       if (m.tur === 'karsit') return karsit();
       if (m.tur === 'yol') return yol();
       if (m.tur === 'zamir') return `<button type="button" class="zamir-goster" data-z="${m.hedef}" aria-pressed="false">Şiirde göster: “${m.hedef}” ile ilgili bütün sözcükler</button>`;
@@ -196,7 +214,7 @@
       panel.querySelector('.kapat').onclick = () => kapat(true);
       panel.querySelector('.onceki').onclick = () => gec(-1);
       panel.querySelector('.sonraki').onclick = () => gec(1);
-      sesBagla(panel);
+      sesBagla(panel); videoBagla(panel);
       $$('.zamir-goster', panel).forEach(b => b.onclick = () => {
         const z = b.dataset.z, acik = !root.classList.contains('vurgu-' + z);
         zamirTemizle(); root.classList.toggle('vurgu-' + z, acik);

@@ -142,7 +142,7 @@ window.HUZUR_KELIMELER = [
 },
 {
   id: "mahur", ifade: "Mahur Beste'yi", baslik: "Mahur Beste", tur: "Müzik · Klasik Türk musikisi", renk: "altin",
-  medya: [{ tur: "dizi" }],
+  medya: [{ tur: "video", yt: "QnaKnkwv-pc", baslik: "İzleyin ve dinleyin: Mahur makamında bir eser", aciklama: "Videoyu proje ekibi seçti. Video YouTube’dan bu sayfaya gömülü olarak oynatılır; telif hakkı video sahibine aittir." }, { tur: "dizi" }],
   anlam: "<b>Mahur</b>, klasik Türk musikisinin eski makamlarından biridir; dizisi Batı müziğindeki majör (büyük) dizi ile benzerlik gösterir. <b>Beste</b> ise klasik Türk musikisinde ağır usullerle bestelenen, sözlü, büyük formlu eserdir. Fasıl düzeninde peşrevden ve kârdan sonra gelir.",
   metin: "<i>Huzur</i>’da Mahur Beste, <b>Nuran’ın ailesinden gelen, büyük dedesi Talât Bey’in bestelediği bir eserdir</b>. Mümtaz için bu beste, Nuran’ın ve eski İstanbul’un ruhunu taşır. “Mahur Beste’yi yaşamak” ifadesi, onu yalnızca dinlemeyi değil, <b>bir mirası hayatın içinde sürdürmeyi</b> anlatır.",
   arka: "Tanpınar, musikiyi bir medeniyetin en derin ifadesi sayar. Itrî ve Dede Efendi gibi bestekârları, eski İstanbul’un ruhunu anlatan sanatçılar olarak över. Yazarın <i>Mahur Beste</i> adlı bir romanı da vardır (1944’te tefrika edildi). Dikkat edin: Cümlede Batılı besteciler için “sevmek”, Mahur Beste için “<b>yaşamak</b>” fiili kullanılmıştır.",
