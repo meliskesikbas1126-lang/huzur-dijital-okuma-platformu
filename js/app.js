@@ -1,24 +1,28 @@
-/* Huzur – Etkileşimli Okuma: uygulama mantığı */
+/* Yeni Nesil Okuma – iki eser (Huzur, Sanat) için ortak uygulama mantığı */
 {
-  const K = window.HUZUR_KELIMELER || [];
-  const G = window.HUZUR_GORSEL || {};
-  const byId = Object.fromEntries(K.map(k => [k.id, k]));
   const $ = s => document.querySelector(s);
-  const $$ = s => [...document.querySelectorAll(s)];
-  const store = {
-    get(k, d) { try { const v = localStorage.getItem('huzur.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set(k, v) { try { localStorage.setItem('huzur.' + k, JSON.stringify(v)); } catch (e) {} }
-  };
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const depo = on => ({
+    get(k, d) { try { const v = localStorage.getItem(on + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(on + k, JSON.stringify(v)); } catch (e) {} }
+  });
+  const store = depo('huzur.'); // yazı boyu gibi ortak ayarlar eski anahtarlarla kalır
 
-  /* ---------------- sayfa yönlendirme (#giris #yazar #donem #okuma) ---------------- */
-  const GORUNUMLER = ['giris', 'yazar', 'donem', 'okuma'];
+  /* ---------------- sayfa yönlendirme ---------------- */
+  const GORUNUMLER = ['giris', 'yazar', 'donem', 'okuma', 'sanat-sair', 'sanat-donem', 'sanat-okuma'];
+  const BASLIK = { huzur: 'Huzur – Etkileşimli Okuma', sanat: 'Sanat – Etkileşimli Okuma', ana: 'Yeni Nesil Okuma – Etkileşimli Edebî Metinler' };
+  const okuyucular = [];
   function goster() {
     const h = location.hash.replace('#', '');
     const g = GORUNUMLER.includes(h) ? h : 'giris';
+    const eser = g === 'giris' ? 'ana' : g.startsWith('sanat') ? 'sanat' : 'huzur';
     document.body.dataset.gorunum = g;
+    document.body.dataset.eser = eser;
+    document.title = BASLIK[eser];
     $$('.sayfa').forEach(s => s.classList.toggle('acik', s.id === 's-' + g));
     $$('.menu a, .ust nav a').forEach(a => a.getAttribute('href') === '#' + g ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-    if (g !== 'okuma') kapat(false);
+    okuyucular.forEach(o => { if (o.gorunum !== g) o.kapat(false); });
     window.scrollTo(0, 0);
   }
   addEventListener('hashchange', goster);
@@ -86,114 +90,202 @@
     </svg><p>Basitleştirilmiş çizim. Türk musikisinde perdeler koma aralıklarıyla da ifade edilir; Mahur dizisi Batı müziğindeki Sol majör dizisine yakındır. Kırmızı: karar (Rast) ve güçlü (Nevâ).</p>`;
   }
 
-  /* ---------------- açıklama paneli ---------------- */
-  const panel = $('#panel'), okuma = $('#okuma');
-  let aktif = null;
-  const goruldu = new Set(store.get('goruldu', []).filter(id => byId[id]));
+  /* ---------------- Sanat: sen–biz karşıtlık tablosu ve ayrılan yollar ---------------- */
+  const KARSIT = [
+    ['1', 'bahçede açan çiçek', 'binbir bahar saklayan diyar'],
+    ['2', 'kubbedeki ince mozaik, kırk asırlık mabet', 'duvardaki sülüs yazı, bir parça yeşil çini'],
+    ['3', 'çiçekli sahnede beyaz kelebek (balerin)', 'toprağa diz vuran, dağ gibi zeybek'],
+    ['4', 'fırtınayı andıran orkestra sesleri', 'ıstırap çekenlerin acıklı nefesleri'],
+    ['5', 'yabancı bir şehirde kadın heykeli', 'köylünün kıvrılmayan beli'],
+    ['6', '“Sana uğurlar olsun...”', 'Anadolu’nun yolunda türküler']
+  ];
+  const karsit = () => `<div class="karsit"><table><caption>Şiirde “sen” ve “biz”</caption>
+      <thead><tr><th scope="col">Dörtlük</th><th scope="col" class="k-sen">Sen: güzelliği Batı’da arayan</th><th scope="col" class="k-biz">Biz: güzelliği Anadolu’da bulan</th></tr></thead>
+      <tbody>${KARSIT.map(([n, a, b]) => `<tr><td>${n}</td><td>${a}</td><td>${b}</td></tr>`).join('')}</tbody></table>
+      <p>“Sen” çoğunlukla <b>bakar ve arar</b> (arar, gezersin, süzersin); “biz” <b>sarsılır ve duyar</b> (sarsar, heyecan verir, kımıldatır, duyarız).</p></div>`;
+  const yol = () => `<div class="harita"><svg viewBox="0 0 300 220" role="img" aria-label="Bir noktadan iki ayrı yöne ayrılan iki yol: biri Batı’ya, biri Anadolu’ya">
+      <rect width="300" height="220" fill="#fbf3df"/>
+      <path d="M0 176C40 160 70 170 100 158S170 150 200 156 260 150 300 160V220H0Z" fill="#e3d0a6"/>
+      <path d="M150 214C150 180 150 160 148 140" stroke="#8b7f6a" stroke-width="14" fill="none" stroke-linecap="round"/>
+      <path d="M148 140C140 104 96 82 40 64" stroke="#2c63a8" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/>
+      <path d="M148 140C160 100 204 80 262 58" stroke="#b3263a" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/>
+      <path d="M150 214C150 180 150 160 148 140" stroke="#fbf3df" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+      <g fill="#b3263a" opacity=".8"><path d="M228 54l14-24 14 24z"/><path d="M248 58l12-20 12 20z"/></g>
+      <g fill="#2c63a8" opacity=".8"><rect x="22" y="34" width="34" height="22"/><path d="M18 36l21-12 21 12z"/><rect x="26" y="40" width="4" height="16" fill="#fbf3df"/><rect x="36" y="40" width="4" height="16" fill="#fbf3df"/><rect x="46" y="40" width="4" height="16" fill="#fbf3df"/></g>
+      <text x="40" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#2c63a8">Sen</text>
+      <text x="40" y="98" text-anchor="middle" font-size="10" fill="#4a4337">Batı’nın sanatı</text>
+      <text x="262" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#b3263a">Biz</text>
+      <text x="262" y="94" text-anchor="middle" font-size="10" fill="#4a4337">Anadolu ve türküler</text>
+      <text x="150" y="20" text-anchor="middle" font-size="11.5" font-style="italic" fill="#0e2747">“Sana uğurlar olsun... Ayrılıyor yolumuz!”</text>
+      <circle cx="148" cy="140" r="6" fill="#d9b465" stroke="#0e2747" stroke-width="2"/>
+      <text x="160" y="146" font-size="10" fill="#4a4337">ayrılık noktası</text>
+    </svg><p>Temsilî çizim: Şiirin son dizesindeki ayrılık.</p></div>`;
 
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  function medyaHTML(m, k) {
-    if (m.tur === 'kart') return `<div class="kart" role="img" aria-label="${esc(k.baslik)} kelimesinin Osmanlı harfleriyle yazılışı ve kökeni"><div class="osm" lang="ota">${m.osm}</div><div class="ok">${esc(m.okunus)}</div><div class="kok">${esc(m.koken)}</div><div class="not">Osmanlı Türkçesinde yazılışı</div></div>`;
-    if (m.tur === 'dizi') return `<div class="harita">${dizi()}</div>`;
-    if (m.tur === 'harita') return `<div class="harita">${harita(m.odak)}</div>`;
-    const bilgi = G[m.src];
-    if (!bilgi) return ''; // görsel dosyası projede yoksa gösterme
-    return `<figure class="${bilgi.dik ? 'dik' : ''}"><img src="${m.src}" alt="${esc(m.alt)}" loading="lazy" onerror="this.parentNode.classList.add('yok')"><figcaption>${esc(bilgi.alt_yazi || m.alt_yazi)}<span class="lis">${esc(bilgi.lisans || '')}</span></figcaption></figure>`;
+  /* ---------------- ses oynatıcı ---------------- */
+  const sure = t => isFinite(t) ? `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}` : '0:00';
+  const sesHTML = m => `<div class="ses"><p class="ses-bas">${esc(m.baslik)}</p>
+      <audio preload="metadata" src="${m.src}"></audio>
+      <div class="ses-arac"><button type="button" class="ses-cal" aria-label="Çal">▶ Dinle</button><button type="button" class="ses-bastan" aria-label="Baştan çal">↺ Baştan</button>
+        <input type="range" class="ses-ilerle" min="0" max="1000" value="0" step="1" aria-label="Kayıttaki konum"><span class="ses-sure">0:00</span></div>
+      <p class="ses-not">${esc(m.aciklama)}</p><p class="lis">${esc(m.lisans)}</p></div>`;
+  function sesBagla(kap) {
+    $$('.ses', kap).forEach(s => {
+      const a = s.querySelector('audio'), cal = s.querySelector('.ses-cal'), bas = s.querySelector('.ses-bastan'), r = s.querySelector('.ses-ilerle'), z = s.querySelector('.ses-sure');
+      const yaz = () => { z.textContent = `${sure(a.currentTime)} / ${sure(a.duration)}`; if (a.duration) r.value = Math.round(a.currentTime / a.duration * 1000); };
+      const dugme = () => { const c = !a.paused; cal.textContent = c ? '❚❚ Duraklat' : '▶ Dinle'; cal.setAttribute('aria-label', c ? 'Duraklat' : 'Çal'); s.classList.toggle('caliyor', c); };
+      cal.onclick = () => { if (a.paused) { $$('audio').forEach(x => x !== a && x.pause()); a.play().catch(() => {}); } else a.pause(); };
+      bas.onclick = () => { $$('audio').forEach(x => x !== a && x.pause()); a.currentTime = 0; a.play().catch(() => {}); };
+      r.oninput = () => { if (a.duration) a.currentTime = r.value / 1000 * a.duration; };
+      a.addEventListener('timeupdate', yaz); a.addEventListener('loadedmetadata', yaz);
+      a.addEventListener('play', dugme); a.addEventListener('pause', dugme); a.addEventListener('ended', dugme);
+      a.addEventListener('error', () => { s.classList.add('yok'); z.textContent = 'Ses dosyası yüklenemedi'; });
+    });
   }
-  function ac(id, odaklan) {
-    const k = byId[id]; if (!k) return;
-    aktif = id;
-    const i = K.indexOf(k);
-    panel.innerHTML = `
-      <div class="panel-bas"><div><div class="tur">${esc(k.tur)}</div><h3>${esc(k.baslik)}</h3><div class="ifade">Metinde: “${esc(k.ifade)}”</div></div>
-        <button class="kapat" id="kapat" aria-label="Açıklamayı kapat">×</button></div>
-      <div class="panel-ic">
-        <div class="medya">${k.medya.map(m => medyaHTML(m, k)).join('')}</div>
-        <div class="blok"><h4>Anlamı</h4><p>${k.anlam}</p></div>
-        <div class="blok"><h4>Metindeki kullanımı</h4><p>${k.metin}</p></div>
-        <div class="blok"><h4>Tarihsel ve kültürel arka plan</h4><p>${k.arka}</p></div>
-        <div class="dusun"><h4>Düşün</h4><p>${k.dusun}</p></div>
-        <p class="kaynak">Kaynak: ${esc(k.kaynak)}</p>
-        <div class="panel-nav"><button id="onceki" ${i === 0 ? 'disabled' : ''}>‹ Önceki ifade</button><button id="sonraki" ${i === K.length - 1 ? 'disabled' : ''}>Sonraki ifade ›</button></div>
-        <p class="kaynak" style="text-align:center">${i + 1} / ${K.length}</p>
-      </div>`;
-    panel.scrollTop = 0;
-    okuma.classList.add('panelli');
-    $$('.w').forEach(w => w.classList.toggle('aktif', w.dataset.id === id));
-    goruldu.add(id); store.set('goruldu', [...goruldu]); ilerleme();
-    $('#kapat').onclick = () => kapat(true);
-    $('#onceki').onclick = () => gec(-1);
-    $('#sonraki').onclick = () => gec(1);
-    if (odaklan) panel.focus({ preventScroll: true });
-  }
-  function gec(d) {
-    const i = K.findIndex(k => k.id === aktif) + d;
-    if (i < 0 || i >= K.length) return;
-    const id = K[i].id;
-    const w = document.querySelector(`.w[data-id="${id}"]`);
-    if (w && innerWidth > 900) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
-    ac(id);
-  }
-  function kapat(geriOdak) {
-    if (!okuma.classList.contains('panelli')) return;
-    okuma.classList.remove('panelli');
-    const w = document.querySelector(`.w[data-id="${aktif}"]`);
-    $$('.w.aktif').forEach(x => x.classList.remove('aktif'));
-    if (geriOdak && w) w.focus({ preventScroll: true });
-    aktif = null;
-  }
-  function ilerleme() {
-    $('#sayac').textContent = goruldu.size;
-    $('#cubuk').style.width = (goruldu.size / K.length * 100) + '%';
-    $$('.w').forEach(w => w.classList.toggle('goruldu', goruldu.has(w.dataset.id)));
-    $('#tebrik').classList.toggle('var', goruldu.size === K.length);
+  const sesleriDurdur = kap => $$('audio', kap).forEach(a => a.pause());
+
+  /* ---------------- okuyucu: her eser için bir tane ---------------- */
+  const RENK = { altin: 'altinr', zamir: 'mor', bati: 'mavi', anadolu: 'kirmizi', sonuc: 'yesilkoyu' };
+  function okuyucu(cfg) {
+    const root = cfg.kok, K = cfg.kelimeler, G = cfg.gorseller, on = cfg.on || '';
+    const byId = Object.fromEntries(K.map(k => [k.id, k]));
+    const st = depo(cfg.depo);
+    const panel = root.querySelector('.panel'), okuma = root.querySelector('.okuma');
+    const kelimeler = $$('.w', root);
+    const o = { gorunum: cfg.gorunum, kapat };
+    let aktif = null;
+    const goruldu = new Set(st.get('goruldu', []).filter(id => byId[id]));
+    const B = cfg.basliklar || ['Anlamı', 'Metindeki kullanımı', 'Tarihsel ve kültürel arka plan'];
+
+    function medyaHTML(m, k) {
+      if (m.tur === 'kart') return `<div class="kart" role="img" aria-label="${esc(k.baslik)} kelimesinin Osmanlı harfleriyle yazılışı ve kökeni"><div class="osm" lang="ota">${m.osm}</div><div class="ok">${esc(m.okunus)}</div><div class="kok">${esc(m.koken)}</div><div class="not">Osmanlı Türkçesinde yazılışı</div></div>`;
+      if (m.tur === 'dizi') return `<div class="harita">${dizi()}</div>`;
+      if (m.tur === 'harita') return `<div class="harita">${harita(m.odak)}</div>`;
+      if (m.tur === 'ses') return sesHTML(m);
+      if (m.tur === 'karsit') return karsit();
+      if (m.tur === 'yol') return yol();
+      if (m.tur === 'zamir') return `<button type="button" class="zamir-goster" data-z="${m.hedef}" aria-pressed="false">Şiirde göster: “${m.hedef}” ile ilgili bütün sözcükler</button>`;
+      const bilgi = G[m.src];
+      if (!bilgi) return ''; // görsel dosyası projede yoksa gösterme
+      return `<figure class="${bilgi.dik ? 'dik' : ''}"><img src="${m.src}" alt="${esc(m.alt)}" loading="lazy" onerror="this.parentNode.classList.add('yok')"><figcaption>${esc(bilgi.alt_yazi || m.alt_yazi)}<span class="lis">${esc(bilgi.lisans || '')}</span></figcaption></figure>`;
+    }
+    function zamirTemizle() {
+      root.classList.remove('vurgu-sen', 'vurgu-biz');
+    }
+    function ac(id, odaklan) {
+      const k = byId[id]; if (!k) return;
+      sesleriDurdur(panel); zamirTemizle();
+      aktif = id;
+      const i = K.indexOf(k);
+      panel.innerHTML = `
+        <div class="panel-bas"><div><div class="tur">${esc(k.tur)}</div><h3>${esc(k.baslik)}</h3><div class="ifade">${cfg.metinde || 'Metinde'}: “${esc(k.ifade)}”</div></div>
+          <button class="kapat" id="${on}kapat" aria-label="Açıklamayı kapat">×</button></div>
+        <div class="panel-ic">
+          <div class="medya">${k.medya.map(m => medyaHTML(m, k)).join('')}</div>
+          <div class="blok"><h4>${B[0]}</h4><p>${k.anlam}</p></div>
+          <div class="blok"><h4>${B[1]}</h4><p>${k.metin}</p></div>
+          <div class="blok"><h4>${B[2]}</h4><p>${k.arka}</p></div>
+          <div class="dusun"><h4>Düşün</h4><p>${k.dusun}</p></div>
+          <p class="kaynak">Kaynak: ${esc(k.kaynak)}</p>
+          <div class="panel-nav"><button class="onceki" id="${on}onceki" ${i === 0 ? 'disabled' : ''}>‹ Önceki ifade</button><button class="sonraki" id="${on}sonraki" ${i === K.length - 1 ? 'disabled' : ''}>Sonraki ifade ›</button></div>
+          <p class="kaynak" style="text-align:center">${i + 1} / ${K.length}</p>
+        </div>`;
+      panel.scrollTop = 0;
+      okuma.classList.add('panelli');
+      kelimeler.forEach(w => w.classList.toggle('aktif', w.dataset.id === id));
+      goruldu.add(id); st.set('goruldu', [...goruldu]); ilerleme();
+      panel.querySelector('.kapat').onclick = () => kapat(true);
+      panel.querySelector('.onceki').onclick = () => gec(-1);
+      panel.querySelector('.sonraki').onclick = () => gec(1);
+      sesBagla(panel);
+      $$('.zamir-goster', panel).forEach(b => b.onclick = () => {
+        const z = b.dataset.z, acik = !root.classList.contains('vurgu-' + z);
+        zamirTemizle(); root.classList.toggle('vurgu-' + z, acik);
+        $$('.zamir-goster', panel).forEach(x => x.setAttribute('aria-pressed', String(acik && x === b)));
+        if (acik && innerWidth <= 900) kapat(false, true); // telefonda şiiri görmek için paneli indir
+      });
+      if (odaklan) panel.focus({ preventScroll: true });
+    }
+    function gec(d) {
+      const i = K.findIndex(k => k.id === aktif) + d;
+      if (i < 0 || i >= K.length) return;
+      const id = K[i].id;
+      const w = root.querySelector(`.w[data-id="${id}"]`);
+      if (w && innerWidth > 900) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      ac(id);
+    }
+    function kapat(geriOdak, vurguKalsin) {
+      sesleriDurdur(panel);
+      if (!vurguKalsin) zamirTemizle();
+      if (!okuma.classList.contains('panelli')) return;
+      okuma.classList.remove('panelli');
+      const w = root.querySelector(`.w[data-id="${aktif}"]`);
+      kelimeler.forEach(x => x.classList.remove('aktif'));
+      if (geriOdak && w) w.focus({ preventScroll: true });
+      aktif = null;
+    }
+    function ilerleme() {
+      root.querySelector('.sayac').textContent = goruldu.size;
+      root.querySelector('.cubuk i').style.width = (goruldu.size / K.length * 100) + '%';
+      kelimeler.forEach(w => w.classList.toggle('goruldu', goruldu.has(w.dataset.id)));
+      root.querySelector('.tebrik').classList.toggle('var', goruldu.size === K.length);
+    }
+
+    /* metindeki ifadeleri etkileşimli yap */
+    kelimeler.forEach(w => {
+      const k = byId[w.dataset.id]; if (!k) return;
+      w.dataset.renk = k.renk;
+      w.setAttribute('role', 'button');
+      w.setAttribute('tabindex', '0');
+      w.setAttribute('aria-label', `${w.textContent}: açıklamayı aç`);
+      w.addEventListener('click', () => ac(k.id));
+      w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ac(k.id, true); } });
+    });
+    root.querySelector('.perde').addEventListener('click', () => kapat(false));
+    addEventListener('keydown', e => {
+      if (document.body.dataset.gorunum !== cfg.gorunum || !aktif) return;
+      if (e.key === 'Escape') kapat(true);
+      else if (e.target.closest('input,textarea')) return;
+      else if (e.key === 'ArrowRight') gec(1);
+      else if (e.key === 'ArrowLeft') gec(-1);
+    });
+
+    /* bütüncül anlama: ifade çipleri */
+    $$('.cipler', root).forEach(c => {
+      c.innerHTML = c.dataset.grup.split(',').map(id => {
+        const k = byId[id];
+        return `<button class="cip" data-id="${id}" style="color:var(--${RENK[k.renk] || k.renk})">${esc(k[cfg.cip || 'ifade'])}</button>`;
+      }).join('');
+    });
+    root.addEventListener('click', e => {
+      const c = e.target.closest('.cip'); if (!c) return;
+      const w = root.querySelector(`.w[data-id="${c.dataset.id}"]`);
+      if (w) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      ac(c.dataset.id);
+    });
+    ilerleme();
+    okuyucular.push(o);
+    return o;
   }
 
-  /* metindeki ifadeleri etkileşimli yap */
-  $$('.w').forEach(w => {
-    const k = byId[w.dataset.id]; if (!k) return;
-    w.dataset.renk = k.renk;
-    w.setAttribute('role', 'button');
-    w.setAttribute('tabindex', '0');
-    w.setAttribute('aria-label', `${w.textContent}: açıklamayı aç`);
-    w.addEventListener('click', () => ac(k.id));
-    w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ac(k.id, true); } });
-  });
-  $('#perde').addEventListener('click', () => kapat(false));
-  addEventListener('keydown', e => {
-    if (document.body.dataset.gorunum !== 'okuma' || !aktif) return;
-    if (e.key === 'Escape') kapat(true);
-    else if (e.key === 'ArrowRight' && !e.target.closest('input,textarea')) gec(1);
-    else if (e.key === 'ArrowLeft' && !e.target.closest('input,textarea')) gec(-1);
-  });
-
-  /* bütüncül anlama: ifade çipleri ve genel harita */
-  $$('.cipler').forEach(c => {
-    c.innerHTML = c.dataset.grup.split(',').map(id => {
-      const k = byId[id];
-      return `<button class="cip" data-id="${id}" style="color:var(--${k.renk === 'altin' ? 'altinr' : k.renk})">${esc(k.ifade)}</button>`;
-    }).join('');
-  });
-  document.addEventListener('click', e => {
-    const c = e.target.closest('.cip'); if (!c) return;
-    const w = document.querySelector(`.w[data-id="${c.dataset.id}"]`);
-    if (w) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
-    ac(c.dataset.id);
-  });
+  okuyucu({ kok: $('#s-okuma'), gorunum: 'okuma', kelimeler: window.HUZUR_KELIMELER || [], gorseller: window.HUZUR_GORSEL || {}, depo: 'huzur.', on: '' });
+  okuyucu({ kok: $('#s-sanat-okuma'), gorunum: 'sanat-okuma', kelimeler: window.SANAT_KELIMELER || [], gorseller: window.SANAT_GORSEL || {}, depo: 'sanat.', on: 'sanat-',
+    metinde: 'Şiirde', cip: 'baslik', basliklar: ['Anlamı', 'Şiirdeki bağlamı', 'Kültürel ve tarihsel arka plan'] });
   $('#genel-harita').innerHTML = harita('hepsi');
+  $('#sanat-karsit').innerHTML = karsit();
 
-  /* okuma araçları */
+  /* okuma araçları (iki eserde ortak: yazı boyu, tam ekran) */
   let boy = store.get('boy', 0);
   const boyUygula = () => { if (boy) document.documentElement.style.setProperty('--metin', boy + 'px'); else document.documentElement.style.removeProperty('--metin'); };
   const simdiki = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--metin')) || 21;
-  $('#buyut').onclick = () => { boy = Math.min(34, simdiki() + 2); boyUygula(); store.set('boy', boy); };
-  $('#kucult').onclick = () => { boy = Math.max(15, simdiki() - 2); boyUygula(); store.set('boy', boy); };
-  $('#tamekran').onclick = async () => {
+  $$('[data-arac=buyut]').forEach(b => b.onclick = () => { boy = Math.min(34, simdiki() + 2); boyUygula(); store.set('boy', boy); });
+  $$('[data-arac=kucult]').forEach(b => b.onclick = () => { boy = Math.max(15, simdiki() - 2); boyUygula(); store.set('boy', boy); });
+  $$('[data-arac=tamekran]').forEach(b => b.onclick = async () => {
     try { document.fullscreenElement ? await document.exitFullscreen() : await document.documentElement.requestFullscreen(); } catch (e) { /* tarayıcı izin vermediyse sessizce geç */ }
-  };
+  });
   boyUygula();
 
   /* isteğe bağlı görseller: kapak ve yazar portresi */
+  const G = window.HUZUR_GORSEL || {};
   if (G['img/kapak.jpg']) {
     const im = new Image(); im.className = 'foto'; im.alt = '';
     im.onload = () => im.classList.add('hazir');
@@ -206,6 +298,5 @@
     $('#portre-alt').textContent = 'Ahmet Hamdi Tanpınar. ' + (b.lisans || '');
   }
 
-  ilerleme();
   goster();
 }

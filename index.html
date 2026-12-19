@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Huzur – Etkileşimli Okuma</title>
-<meta name="claude:search" content="Ahmet Hamdi Tanpınar'ın Huzur romanından seçilmiş bir bölüm için etkileşimli dijital okuma uygulaması. Öğrenci renkli kelimelere dokunur, solda kelimenin anlamı, metindeki kullanımı, tarihî ve kültürel arka planı ile görseli açılır. Lacivert ve parşömen tonlarında, yazar ve dönem sayfaları olan bir edebiyat eğitim sitesi.">
-<meta name="description" content="Ahmet Hamdi Tanpınar – Huzur: 9. sınıf öğrencileri için etkileşimli, bütüncül anlamaya dayalı dijital okuma uygulaması.">
+<title>Yeni Nesil Okuma – Etkileşimli Edebî Metinler</title>
+<meta name="claude:search" content="Ahmet Hamdi Tanpınar'ın Huzur romanından seçilmiş bir bölüm ve Faruk Nafiz Çamlıbel'in Sanat şiiri için etkileşimli dijital okuma platformu. Öğrenci renkli kelimelere dokunur, solda kelimenin anlamı, metindeki kullanımı, tarihî ve kültürel arka planı ile görseli açılır. Lacivert ve parşömen tonlarında, yazar ve dönem sayfaları olan bir edebiyat eğitim sitesi.">
+<meta name="description" content="Ahmet Hamdi Tanpınar – Huzur ve Faruk Nafiz Çamlıbel – Sanat: 9. sınıf öğrencileri için etkileşimli, bütüncül anlamaya dayalı dijital okuma platformu.">
 <meta name="theme-color" content="#0e2747">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=4">
 </head>
-<body data-gorunum="giris">
+<body data-gorunum="giris" data-eser="ana">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="kitap" viewBox="0 0 120 90"><path d="M60 18C46 8 24 6 6 10v66c18-4 40-2 54 8 14-10 36-12 54-8V10C96 6 74 8 60 18z" fill="#f7eedb"/><path d="M60 18v66" stroke="#0e2747" stroke-width="3"/><path d="M70 30c10-5 24-6 34-4M70 42c10-5 24-6 34-4M70 54c10-5 24-6 34-4M16 26c10-2 24-1 34 4M16 38c10-2 24-1 34 4M16 50c10-2 24-1 34 4" stroke="#0e2747" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 64c8-6 16-8 22-6" stroke="#b88a2e" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
@@ -28,11 +28,21 @@
 <aside class="yan" aria-label="Ana menü">
   <a class="marka" href="#giris"><svg><use href="#kitap"/></svg><b>YENİ NESİL OKUMA</b><span>Keşfet - Anla - Öğren</span></a>
   <svg class="sus"><use href="#susleme"/></svg>
-  <nav class="menu">
+  <nav class="menu" data-icin="huzur" aria-label="Huzur sayfaları">
+    <p class="menu-eser">Huzur<small>Ahmet Hamdi Tanpınar</small></p>
     <a href="#giris"><svg><use href="#i-ev"/></svg>Ana Sayfa</a>
     <a href="#yazar"><svg><use href="#i-kisi"/></svg>Yazar Hakkında</a>
     <a href="#donem"><svg><use href="#i-donem"/></svg>Dönem ve Eser</a>
     <a href="#okuma"><svg><use href="#i-oku"/></svg>Etkileşimli Okuma</a>
+    <a class="diger" href="#sanat-okuma"><svg><use href="#i-oku"/></svg>Diğer eser: Sanat</a>
+  </nav>
+  <nav class="menu" data-icin="sanat" aria-label="Sanat sayfaları">
+    <p class="menu-eser">Sanat<small>Faruk Nafiz Çamlıbel</small></p>
+    <a href="#giris"><svg><use href="#i-ev"/></svg>Ana Sayfa</a>
+    <a href="#sanat-sair"><svg><use href="#i-kisi"/></svg>Şair Hakkında</a>
+    <a href="#sanat-donem"><svg><use href="#i-donem"/></svg>Dönem ve Şiir</a>
+    <a href="#sanat-okuma"><svg><use href="#i-oku"/></svg>Etkileşimli Okuma</a>
+    <a class="diger" href="#okuma"><svg><use href="#i-oku"/></svg>Diğer eser: Huzur</a>
   </nav>
   <svg class="sus"><use href="#susleme"/></svg>
   <p class="alt">TÜBİTAK 2204-A Araştırma Projesi<br>“Yeni Nesil Dijital Okuma: Etkileşimli Metinlerle Bütüncül Anlama”</p>
@@ -40,9 +50,12 @@
 
 <!-- Telefon üst çubuğu -->
 <header class="ust">
-  <a class="marka" href="#giris"><svg><use href="#kitap"/></svg><b>Huzur</b></a>
-  <nav aria-label="Sayfalar">
+  <a class="marka" href="#giris" aria-label="Ana sayfa"><svg><use href="#kitap"/></svg><b data-icin="huzur">Huzur</b><b data-icin="sanat">Sanat</b></a>
+  <nav aria-label="Huzur sayfaları" data-icin="huzur">
     <a href="#yazar">Yazar</a><a href="#donem">Eser</a><a href="#okuma">Okuma</a>
+  </nav>
+  <nav aria-label="Sanat sayfaları" data-icin="sanat">
+    <a href="#sanat-sair">Şair</a><a href="#sanat-donem">Şiir</a><a href="#sanat-okuma">Okuma</a>
   </nav>
 </header>
 
@@ -101,17 +114,27 @@
       <g stroke="#f3cf91" stroke-width="2" opacity=".35"><path d="M50 790v40M76 794v30M128 792v44M244 800v34M364 806v30"/></g>
     </svg>
     <div class="ic">
-      <div class="ust-yazi">YENİ NESİL OKUMA · Etkileşimli Roman Okuma</div>
-      <h1>Huzur</h1>
-      <p class="yazar">Ahmet Hamdi Tanpınar</p>
-      <p class="slogan">Keşfet - Anla - Öğren</p>
-      <div class="dugmeler">
-        <a class="dugme" href="#okuma">Okumaya Başla</a>
-        <a class="dugme ikincil" href="#yazar">Yazarı Tanı</a>
-        <a class="dugme ikincil" href="#donem">Dönem ve Eser</a>
+      <div class="ust-yazi">TÜBİTAK 2204-A · Yeni Nesil Dijital Okuma</div>
+      <h1 class="platform">Yeni Nesil Okuma</h1>
+      <p class="slogan">Okumak ile anlamak aynı şey değildir. · Keşfet - Anla - Öğren</p>
+      <p class="secim-yazi">Okumak istediğiniz eseri seçin:</p>
+      <div class="eser-kartlar">
+        <article class="eser-kart">
+          <p class="tur">Roman · 1949</p>
+          <h2>Huzur</h2>
+          <p class="kim">Ahmet Hamdi Tanpınar</p>
+          <p class="ozet">İstanbul, Boğaz ve musiki arasında bir aşk; Doğu ile Batı arasında bir kuşak. Seçilen bölümde <b>17 etkileşimli ifade</b>.</p>
+          <div class="dugmeler"><a class="dugme" href="#okuma">Okumaya Başla</a><a class="dugme ikincil" href="#yazar">Yazar</a><a class="dugme ikincil" href="#donem">Dönem ve Eser</a></div>
+        </article>
+        <article class="eser-kart">
+          <p class="tur">Şiir · 1920’ler</p>
+          <h2>Sanat</h2>
+          <p class="kim">Faruk Nafiz Çamlıbel</p>
+          <p class="ozet">“Sen” ve “biz”: Güzelliği Batı’da arayan ile Anadolu’da bulan iki sanat anlayışı. Altı dörtlükte <b>19 etkileşimli ifade</b>, görseller ve sesler.</p>
+          <div class="dugmeler"><a class="dugme" href="#sanat-okuma">Okumaya Başla</a><a class="dugme ikincil" href="#sanat-sair">Şair</a><a class="dugme ikincil" href="#sanat-donem">Dönem ve Şiir</a></div>
+        </article>
       </div>
     </div>
-    <p class="dize">“Ne içindeyim zamanın, / Ne de büsbütün dışında”<small>Ahmet Hamdi Tanpınar · mezar taşındaki dizeler</small></p>
   </div>
 </section>
 
@@ -230,10 +253,10 @@
   <div class="okuma-ust">
     <h2>Huzur <small>Ahmet Hamdi Tanpınar · Seçilen bölüm</small></h2>
     <div class="araclar">
-      <div class="ilerleme" aria-live="polite"><span>Keşfedilen: <b id="sayac">0</b>/17</span><span class="cubuk"><i id="cubuk"></i></span></div>
-      <button class="arac" id="kucult" aria-label="Yazıyı küçült">A−</button>
-      <button class="arac" id="buyut" aria-label="Yazıyı büyüt">A+</button>
-      <button class="arac" id="tamekran" aria-label="Tam ekran">⛶</button>
+      <div class="ilerleme" aria-live="polite"><span>Keşfedilen: <b class="sayac" id="sayac">0</b>/17</span><span class="cubuk"><i id="cubuk"></i></span></div>
+      <button class="arac" id="kucult" data-arac="kucult" aria-label="Yazıyı küçült">A−</button>
+      <button class="arac" id="buyut" data-arac="buyut" aria-label="Yazıyı büyüt">A+</button>
+      <button class="arac" id="tamekran" data-arac="tamekran" aria-label="Tam ekran">⛶</button>
     </div>
   </div>
   <div class="anahtar" aria-label="Renk anahtarı">
@@ -296,10 +319,225 @@
  </div>
 </section>
 
+<!-- ============ 5. SANAT: ŞAİR ============ -->
+<section class="sayfa" id="s-sanat-sair" aria-label="Şair hakkında">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Faruk Nafiz Çamlıbel</h2>
+      <p>(1898–1973) · Şair, oyun yazarı, edebiyat öğretmeni · Beş Hececiler’den</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+    <div class="iki">
+      <div>
+        <div class="portre"><span class="monogram">FNÇ</span></div>
+        <p class="figalt">Faruk Nafiz Çamlıbel. Telif durumu açık bir portre fotoğrafı bulunamadığı için monogram kullanılmıştır.</p>
+        <div class="dize-kutu">“Arkadaş, biz bu yolda türküler tuttururken<br>Sana uğurlar olsun... Ayrılıyor yolumuz!”<small>“Sanat” şiirinin son dizeleri</small></div>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Hayatı</h3>
+        <ul class="zaman">
+          <li><b>1898</b>İstanbul’da doğdu.</li>
+          <li><b>Gençlik</b>Tıp eğitimine başladı ama edebiyata yöneldi. İlk şiirlerinde aruz ölçüsünü ve Servet-i Fünun şiirinin etkisini taşıyan bir dil kullandı.</li>
+          <li><b>1918–1919</b>İlk şiir kitapları <i>Şarkın Sultanları</i> ve <i>Dinle Neyden</i> yayımlandı. Bu yıllarda <b>hece ölçüsüne</b> geçti.</li>
+          <li><b>1920’ler</b>Kayseri, Ankara ve İstanbul’da edebiyat öğretmenliği yaptı. Öğretmen olarak Kayseri’ye giderken yaptığı yolculuk, ünlü “Han Duvarları” şiirine konu oldu.</li>
+          <li><b>1926</b>En tanınmış kitaplarından <i>Çoban Çeşmesi</i> yayımlandı.</li>
+          <li><b>1933</b>Behçet Kemal Çağlar’la birlikte <b>Onuncu Yıl Marşı</b>’nın sözlerini yazdı.</li>
+          <li><b>1946–1960</b>Milletvekili olarak Meclis’te bulundu.</li>
+          <li><b>1973</b>Öldü. Şiirleri bugün de okul kitaplarında ve şarkılarda yaşamaktadır.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Edebî kişiliği</h3>
+    <p>Faruk Nafiz, Cumhuriyet’in ilk yıllarında hece ölçüsünü yaygınlaştıran <b>Beş Hececiler</b> topluluğunun en güçlü şairi kabul edilir. Diğer dört şair Enis Behiç Koryürek, Halit Fahri Ozansoy, Orhan Seyfi Orhon ve Yusuf Ziya Ortaç’tır. Şiirlerinde İstanbul’dan çıkıp Anadolu’yu, köyü, yolu ve halkı anlatmaya yöneldi. Bu yönelime edebiyatta <b>memleketçi şiir</b> denir.</p>
+    <div class="kavramlar">
+      <div class="kavram"><h4>Hece ölçüsü</h4><p>Halk şiirinin ölçüsünü, sade ve akıcı bir dille modern şiire taşıdı.</p></div>
+      <div class="kavram"><h4>Anadolu</h4><p>Han, köy, çoban, yolcu, türkü… Anadolu insanı ve manzarası şiirinin merkezindedir.</p></div>
+      <div class="kavram"><h4>Millî sanat</h4><p>Sanatın kaynağını Batı’yı taklitte değil, millî kültürde ve halkın hayatında arar.</p></div>
+      <div class="kavram"><h4>Lirizm</h4><p>Duygulu, ahenkli ve kolay ezberlenen dizeler. Pek çok şiiri bestelenmiştir.</p></div>
+      <div class="kavram"><h4>Tiyatro</h4><p>Manzum (şiirle yazılmış) tiyatro oyunları da kaleme aldı.</p></div>
+    </div>
+
+    <h3>Başlıca eserleri</h3>
+    <div class="eserler">
+      <div><h4>Şiir</h4><ul><li><i>Şarkın Sultanları</i> (1918)</li><li><i>Dinle Neyden</i> (1919)</li><li><i>Çoban Çeşmesi</i> (1926)</li><li><i>Suda Halkalar</i> (1928)</li><li><i>Akarsu</i> (1933)</li></ul></div>
+      <div><h4>Tanınmış şiirleri</h4><ul><li>“Han Duvarları”</li><li>“Sanat”</li><li>“Çoban Çeşmesi”</li><li>“Bir Ömür Böyle Geçti”</li></ul></div>
+      <div><h4>Tiyatro ve marş</h4><ul><li><i>Canavar</i> (1925)</li><li><i>Akın</i> (1932)</li><li>Onuncu Yıl Marşı (1933, Behçet Kemal Çağlar’la)</li></ul></div>
+    </div>
+    <div class="devam"><a class="dugme" href="#sanat-donem">Dönem ve Şiir →</a><a class="dugme ikincil" href="#sanat-okuma">Okumaya geç</a></div>
+  </article>
+  <p class="altbilgi">Kaynaklar: TDV İslâm Ansiklopedisi, “Çamlıbel, Faruk Nafiz”; Kültür ve Turizm Bakanlığı yazar biyografileri; İnci Enginün, <i>Yeni Türk Edebiyatı (1839–2000)</i>.</p>
+ </div>
+</section>
+
+<!-- ============ 6. SANAT: DÖNEM VE ŞİİR ============ -->
+<section class="sayfa" id="s-sanat-donem" aria-label="Dönem ve şiir bilgisi">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Sanat: Dönem ve Şiir</h2>
+      <p>Kurtuluş Savaşı’nın ardından yeni bir ülke kurulurken sanatçının sorusu: Güzelliği nerede arayacağız?</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+    <div class="kunye">
+      <div><b>1920’ler</b><span>Şiirin yazıldığı dönem: Cumhuriyet’in ilk yılları.</span></div>
+      <div><b>6 dörtlük</b><span>Toplam 24 dize.</span></div>
+      <div><b>7 + 7</b><span>Hece ölçüsü: her dize 14 hece.</span></div>
+      <div><b>abab</b><span>Çapraz kafiye düzeni.</span></div>
+    </div>
+
+    <h3>Şiirin yapısı: Sen ve biz</h3>
+    <p>Şiir baştan sona bir <b>karşıtlık (tezat)</b> üzerine kuruludur. İkinci dörtlükten beşinci dörtlüğe kadar her dörtlüğün <b>ilk iki dizesi “sen”i</b>, <b>son iki dizesi “biz”i</b> anlatır. İlk dörtlük bu karşıtlığı başlatır, son dörtlük ise bir vedayla bağlar.</p>
+    <div class="bolumler alti">
+      <div><small>1. dörtlük</small><h4>Giriş</h4><p>Güzellik yalnız senin bahçende açmaz; bizim diyarımız da binbir bahar saklar.</p></div>
+      <div><small>2. dörtlük</small><h4>Mimari</h4><p>Mozaik ve mabet ↔ sülüs yazı ve yeşil çini.</p></div>
+      <div><small>3. dörtlük</small><h4>Dans</h4><p>Beyaz kelebeğin raksı ↔ dağ gibi zeybek.</p></div>
+      <div><small>4. dörtlük</small><h4>Müzik</h4><p>Orkestra sesleri ↔ acıklı nefesler.</p></div>
+      <div><small>5. dörtlük</small><h4>Heykel ve insan</h4><p>Kadın heykeli ↔ köylünün kıvrılmayan beli.</p></div>
+      <div><small>6. dörtlük</small><h4>Sonuç</h4><p>Anadolu, söylenmemiş bir masal. Ayrılıyor yolumuz!</p></div>
+    </div>
+
+    <div class="iki" style="margin-top:10px">
+      <div>
+        <h3>Şiir bilgisi</h3>
+        <ul class="liste">
+          <li><b>Konu:</b> Sanatın kaynağı. Batı sanatına hayran olana karşı, Anadolu’nun kendi sanatını ve insanını savunmak.</li>
+          <li><b>Tema:</b> Millî sanat, memleket sevgisi.</li>
+          <li><b>Nazım birimi:</b> Dörtlük.</li>
+          <li><b>Ölçü:</b> Hece ölçüsü, 7+7 duraklı 14’lü. <i>Yal-nız se-nin gez-di-ğin / bah-çe-de aç-maz çi-çek</i></li>
+          <li><b>Kafiye düzeni:</b> abab, cdcd… (çapraz kafiye). <i>çiçek / çek</i>, <i>saklar / ayaklar</i></li>
+          <li><b>Dil:</b> Sade, konuşma diline yakın Türkçe. Az sayıda eski kelime (mabet, sülüs, raks, musiki).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Söz sanatları</h3>
+        <ul class="liste">
+          <li><b>Tezat (karşıtlık):</b> Bütün şiir “sen” ile “biz” karşıtlığına dayanır.</li>
+          <li><b>Teşbih (benzetme):</b> “dağ gibi bir zeybek”, “söylenmemiş bir masal gibi Anadolu’muz”.</li>
+          <li><b>İstiare (eğretileme):</b> “beyaz kelebek” (balerin), “bahçe” (Batı’nın sanat dünyası).</li>
+          <li><b>Mübalağa (abartma):</b> “kırk asırlık mabet”, “binbir bahar”.</li>
+          <li><b>Nida ve seslenme:</b> “Arkadaş, …”, ünlem ve üç nokta ile duygunun güçlendirilmesi.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Dönemin edebî ortamı</h3>
+    <p>Şiir, <b>Millî Edebiyat</b> akımının Cumhuriyet’in ilk yıllarındaki devamı içinde yazıldı. 1911’den sonra güçlenen bu akım; sade Türkçeyi, hece ölçüsünü ve konularını <b>halkın hayatından ve Anadolu’dan</b> almayı savundu. Ziya Gökalp’in “halka doğru” düşüncesi bu yönelimi besledi. Kurtuluş Savaşı, aydınların Anadolu’yu ve Anadolu insanını yakından tanımasına yol açtı. Bu dönemde Batı’yı körü körüne taklit etmek eleştirildi, sanatın <b>millî kaynaklardan</b> beslenmesi istendi. “Sanat” şiiri, bu görüşün en bilinen manifestolarından biridir.</p>
+    <p>Bu platformdaki <i>Huzur</i> (1949) ise aynı soruya farklı bir cevap verir: Tanpınar’ın kahramanları Debussy’yi ve Wagner’i sevip Mahur Beste’yi yaşamayı bir “talih” olarak görür. İki eseri birlikte okumak, Türk edebiyatındaki <b>Doğu–Batı tartışmasının</b> iki ayrı sesini duymayı sağlar.</p>
+    <div class="devam"><a class="dugme" href="#sanat-okuma">Etkileşimli okumaya başla →</a><a class="dugme ikincil" href="#sanat-sair">← Şair</a></div>
+  </article>
+  <p class="altbilgi">Kaynaklar: Faruk Nafiz Çamlıbel, “Sanat”; TDV İslâm Ansiklopedisi, “Çamlıbel, Faruk Nafiz” ve “Millî Edebiyat”; İnci Enginün, <i>Yeni Türk Edebiyatı (1839–2000)</i>.</p>
+ </div>
+</section>
+
+<!-- ============ 7. SANAT: ETKİLEŞİMLİ OKUMA ============ -->
+<section class="sayfa" id="s-sanat-okuma" aria-label="Sanat şiiri etkileşimli okuma">
+ <div class="zemin">
+  <div class="okuma-ust">
+    <h2>Sanat <small>Faruk Nafiz Çamlıbel · Şiir</small></h2>
+    <div class="araclar">
+      <div class="ilerleme" aria-live="polite"><span>Keşfedilen: <b class="sayac" id="sanat-sayac">0</b>/19</span><span class="cubuk"><i></i></span></div>
+      <button class="arac" data-arac="kucult" aria-label="Yazıyı küçült">A−</button>
+      <button class="arac" data-arac="buyut" aria-label="Yazıyı büyüt">A+</button>
+      <button class="arac" data-arac="tamekran" aria-label="Tam ekran">⛶</button>
+    </div>
+  </div>
+  <div class="anahtar" aria-label="Renk anahtarı">
+    <span><i style="background:var(--mor)"></i>Sen ve biz</span>
+    <span><i style="background:var(--mavi)"></i>“Sen”in dünyası: Batı ve antik çağ</span>
+    <span><i style="background:var(--kirmizi)"></i>“Biz”im dünyamız: Anadolu</span>
+    <span><i style="background:var(--yesilkoyu)"></i>Sonuç</span>
+  </div>
+  <p class="tebrik">Tebrikler! 19 ifadenin tamamını keşfettiniz. Şimdi aşağıdaki “Bütüncül anlama” sorularıyla şiiri bir bütün olarak düşünün.</p>
+
+  <div class="okuma" id="sanat-okuma-alan">
+    <aside class="panel" id="sanat-panel" aria-label="Açıklama paneli" aria-live="polite" tabindex="-1"></aside>
+    <div class="perde"></div>
+    <article class="metin-kagit">
+      <header><h3>Sanat</h3><p>Faruk Nafiz Çamlıbel · Renkli ifadelere dokunun</p><svg class="ss"><use href="#susleme"/></svg></header>
+      <p class="ipucu"><svg><use href="#i-dokun"/></svg><span>Renkli ve altı noktalı ifadelere dokunun ya da tıklayın. Açıklama, görsel ve bazı ifadelerde <b>ses kaydı</b> <b>solda</b> (telefonda <b>alttan</b>) açılır. Okuduğunuz ifadelerin yanında küçük bir nokta belirir.</span></p>
+      <div class="siir" id="siir">
+<div class="kita"><span class="kno" aria-hidden="true">1</span>
+<p class="dize">Yalnız <span class="w zm" data-z="sen" data-id="sen"><span class="r">senin</span></span> gezdiğin <span class="w" data-id="bahce"><span class="r">bahçede</span></span> açmaz <span class="w" data-id="cicek"><span class="r">çiçek</span></span>,</p>
+<p class="dize"><span class="w zm" data-z="biz" data-id="biz"><span class="r">Bizim</span></span> diyarımız da <span class="w" data-id="binbir"><span class="r">binbir baharı</span></span> saklar!</p>
+<p class="dize">Kolumuzdan tutarak <span class="zm" data-z="sen">sen</span> istersen <span class="zm" data-z="biz">bizi</span> çek,</p>
+<p class="dize">İncinir düz caddede dağda gezen ayaklar.</p>
+</div>
+<div class="kita"><span class="kno" aria-hidden="true">2</span>
+<p class="dize"><span class="zm" data-z="sen">Sen</span> kubbesinde ince bir <span class="w" data-id="mozaik"><span class="r">mozaik</span></span> arar da</p>
+<p class="dize">Gezersin <span class="w" data-id="mabed"><span class="r">kırk asırlık mabedin</span></span> içini,</p>
+<p class="dize"><span class="zm" data-z="biz">Bizi</span> sarsar bir <span class="w" data-id="sulus"><span class="r">sülüs yazı</span></span> görsek duvarda,</p>
+<p class="dize"><span class="zm" data-z="biz">Bize</span> heyecan verir bir parça <span class="w" data-id="cini"><span class="r">yeşil çini</span></span>...</p>
+</div>
+<div class="kita"><span class="kno" aria-hidden="true">3</span>
+<p class="dize"><span class="zm" data-z="sen">Sen</span> <span class="w" data-id="raks"><span class="r">raksına</span></span> dalarken için titrer derinden,</p>
+<p class="dize">Çiçekli bir sahnede bir <span class="w" data-id="kelebek"><span class="r">beyaz kelebeğin</span></span>,</p>
+<p class="dize"><span class="zm" data-z="biz">Bizim</span> de kalbimizi kımıldatır yerinden</p>
+<p class="dize">Toprağa diz vuruşu dağ gibi bir <span class="w" data-id="zeybek"><span class="r">zeybeğin</span></span>.</p>
+</div>
+<div class="kita"><span class="kno" aria-hidden="true">4</span>
+<p class="dize">Fırtınayı andıran <span class="w" data-id="orkestra"><span class="r">orkestra sesleri</span></span></p>
+<p class="dize">Bir ürperiş getirir <span class="zm" data-z="sen">senin</span> sinirlerine,</p>
+<p class="dize">Istırap çekenlerin <span class="w" data-id="nefes"><span class="r">acıklı nefesleri</span></span></p>
+<p class="dize"><span class="zm" data-z="biz">Bizde</span> geçer en hazin bir <span class="w" data-id="musiki"><span class="r">musiki</span></span> yerine!</p>
+</div>
+<div class="kita"><span class="kno" aria-hidden="true">5</span>
+<p class="dize"><span class="zm" data-z="sen">Sen</span> anlayan bir gözle süzersin uzun uzun</p>
+<p class="dize">Yabancı bir şehirde bir <span class="w" data-id="heykel"><span class="r">kadın heykelini</span></span>,</p>
+<p class="dize"><span class="zm" data-z="biz">Biz</span> duyarız en büyük zevkini ruhumuzun</p>
+<p class="dize">Görünce bir <span class="w" data-id="koylu"><span class="r">köylünün kıvrılmayan belini</span></span>...</p>
+</div>
+<div class="kita"><span class="kno" aria-hidden="true">6</span>
+<p class="dize">Başka san'at bilmeyiz, karşımızda dururken</p>
+<p class="dize">Söylenmemiş bir masal gibi Anadolu'muz.</p>
+<p class="dize">Arkadaş, <span class="zm" data-z="biz">biz</span> bu yolda <span class="w" data-id="turku"><span class="r">türküler tuttururken</span></span></p>
+<p class="dize"><span class="zm" data-z="sen">Sana</span> uğurlar olsun... <span class="w" data-id="yol"><span class="r">Ayrılıyor yolumuz</span></span>!</p>
+</div>
+      </div>
+    </article>
+  </div>
+
+  <section class="butun" aria-label="Bütüncül anlama">
+    <div class="parsomen">
+      <div class="sayfa-bas"><h2>Bütüncül anlama</h2><p>İfadeleri tek tek keşfettiniz. Şimdi onları “sen” ve “biz” karşıtlığı içinde birbirine bağlayarak şiirin bütününü düşünün. İfadelere dokunarak açıklamalara geri dönebilirsiniz.</p><svg class="ss"><use href="#susleme"/></svg></div>
+      <div class="temalar">
+        <div class="tema"><h4>Sen ve biz</h4><p>Şiirin iki sesi ve vardığı sonuç.</p>
+          <div class="cipler" data-grup="sen,biz,bahce,cicek,binbir,yol"></div>
+          <ol><li>“Sen” kimdir? Şiirden üç ipucuyla açıklayın.</li><li>Şair “ben” yerine neden “biz” diyor?</li><li>Şiir bir kavgayla mı, bir vedayla mı bitiyor? “Sana uğurlar olsun” sözünü yorumlayın.</li></ol></div>
+        <div class="tema"><h4>Bakmak ve duymak</h4><p>Taş, yazı, çini ve insan: Güzelliği nerede buluyoruz?</p>
+          <div class="cipler" data-grup="mozaik,mabed,sulus,cini,heykel,koylu"></div>
+          <ol><li>“Sen” için kullanılan fiilleri (arar, gezersin, süzersin) “biz” için kullanılan fiillerle (sarsar, heyecan verir, duyarız) karşılaştırın.</li><li>Şair heykelin karşısına neden yaşayan bir insanı koyuyor?</li><li>Mozaiğin Anadolu’daki örneklerini düşünün: Şiirdeki ayrım bu kadar keskin olabilir mi?</li></ol></div>
+        <div class="tema"><h4>Ses ve hareket</h4><p>Dans ve müzik üzerinden iki duyarlılık.</p>
+          <div class="cipler" data-grup="raks,kelebek,zeybek,orkestra,nefes,musiki,turku"></div>
+          <ol><li>Orkestra ve nefesli çalgı kayıtlarını dinleyin. Hangisi “ürperiş”, hangisi “hüzün” veriyor?</li><li>Beyaz kelebek ile dağ gibi zeybek arasındaki karşıtlıkları sıralayın.</li><li>Türkü, şiirin adı olan “sanat” kelimesine nasıl bir anlam katıyor?</li></ol></div>
+      </div>
+      <div class="karsit-kutu" id="sanat-karsit"></div>
+      <div class="metinler-arasi"><h4>Metinler arası: Huzur ile karşılaştırın</h4>
+        <p>Faruk Nafiz “Ayrılıyor yolumuz!” derken Tanpınar, <i>Huzur</i>’da “Debussy’yi, Wagner’i sevmek ve Mahur Beste’yi yaşamak, bu bizim talihimizdi.” der. Biri iki yolun ayrıldığını, öteki iki dünyanın bir arada yaşanabileceğini söyler. Siz hangi görüşe daha yakınsınız? İki eserden birer alıntıyla bir paragraf yazın.</p>
+        <a class="dugme" href="#okuma">Huzur’daki “talih” ifadesine git →</a></div>
+      <details class="ogretmen">
+        <summary>Öğretmen için: kullanım önerisi</summary>
+        <ol>
+          <li><b>Okuma öncesi (5 dk):</b> Öğrencilere “Sizce sanat eseri denince ne akla gelir: bir tablo mu, bir türkü mü, bir halı mı?” diye sorun. Cevapları tahtada iki sütunda toplayın.</li>
+          <li><b>İlk okuma (10 dk):</b> Şiiri panel açmadan, ölçüye dikkat ederek sesli okuyun. Öğrenciler “sen” ve “biz”e ait sözcükleri ayrı renklerle not etsin. Panelde “Şiirde göster” düğmesiyle kontrol edebilirler.</li>
+          <li><b>Keşif (15 dk):</b> Öğrenciler ifadelere dokunarak görsel ve sesleri incelesin. Orkestra ve nefesli çalgı kayıtlarını akıllı tahtada art arda dinletin.</li>
+          <li><b>Bütüncül anlama (15 dk):</b> Üç tema grubunu üç gruba dağıtın; karşıtlık tablosunu birlikte tamamlayın. Ödev olarak Huzur ile metinler arası karşılaştırmayı verin.</li>
+        </ol>
+        <p><b>Türkiye Yüzyılı Maarif Modeli ile ilişki:</b> Uygulama; bağlamdan anlam çıkarma, söz varlığını geliştirme, karşılaştırma yapma, metinler arası ve kültürler arası bağlantı kurma, eleştirel düşünme ve estetik algı becerilerini öne çıkarır. Öğrenci, millî ve manevi değerleri (hat, çini, zeybek, türkü) tanırken başka kültürlerin sanatına da açık, gerekçeli bir bakış geliştirmeye yönlendirilir; “Düşün” soruları tek doğru cevabı olmayan, öğrencinin kendi yorumunu kurduğu sorulardır.</p>
+        <p><b>Not:</b> Şiirin yayım bilgisini ve metnini ders kitabınızdaki künyeyle karşılaştırmanız önerilir. Görsel ve seslerin lisans bilgileri her açıklamanın altında yer alır.</p>
+      </details>
+    </div>
+  </section>
+  <p class="altbilgi">Metin: Faruk Nafiz Çamlıbel, “Sanat”. Şiir, proje ekibinin hazırladığı ders metninden değiştirilmeden aktarılmıştır. Açıklamalar eğitim amaçlıdır. Görseller ve ses kayıtları Wikimedia Commons’tan, belirtilen özgür lisanslarla kullanılmıştır.<br>TÜBİTAK 2204-A · “Yeni Nesil Dijital Okuma: Etkileşimli Metinlerle Bütüncül Anlama”</p>
+ </div>
+</section>
+
 </main>
 
-<script src="js/data.js?v=3"></script>
-<script src="js/gorseller.js?v=3"></script>
-<script src="js/app.js?v=3"></script>
+<script src="js/data.js?v=4"></script>
+<script src="js/gorseller.js?v=4"></script>
+<script src="js/sanat-data.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
 </body>
 </html>
