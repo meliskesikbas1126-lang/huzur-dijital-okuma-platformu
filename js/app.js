@@ -298,5 +298,11 @@
     $('#portre-alt').textContent = 'Ahmet Hamdi Tanpınar. ' + (b.lisans || '');
   }
 
+  const SG = window.SANAT_GORSEL || {};
+  if (SG['img/camlibel.jpg']) { // uygun lisanslı bir fotoğraf eklenirse monogramın yerine geçer
+    $('#portre-fnc').innerHTML = `<img src="img/camlibel.jpg" alt="Faruk Nafiz Çamlıbel’in portre fotoğrafı" onerror="this.remove()">`;
+    $('#portre-fnc-alt').textContent = 'Faruk Nafiz Çamlıbel. ' + (SG['img/camlibel.jpg'].lisans || '');
+  }
+
   goster();
 }

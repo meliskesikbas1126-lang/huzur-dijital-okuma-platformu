@@ -28,5 +28,8 @@ window.HUZUR_GORSEL = {
     lisans: "Fotoğraf: Heyamsoni · CC0 · Wikimedia Commons: Küçük Çamlıca Korusu.jpg" },
   "img/libade.jpg": {
     alt_yazi: "Çamlıca Tepesi ve eteklerindeki semtler (günümüz). Libadiye bu tepelerin eteğinde, Üsküdar’a doğru uzanır; eskiden bağ ve bahçelerle kaplıydı.",
-    lisans: "Fotoğraf: Artemco · CC BY-SA 4.0 · Wikimedia Commons: Çamlıca Tepesi.jpg" }
+    lisans: "Fotoğraf: Artemco · CC BY-SA 4.0 · Wikimedia Commons: Çamlıca Tepesi.jpg" },
+  "img/tanpinar.jpg": {
+    alt_yazi: "Ahmet Hamdi Tanpınar",
+    lisans: "TBMM milletvekili albümündeki fotoğrafı (1940’lar). Kamuya açık (public domain) · Wikimedia Commons" }
 };
