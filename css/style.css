@@ -273,6 +273,20 @@ body:not([data-eser=huzur]) [data-icin=huzur],body:not([data-eser=sanat]) [data-
 .ses .lis{margin:6px 0 0;font-size:12.5px;color:#aebbd0}
 .ses.yok .ses-arac button,.ses.yok .ses-ilerle{opacity:.4;pointer-events:none}
 
+/* Huzur: romanın özeti */
+.kisaca{background:var(--lac);color:var(--par);border-radius:16px;padding:18px 22px;background-image:radial-gradient(circle at 100% 0,rgba(217,180,101,.28),transparent 55%)}
+.kisaca h3{color:var(--altin2);margin:0 0 6px}
+.kisaca p{margin:0;font-size:17px;line-height:1.7}
+.ozet-bolumler{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+.ozet-bolum{background:#fffaf0;border:1px solid var(--par3);border-radius:16px;padding:16px 20px;border-top:6px solid var(--lac2)}
+.ozet-bolum.secili{background:#fdf0d2;border-top-color:var(--altin)}
+.ob-bas small{color:var(--altin);font-weight:700;font-size:13.5px}
+.ob-bas h4{margin:2px 0 8px;font:700 30px/1 var(--baslik);color:var(--lac)}
+.ozet-bolum p{margin:0 0 10px;font-size:16px}
+.ozet-bolum .ob-not{margin:0;font-size:14.5px;color:var(--mur2);border-top:1px dashed var(--par3);padding-top:8px}
+.ozet-bolum .ob-not .etiket{margin:0 6px 4px 0}
+@media (max-width:900px){.ozet-bolumler{grid-template-columns:minmax(0,1fr)}}
+
 /* gömülü video */
 .video-kutu{background:var(--lac);color:var(--par);border-radius:14px;padding:14px 16px}
 .video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#06101f radial-gradient(circle at 50% 40%,rgba(217,180,101,.25),transparent 60%)}

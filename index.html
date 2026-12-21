@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body data-gorunum="giris" data-eser="ana">
 
@@ -21,6 +21,7 @@
   <symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" fill="currentColor"/></symbol>
   <symbol id="i-donem" viewBox="0 0 24 24"><path d="M12 2l10 5H2zM4 9h3v9H4zm6.5 0h3v9h-3zM17 9h3v9h-3zM2 20h20v2H2z" fill="currentColor"/></symbol>
   <symbol id="i-oku" viewBox="0 0 24 24"><path d="M12 6C9.5 4 6 3.5 2 4.2v14c4-.7 7.5-.2 10 1.8 2.5-2 6-2.5 10-1.8v-14C18 3.5 14.5 4 12 6zm-1 11.4C9 16.3 6.6 16 4 16.2V6c2.6-.2 5 .3 7 1.6zm9-1.2c-2.6-.2-5 .1-7 1.2V7.6c2-1.3 4.4-1.8 7-1.6z" fill="currentColor"/></symbol>
+  <symbol id="i-ozet" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 11h8M9 15h8M9 19h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-dokun" viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4.5c0 3.6-2.4 6.5-6 6.5-2.6 0-4.1-1.2-5.4-3.2L4.2 15a1.5 1.5 0 0 1 2.4-1.8L9 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -33,6 +34,7 @@
     <a href="#giris"><svg><use href="#i-ev"/></svg>Ana Sayfa</a>
     <a href="#yazar"><svg><use href="#i-kisi"/></svg>Yazar Hakkında</a>
     <a href="#donem"><svg><use href="#i-donem"/></svg>Dönem ve Eser</a>
+    <a href="#ozet"><svg><use href="#i-ozet"/></svg>Romanın Özeti</a>
     <a href="#okuma"><svg><use href="#i-oku"/></svg>Etkileşimli Okuma</a>
     <a class="diger" href="#sanat-okuma"><svg><use href="#i-oku"/></svg>Diğer eser: Sanat</a>
   </nav>
@@ -52,7 +54,7 @@
 <header class="ust">
   <a class="marka" href="#giris" aria-label="Ana sayfa"><svg><use href="#kitap"/></svg><b data-icin="huzur">Huzur</b><b data-icin="sanat">Sanat</b></a>
   <nav aria-label="Huzur sayfaları" data-icin="huzur">
-    <a href="#yazar">Yazar</a><a href="#donem">Eser</a><a href="#okuma">Okuma</a>
+    <a href="#yazar">Yazar</a><a href="#donem">Eser</a><a href="#ozet">Özet</a><a href="#okuma">Okuma</a>
   </nav>
   <nav aria-label="Sanat sayfaları" data-icin="sanat">
     <a href="#sanat-sair">Şair</a><a href="#sanat-donem">Şiir</a><a href="#sanat-okuma">Okuma</a>
@@ -124,7 +126,7 @@
           <h2>Huzur</h2>
           <p class="kim">Ahmet Hamdi Tanpınar</p>
           <p class="ozet">İstanbul, Boğaz ve musiki arasında bir aşk; Doğu ile Batı arasında bir kuşak. Seçilen bölümde <b>17 etkileşimli ifade</b>.</p>
-          <div class="dugmeler"><a class="dugme" href="#okuma">Okumaya Başla</a><a class="dugme ikincil" href="#yazar">Yazar</a><a class="dugme ikincil" href="#donem">Dönem ve Eser</a></div>
+          <div class="dugmeler"><a class="dugme" href="#okuma">Okumaya Başla</a><a class="dugme ikincil" href="#yazar">Yazar</a><a class="dugme ikincil" href="#donem">Dönem ve Eser</a><a class="dugme ikincil" href="#ozet">Özet</a></div>
         </article>
         <article class="eser-kart">
           <p class="tur">Şiir · 1920’ler</p>
@@ -241,9 +243,67 @@
     <p>Huzur, Cumhuriyet döneminin ilk yarısında, 1940’ların sonunda yazıldı. Bu yıllarda roman ve hikâyede köy hayatını, toplumsal sorunları ve sınıf meselelerini anlatan <b>toplumcu gerçekçi</b> eserler güçlüydü. Tanpınar ise bireyin iç dünyasına, zamana, sanata ve kültürel kimliğe yöneldi. Bu yüzden Huzur ilk yayımlandığında az ilgi gördü; sonraki kuşaklar tarafından yeniden keşfedilerek <b>Türk romanının en önemli eserlerinden biri</b> kabul edildi. Roman, Türkçede “psikolojik roman” ve “modernist roman” denince akla gelen ilk örneklerdendir.</p>
     <h3>Seçilen bölüm hakkında</h3>
     <p>Okuyacağınız bölüm, Mümtaz ile Nuran’ın aşkının anlatıldığı dünyadan alınmış parçalardan oluşur; parçalar arasındaki geçiş <b>*</b> işaretiyle gösterilmiştir. İlk parçada Nuran’ın sevgi anlayışı, sonrakilerde ise bir fotoğraf üzerine yapılan konuşma, Kandilli’ye birlikte yapılan ilk yolculuk ve Debussy plakları için yapılan davet yer alır.</p>
-    <div class="devam"><a class="dugme" href="#okuma">Etkileşimli okumaya başla →</a><a class="dugme ikincil" href="#yazar">← Yazar</a></div>
+    <div class="devam"><a class="dugme" href="#ozet">Romanın özeti →</a><a class="dugme ikincil" href="#okuma">Etkileşimli okumaya geç</a><a class="dugme ikincil" href="#yazar">← Yazar</a></div>
   </article>
   <p class="altbilgi">Kaynaklar: A. H. Tanpınar, <i>Huzur</i> (Dergâh Yayınları); TDV İslâm Ansiklopedisi, “Tanpınar, Ahmet Hamdi”; Berna Moran, <i>Türk Romanına Eleştirel Bir Bakış</i> I.</p>
+ </div>
+</section>
+
+<!-- ============ HUZUR: ROMANIN ÖZETİ ============ -->
+<section class="sayfa" id="s-ozet" aria-label="Huzur romanının özeti">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Huzur: Romanın Özeti</h2>
+      <p>Okuyacağınız bölüm, romanın ortasından alınmış kısa bir parçadır. Bu sayfa, parçayı romanın bütünü içinde anlamanıza yardım eder.</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+
+    <div class="kisaca">
+      <h3>Kısaca</h3>
+      <p>Genç bir edebiyat araştırmacısı olan <b>Mümtaz</b>, İstanbul’da <b>Nuran</b> adlı bir kadına âşık olur. Boğaziçi’nde, eski semtlerde ve musiki eşliğinde geçen bu aşk, bir yıl sonra geçmişten gelen engeller ve <b>Suad</b>’ın hayatlarına girmesiyle sona erer. Roman, İkinci Dünya Savaşı’nın başladığı günlerde, yalnız kalmış Mümtaz’ın iç dünyasında biter. Tanpınar bu hikâyeyle hem bir aşkı hem de <b>Doğu ile Batı arasında kalmış bir kuşağın</b> huzur arayışını anlatır.</p>
+    </div>
+
+    <h3>Dört bölümde roman</h3>
+    <p>Roman düz bir sırayla anlatılmaz. Birinci ve dördüncü bölüm 1939 yazının son günlerinde geçer. İkinci ve üçüncü bölümde ise <b>geriye dönülerek</b> bir yıl önce başlayan aşk anlatılır. Okuyucu önce sonucu, yani Mümtaz’ın yalnızlığını görür; nedenini sonra öğrenir.</p>
+    <div class="ozet-bolumler">
+      <div class="ozet-bolum">
+        <div class="ob-bas"><small>I. bölüm · 1939, savaşın arifesi</small><h4>İhsan</h4></div>
+        <p>Mümtaz’ın ağabeyi gibi olan ve onu yetiştiren İhsan ağır hastadır (zatürre). Mümtaz, ilaç ve hastabakıcı bulmak için İstanbul’un eski semtlerinde, çarşılarında dolaşır. Bir yandan radyolarda ve gazetelerde savaş haberleri konuşulmaktadır. Okuyucu, Mümtaz’ın Nuran’dan ayrıldığını ve derin bir acı içinde olduğunu sezer ama nedenini henüz bilmez.</p>
+        <p class="ob-not"><b>Bu bölümde dikkat:</b> Şehir ve tarih. Mümtaz, İstanbul’un camilerinde, eski evlerinde ve insanlarında geçmişle bugünün bağını arar.</p>
+      </div>
+      <div class="ozet-bolum secili">
+        <div class="ob-bas"><small>II. bölüm · Bir yıl önce</small><h4>Nuran</h4></div>
+        <p>Mümtaz, Adalar vapurunda Nuran’la tanışır. Nuran eşi Fahir’den ayrılmış, küçük kızı Fatma’yla yaşayan, eski bir İstanbul ailesinden gelen zarif bir kadındır. İkisi arasında güçlü bir aşk başlar. Boğaz’da sandal gezileri, mehtap geceleri, Kandilli’deki evler, eski semtler ve özellikle <b>musiki</b> bu aşkın parçası olur. Nuran’ın ailesinden gelen <b>Mahur Beste</b>, aşklarının sembolüne dönüşür.</p>
+        <p class="ob-not"><span class="etiket">Okuduğunuz parça bu bölümden</span> Nuran’ın sevgide özgürlüğe verdiği önem, Kandilli’ye birlikte yapılan ilk yolculuk ve Debussy plakları için yapılan davet bu bölümde anlatılır.</p>
+      </div>
+      <div class="ozet-bolum">
+        <div class="ob-bas"><small>III. bölüm · Aşkın sarsılması</small><h4>Suad</h4></div>
+        <p>Nuran’ın akrabası Suad, hasta (verem), karamsar ve alaycı bir aydındır. Hayatlarına girmesiyle aşkın huzuru bozulur: Suad, Nuran’a duyduğu ilgiyi bir mektupla açığa vurur. Bu sırada Nuran’ın eski eşi Fahir geri dönmek ister; kızı Fatma da Mümtaz’ı kabullenemez. Kızının mutluluğunu düşünen Nuran, sonunda Mümtaz’dan ayrılarak eski hayatına döner. Suad’ın trajik ölümü de Mümtaz’ın üzerinde ağır bir iz bırakır.</p>
+        <p class="ob-not"><b>Bu bölümde dikkat:</b> Suad, Mümtaz’ın inandığı her şeyi (aşk, sanat, gelenek) sorgulayan bir karşı sestir.</p>
+      </div>
+      <div class="ozet-bolum">
+        <div class="ob-bas"><small>IV. bölüm · Yeniden 1939</small><h4>Mümtaz</h4></div>
+        <p>Roman birinci bölümdeki güne geri döner. Gece evde yalnız kalan Mümtaz, hayalinde Suad’la uzun bir tartışmaya girer: hayat, ölüm, aşk, sanat ve savaş üzerine. Mümtaz, yaşadığı acılara rağmen hayata, sanata ve insanlara bağlı kalmak ister. Roman, savaşın başladığı haberinin geldiği sırada Mümtaz’ın bilincini yitirmesiyle, <b>açık uçlu</b> bir biçimde biter.</p>
+        <p class="ob-not"><b>Bu bölümde dikkat:</b> Bilinç akışı ve iç monolog. Olaylar azalır, düşünceler ve hayaller öne çıkar.</p>
+      </div>
+    </div>
+
+    <div class="iki" style="margin-top:10px">
+      <div>
+        <h3>Romanın adı neden “Huzur”?</h3>
+        <p>Romanın kişileri huzuru arar ama bulamaz. Mümtaz için huzur; aşkta, musikide, İstanbul’da ve geçmişle bugünü birleştirebilen bir hayatta saklıdır. Savaşın yaklaştığı, aşkın bittiği ve kuşkuların arttığı bir dönemde bu huzur kırılgan bir hayale dönüşür. Ad, bu yüzden biraz da <b>eksik olanı</b> anlatır.</p>
+      </div>
+      <div>
+        <h3>Ana düşünce</h3>
+        <p>Tanpınar’a göre insan ve toplum, ne geçmişi bütünüyle reddederek ne de ona kapanarak huzur bulabilir. Asıl mesele, <b>geçmişin değerlerini yeni bir hayatın içinde sürdürebilmektir</b>. Okuduğunuz parçadaki son cümle bu düşüncenin özeti gibidir: “Debussy’yi, Wagner’i sevmek ve Mahur Beste’yi yaşamak, bu bizim talihimizdi.”</p>
+      </div>
+    </div>
+
+    <div class="dusun" style="margin-top:22px"><h4>Okumadan önce düşünün</h4><p>Okuyacağınız parça, aşkın en mutlu günlerinden alınmıştır; ama romanın sonunda bu aşkın bittiğini artık biliyorsunuz. Bu bilgi, parçayı okurken neye dikkat etmenizi sağlayabilir?</p></div>
+    <div class="devam"><a class="dugme" href="#okuma">Etkileşimli okumaya başla →</a><a class="dugme ikincil" href="#donem">← Dönem ve Eser</a></div>
+  </article>
+  <p class="altbilgi">Özet, 9. sınıf öğrencileri için sadeleştirilmiştir. Kaynaklar: A. H. Tanpınar, <i>Huzur</i> (Dergâh Yayınları); Berna Moran, <i>Türk Romanına Eleştirel Bir Bakış</i> I; TDV İslâm Ansiklopedisi, “Tanpınar, Ahmet Hamdi”.</p>
  </div>
 </section>
 
@@ -538,6 +598,6 @@
 <script src="js/data.js?v=6"></script>
 <script src="js/gorseller.js?v=5"></script>
 <script src="js/sanat-data.js?v=5"></script>
-<script src="js/app.js?v=6"></script>
+<script src="js/app.js?v=7"></script>
 </body>
 </html>
