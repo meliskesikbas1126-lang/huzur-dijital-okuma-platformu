@@ -374,32 +374,13 @@ body:not([data-eser=huzur]) [data-icin=huzur],body:not([data-eser=sanat]) [data-
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.yan,.ust,.araclar,.panel,.perde,.ipucu{display:none!important}main{margin:0}.zemin{background:#fff}}
 
-/* ---------- Beş Hececiler bölümü ---------- */
-.parsomen.hece{--hp:clamp(20px,3.4vw,48px);max-width:1500px;padding:var(--hp) var(--hp) 0;overflow:hidden;background-color:#f6ead0;outline:2px solid rgba(184,138,46,.55);outline-offset:-12px}
-.hece-firca{display:block;margin:0 auto 18px;width:fit-content;padding:.18em 1.6em .22em;color:#fff;font-family:var(--serif);font-weight:700;letter-spacing:.03em;text-align:center;
-  background:linear-gradient(90deg,transparent,var(--lac) 9%,var(--lac2) 50%,var(--lac) 91%,transparent);border-bottom:3px solid var(--altin2);border-radius:4px;font-size:clamp(26px,3.4vw,52px)}
-.hece-ust{display:grid;grid-template-columns:minmax(240px,1fr) 2.3fr;gap:24px;align-items:center}
-.hece-kutu{background:rgba(251,243,223,.75);border:2px solid #c9a96a;border-radius:16px;padding:18px 22px;box-shadow:0 4px 12px rgba(90,60,20,.15)}
-.hece-kim{background:#f5e6c4;border-color:#d7b97c;transform:rotate(-.6deg)}
-.hece-kim .hece-firca{font-size:clamp(22px,2.4vw,38px);margin-bottom:10px}
-.hece-kim p{margin:0;font-size:clamp(17px,1.6vw,26px);line-height:1.45;text-align:left}
-.hece-sairler{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.hece-sair{margin:0;background:#f3e2bd;border:2px solid #c9a96a;border-radius:20px;padding:6px;box-shadow:0 4px 10px rgba(90,60,20,.25);text-align:center}
-.hece-sair img{display:block;width:100%;aspect-ratio:21/22;object-fit:cover;border-radius:16px 16px 6px 6px}
-.hece-sair figcaption{margin-top:-14px;position:relative;background:#f7ead0;border:2px solid #c9a96a;border-radius:16px;padding:4px 2px;font-family:var(--baslik);font-weight:700;color:var(--lac);line-height:1.1;font-size:clamp(13px,1.35vw,22px)}
-.hece-alt{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
-.hece-serit{display:flex;align-items:center;gap:.5em;margin:-38px 0 12px -6px;width:fit-content;max-width:100%;padding:.15em 1.2em .15em .2em;background:linear-gradient(180deg,var(--lac2),var(--lac));color:#fff;border-radius:999px;border:2px solid var(--altin);font-family:var(--serif);font-size:clamp(18px,1.9vw,34px);letter-spacing:.02em;white-space:nowrap}
-.hece-ikon{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--lac);border:3px solid var(--altin2);color:var(--altin2);font-size:.9em;flex:none}
-.hece-ikon svg{width:1.1em;height:auto}
-.hece-alt ul{list-style:none;margin:0;padding:0;font-size:clamp(16px,1.5vw,24px);line-height:1.5}
-.hece-alt li{position:relative;padding-left:1.5em;margin:.25em 0}
-.hece-yildiz li::before{content:"✦";position:absolute;left:0;color:var(--lac)}
-.hece-tik li::before{content:"✔";position:absolute;left:0;color:var(--lac)}
-.hece .devam{margin:26px 0 6px}
-.hece-manzara{display:block;width:calc(100% + 2 * var(--hp));margin:14px calc(-1 * var(--hp)) 0;max-width:none;height:auto}
+/* ---------- Beş Hececiler sayfası ---------- */
+.hece-sairler{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);margin:28px 0 10px}
+.hece-sairler figure{margin:0;text-align:center}
+.hece-sairler .portre{border-width:4px}
+.hece-sairler figcaption{margin-top:8px;font:700 clamp(15px,1.4vw,21px)/1.15 var(--baslik);color:var(--lac)}
+.iki.esit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 @media (max-width:900px){
-  .hece-sairler{gap:8px}
-  .hece-ust,.hece-alt{grid-template-columns:1fr}
-  .hece-sairler{grid-template-columns:repeat(3,1fr)}
-  .hece-alt{gap:44px}
+  .hece-sairler{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .iki.esit{grid-template-columns:minmax(0,1fr);gap:0}
 }
