@@ -14,7 +14,7 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "bahce", ifade: "bahçede", baslik: "Bahçe", tur: "İmge · Batı", renk: "bati",
-  medya: [{ tur: "foto", src: "img/sanat/bahce.jpg", alt: "Versay Sarayı’nın geometrik düzenli bahçeleri" }],
+  medya: [{ tur: "foto", src: "img/sanat/bahce-yeni.jpg", alt: "Versay Sarayı ve önündeki geometrik düzenli çiçek tarhları" }],
   anlam: "<b>Bahçe</b>: Çiçek, ağaç ya da sebze yetiştirilen, çevresi belirli, çoğu zaman insan eliyle düzenlenmiş alan.",
   metin: "“Yalnız senin gezdiğin bahçede açmaz çiçek” dizesinde bahçe, <b>Batı’nın kültür ve sanat dünyasını</b> temsil eder. Şair muhatabına şunu söyler: Güzellik yalnızca senin hayran olduğun o bahçede açmaz. Batı’yı doğrudan söylemek yerine bahçe imgesini kullanır. Bu bir <b>istiare (eğretileme)</b> örneğidir.",
   arka: "Görseldeki Versay (Versailles) bahçeleri 17. yüzyılda Fransa’da yapılmıştır. Cetvelle çizilmiş gibi düzenli yolları, simetrik çiçek tarhları ve havuzlarıyla Batı’nın <b>kurallı ve planlı</b> sanat anlayışının simgelerinden biridir. Şiirde bahçenin karşısına bir sonraki dizede “binbir bahar” saklayan geniş bir <b>diyar</b> konur. Bir yanda çevrili ve düzenlenmiş bir alan, öbür yanda sınırları olmayan bir ülke vardır.",
@@ -41,7 +41,7 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "binbir", ifade: "binbir baharı", baslik: "Binbir bahar", tur: "İmge · Anadolu", renk: "anadolu",
-  medya: [{ tur: "foto", src: "img/sanat/binbir-bahar.jpg", alt: "Ege’de bir tepede, yabani otlar arasında açmış gelincik" }],
+  medya: [{ tur: "foto", src: "img/sanat/binbir-bahar-yeni.jpg", alt: "Karlı dağların eteğinde rengârenk çiçeklerle kaplı bir yayla yamacı" }],
   anlam: "<b>Binbir</b>, Türkçede kesin bir sayı değil, <b>“sayısız, pek çok”</b> anlamı taşır (Binbir Gece Masalları, Binbirkilise). <b>Bahar</b> ilkbahar demektir; mecazen tazelik, güzellik ve canlılık dönemini anlatır.",
   metin: "“Bizim diyarımız da binbir baharı saklar!” Anadolu, sayısız güzelliği içinde taşır. Buradaki önemli fiil “<b>saklar</b>”dır: Bu güzellikler vardır ama gizlidir, henüz keşfedilmemiştir. Ünlem işareti, şairin bu konudaki coşkusunu ve kararlılığını gösterir.",
   arka: "“Saklı güzellik” düşüncesi şiirin sonunda yeniden karşımıza çıkar: Anadolu “<b>söylenmemiş bir masal</b>” gibidir. Yani şaire göre Anadolu’nun güzelliğini anlatmak sanatçının görevidir. Millî Edebiyat döneminde birçok yazar ve şair bu düşünceyle İstanbul dışına, Anadolu’ya yöneldi. Faruk Nafiz’in “Han Duvarları” şiiri de bir Anadolu yolculuğunu anlatır.",
@@ -61,59 +61,55 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "mabed", ifade: "kırk asırlık mabedin", baslik: "Mabet (mabed)", tur: "Mimari · Batı imgesi", renk: "bati",
-  medya: [{ tur: "foto", src: "img/sanat/mabed.jpg", alt: "Atina’daki Partenon tapınağı" }],
+  medya: [{ tur: "foto", src: "img/sanat/mabed-yeni.jpg", alt: "Altın süslemeli, avizeli eski bir mabedin iç mekânı" }],
   anlam: "<b>Mabet</b> (eski yazılışıyla mabed): Tapınak, ibadethane, ibadet edilen yer. Arapça “ibadet” kelimesiyle aynı köktendir. <b>Kırk asır</b> ise kırk yüzyıl, yani dört bin yıl demektir.",
   metin: "Muhatap, “kırk asırlık” bir tapınağın içini gezer. Kırk asır kesin bir yaş değil, <b>çok eski</b> anlamında bir abartıdır (mübalağa). Şair, “sen”in güzelliği yaşayan hayatta değil, <b>geçmişin büyük anıtlarında</b> aradığını söyler.",
-  arka: "Görseldeki <b>Partenon</b>, MÖ 5. yüzyılda Atina’da yapılmış bir tapınaktır. Batı, Antik Yunan ve Roma sanatını kendi kökü sayar. 17.–19. yüzyıllarda Avrupalı sanatçı ve aydınların İtalya ve Yunanistan’daki antik kalıntıları gezmesi (“Grand Tour”), sanat eğitiminin bir parçası kabul edilirdi. Şiirdeki “sen” de bu geleneğin içindedir. Şair buna karşılık bir sonraki dizede “biz”in bir camide, bir çeşmede görebileceği <b>sülüs yazıyı</b> koyar.",
+  arka: "Atina’daki <b>Partenon</b>, MÖ 5. yüzyılda yapılmış bir tapınaktır. Batı, Antik Yunan ve Roma sanatını kendi kökü sayar. 17.–19. yüzyıllarda Avrupalı sanatçı ve aydınların İtalya ve Yunanistan’daki antik kalıntıları gezmesi (“Grand Tour”), sanat eğitiminin bir parçası kabul edilirdi. Şiirdeki “sen” de bu geleneğin içindedir. Şair buna karşılık bir sonraki dizede “biz”in bir camide, bir çeşmede görebileceği <b>sülüs yazıyı</b> koyar.",
   dusun: "Şair “sen”in tarafına dev bir tapınağı, “biz”in tarafına ise duvardaki bir yazıyı ve “bir parça” çiniyi koyuyor. Bu büyüklük farkı bilerek mi seçilmiş olabilir?",
   kaynak: "TDK Güncel Türkçe Sözlük, “mabet”, “asır”; Encyclopaedia Britannica, “Parthenon”."
 },
 {
   id: "sulus", ifade: "sülüs yazı", baslik: "Sülüs yazı", tur: "Hat sanatı · Anadolu imgesi", renk: "anadolu",
-  medya: [{ tur: "foto", src: "img/sanat/sulus.jpg", alt: "Sultan II. Mahmud imzalı hat levhası" }],
+  medya: [{ tur: "foto", src: "img/sanat/sulus-yeni.jpg", alt: "Bir caminin duvarında yeşil zemin üzerine altın renkli büyük hat levhası" }],
   anlam: "<b>Sülüs</b>: İslam hat (güzel yazı) sanatının en önemli yazı türlerinden biri. Kelime Arapçada “üçte bir” demektir. Harfleri yuvarlak, gösterişli ve dengelidir. Büyük boyutta yazılan türüne <b>celî sülüs</b> denir.",
   metin: "“Bizi sarsar bir sülüs yazı görsek duvarda” Bir cami, türbe ya da çeşme duvarındaki yazı, “biz”i derinden etkiler. “<b>Sarsmak</b>” çok güçlü bir fiildir: Muhatap mozaiği “arar”, biz ise yazıyı görünce sarsılırız. Şair kendi medeniyetinin sanatına karşı duyulan <b>coşkulu bağlılığı</b> anlatır.",
-  arka: "Sülüs, Osmanlı mimarisinde kitabelerde, cami kubbelerinde ve levhalarda en çok kullanılan yazıdır. <b>Şeyh Hamdullah</b>, <b>Hâfız Osman</b>, <b>Mustafa Râkım</b> ve <b>Kazasker Mustafa İzzet</b> bu sanatın ünlü ustalarıdır. Görseldeki levhayı Sultan II. Mahmud imzalamıştır; padişah aynı zamanda iyi bir hattattı. Hat sanatı yalnızca okunacak bir yazı değil, aynı zamanda <b>görsel bir sanat eseridir</b>. Harf okumayı bilmeyen biri bile onun dengesinden ve ritminden etkilenebilir.",
+  arka: "Sülüs, Osmanlı mimarisinde kitabelerde, cami kubbelerinde ve levhalarda en çok kullanılan yazıdır. <b>Şeyh Hamdullah</b>, <b>Hâfız Osman</b>, <b>Mustafa Râkım</b> ve <b>Kazasker Mustafa İzzet</b> bu sanatın ünlü ustalarıdır. Hat sanatı yalnızca okunacak bir yazı değil, aynı zamanda <b>görsel bir sanat eseridir</b>. Harf okumayı bilmeyen biri bile onun dengesinden ve ritminden etkilenebilir.",
   dusun: "Bir yazı insanı nasıl “sarsabilir”? Anlamıyla mı, biçimiyle mi, yoksa bulunduğu yerin havasıyla mı? Görseldeki levhaya bakarak cevap verin.",
   kaynak: "TDV İslâm Ansiklopedisi, “Sülüs” ve “Hat” maddeleri."
 },
 {
   id: "cini", ifade: "yeşil çini", baslik: "Çini", tur: "Süsleme sanatı · Anadolu imgesi", renk: "anadolu",
-  medya: [
-    { tur: "foto", src: "img/sanat/cini-yesilturbe.jpg", alt: "Bursa Yeşil Türbe’nin turkuaz çinilerle kaplı dış cephesi" },
-    { tur: "foto", src: "img/sanat/cini-detay.jpg", alt: "Yeşil Türbe’nin içinden renkli çini panolar" }],
+  medya: [{ tur: "foto", src: "img/sanat/cini-yeni.jpg", alt: "Altıgen turkuaz çiniler arasında desenli bir çini madalyon" }],
   anlam: "<b>Çini</b>: Yüzeyi desenlenip sırlanarak yüksek ısıda pişirilen seramik levha veya kap. Özellikle duvarları kaplamak için kullanılır.",
   metin: "“Bize heyecan verir bir parça yeşil çini...” Dikkat edin: Koca bir tapınak değil, <b>“bir parça”</b> çini yeter. Küçük bir çini parçası bile “biz”e bütün bir medeniyeti hatırlatır. Dizenin sonundaki <b>üç nokta</b>, heyecanın sözle anlatılamayıp sürdüğünü hissettirir.",
-  arka: "Çini Anadolu’da <b>Selçuklular</b> döneminde (Konya’daki Karatay Medresesi gibi) turkuaz ve lacivert renkleriyle gelişti. Osmanlı döneminde <b>Bursa, İznik ve Kütahya</b> önemli çini merkezleri oldu. Görseldeki <b>Bursa Yeşil Türbe</b> (1421), dışını kaplayan yeşil-turkuaz çiniler yüzünden bu adı almıştır. Dış cephedeki çinilerin bir kısmı 1855 depreminden sonra yenilenmiştir. 16. yüzyılda İznik’te yapılan çiniler ise dünyanın en değerli seramik örnekleri arasında sayılır.",
+  arka: "Çini Anadolu’da <b>Selçuklular</b> döneminde (Konya’daki Karatay Medresesi gibi) turkuaz ve lacivert renkleriyle gelişti. Osmanlı döneminde <b>Bursa, İznik ve Kütahya</b> önemli çini merkezleri oldu. Bursa’daki <b>Yeşil Türbe</b> (1421), dışını kaplayan yeşil-turkuaz çiniler yüzünden bu adı almıştır. Dış cephedeki çinilerin bir kısmı 1855 depreminden sonra yenilenmiştir. 16. yüzyılda İznik’te yapılan çiniler ise dünyanın en değerli seramik örnekleri arasında sayılır.",
   dusun: "Şair neden “bir parça” ifadesini kullanıyor? Bir çini parçası ile kırk asırlık mabet arasındaki büyüklük farkı, şiirde nasıl bir anlam yaratıyor?",
   kaynak: "TDV İslâm Ansiklopedisi, “Çini”; Bursa Büyükşehir Belediyesi, Yeşil Türbe."
 },
 {
   id: "raks", ifade: "raksına", baslik: "Raks", tur: "Dans · Batı imgesi", renk: "bati",
-  medya: [{ tur: "foto", src: "img/sanat/raks.jpg", alt: "Edgar Degas’nın sahnede prova yapan balerinleri gösteren tablosu" }],
+  medya: [{ tur: "foto", src: "img/sanat/raks-yeni.jpg", alt: "Işıklı bir sahnede uçuşan beyaz elbisesiyle dönerek dans eden bir dansçı" }],
   anlam: "<b>Raks</b>: Dans, oyun. Arapça kökenli bir kelimedir. “Raksa dalmak”, dansı kendinden geçerek izlemek ya da dansa kapılmak demektir.",
   metin: "“Sen raksına dalarken için titrer derinden, / Çiçekli bir sahnede bir beyaz kelebeğin” Burada raks, <b>sahnede yapılan Batı dansı</b>, yani bale anlamındadır. Muhatap, süslü bir sahnede dans eden balerini izlerken “içi titrer”, derinden etkilenir. Şair onun duygusunu küçümsemez; aynı duyguyu “biz”in zeybekte yaşadığını söyler.",
-  arka: "<b>Bale</b>, 15.–16. yüzyılda İtalyan ve Fransız saraylarının eğlencelerinden doğdu. Fransa’da Kral XIV. Louis döneminde (1661) kurulan dans akademisiyle kurallı bir sanata dönüştü. Fransız ressam <b>Edgar Degas</b> (1834–1917), balerinleri sahnede ve provalarda yüzlerce kez resmetmiştir. Görseldeki tablo, bale sahnesinin ışıklı ve süslü dünyasını gösterir.",
+  arka: "<b>Bale</b>, 15.–16. yüzyılda İtalyan ve Fransız saraylarının eğlencelerinden doğdu. Fransa’da Kral XIV. Louis döneminde (1661) kurulan dans akademisiyle kurallı bir sanata dönüştü. Fransız ressam <b>Edgar Degas</b> (1834–1917), balerinleri sahnede ve provalarda yüzlerce kez resmetmiştir.",
   dusun: "Raks “sahnede”, zeybek “toprakta” yapılıyor. Bu iki mekân, iki dansın anlamını nasıl değiştiriyor?",
   kaynak: "TDK Güncel Türkçe Sözlük, “raks”; Encyclopaedia Britannica, “Ballet”, “Edgar Degas”."
 },
 {
   id: "kelebek", ifade: "beyaz kelebeğin", baslik: "Beyaz kelebek", tur: "İmge · Eğretileme", renk: "bati",
-  medya: [{ tur: "foto", src: "img/sanat/beyaz-kelebek.jpg", alt: "Edgar Degas’nın beyaz tütülü balerin tablosu L’Étoile" }],
+  medya: [{ tur: "foto", src: "img/sanat/beyaz-kelebek-yeni.jpg", alt: "Beyaz tütüsüyle sahnede dans eden bir balerin" }],
   anlam: "Gerçek anlamıyla <b>kelebek</b>, renkli kanatlı bir böcektir. Şiirde ise bu kelime <b>mecaz anlamda</b> kullanılmıştır.",
   metin: "Şiirdeki “beyaz kelebek”, <b>beyaz tütüsüyle sahnede süzülen bir balerindir</b>. Şair balerine adıyla seslenmez, onu bir kelebeğe benzetir. Benzetilen (balerin) söylenmeyip yalnızca benzeyen (kelebek) söylendiği için bu bir <b>istiare (eğretileme)</b> örneğidir. “Çiçekli bir sahne” de bu benzetmeyi tamamlar: Kelebek çiçekler arasında uçar.",
   arka: "Kelebek imgesi <b>hafiflik, zarafet, kırılganlık ve kısa ömür</b> çağrıştırır. Balede dansçılar, ayak parmak uçlarında durarak yerçekimini yenmiş gibi görünmeye çalışır. Şimdi aynı dörtlükteki <b>zeybeğe</b> bakın: O, dizini “toprağa” vurur ve “dağ gibi”dir. Bir yanda havada uçan bir kelebek, öbür yanda toprağa kök salmış bir dağ vardır. Şair iki sanat anlayışını bu karşıt görüntülerle anlatır.",
   dusun: "Beyaz kelebek ile dağ gibi zeybek arasındaki karşıtlıkları bulun: hafif/ağır, … Siz en az üç karşıtlık daha ekleyin.",
-  kaynak: "Faruk Nafiz Çamlıbel, “Sanat”; Musée d’Orsay, Edgar Degas, “L’Étoile”."
+  kaynak: "Faruk Nafiz Çamlıbel, “Sanat”; TDK Güncel Türkçe Sözlük, “kelebek”, “istiare”."
 },
 {
   id: "zeybek", ifade: "zeybeğin", baslik: "Zeybek", tur: "Halk oyunu · Anadolu imgesi", renk: "anadolu",
-  medya: [
-    { tur: "foto", src: "img/sanat/zeybek.jpg", alt: "Zeybek oynayan bir çocuk" },
-    { tur: "foto", src: "img/sanat/zeybek-1936.jpg", alt: "Atatürk 1936’da zeybek oynarken" }],
+  medya: [{ tur: "foto", src: "img/sanat/zeybek-yeni.jpg", alt: "Gün batımında, kollarını açıp diz çökerek zeybek figürü yapan bir oyuncunun silueti" }],
   anlam: "<b>Zeybek</b>: Ege Bölgesi’ne özgü, ağır ve ağırbaşlı bir halk oyunu. Kelime aynı zamanda tarihte Ege’nin dağlık bölgelerinde yaşayan, <b>efe</b> denen liderlerin çevresinde toplanan yiğit topluluklarını da anlatır.",
   metin: "“Bizim de kalbimizi kımıldatır yerinden / Toprağa diz vuruşu dağ gibi bir zeybeğin.” Zeybek oyununda oyuncu dizini yere vurur. Bu figür <b>güç, cesaret ve vakarı</b> gösterir. “Dağ gibi” benzetmesi zeybeği büyük, sağlam ve sarsılmaz gösterir. Balerin seyirciyi “içten titretir”, zeybek ise “kalbi yerinden kımıldatır”.",
-  arka: "Zeybek oyunları genellikle <b>dokuz zamanlı</b> ağır usullerle, davul-zurna ya da bağlama eşliğinde oynanır. Zeybekler ve efeler Kurtuluş Savaşı’nda Ege’de düşmana karşı savaşan millî kuvvetlerin (Kuva-yi Milliye) içinde yer aldı. Bu yüzden zeybek, Cumhuriyet’in ilk yıllarında <b>millî direnişin ve yiğitliğin</b> simgelerinden biri oldu. Atatürk zeybeği çok severdi. İkinci görsel, onun 1936’da zeybek oynarken çekilmiş bir fotoğrafıdır.",
+  arka: "Zeybek oyunları genellikle <b>dokuz zamanlı</b> ağır usullerle, davul-zurna ya da bağlama eşliğinde oynanır. Zeybekler ve efeler Kurtuluş Savaşı’nda Ege’de düşmana karşı savaşan millî kuvvetlerin (Kuva-yi Milliye) içinde yer aldı. Bu yüzden zeybek, Cumhuriyet’in ilk yıllarında <b>millî direnişin ve yiğitliğin</b> simgelerinden biri oldu. Atatürk zeybeği çok severdi.",
   dusun: "Şiir 1920’lerde, Kurtuluş Savaşı’nın hemen ardından yazıldı. Zeybeğin bu dönemde okura neler çağrıştırmış olabileceğini düşünün.",
   kaynak: "TDV İslâm Ansiklopedisi, “Zeybek”; Kültür ve Turizm Bakanlığı, Türk Halk Oyunları."
 },
@@ -163,7 +159,7 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "koylu", ifade: "köylünün kıvrılmayan belini", baslik: "Köylünün kıvrılmayan beli", tur: "İmge · Anadolu insanı", renk: "anadolu",
-  medya: [{ tur: "foto", src: "img/sanat/koylu-hasat.jpg", alt: "Sivas’ın bir köyünde buğday hasadı yapan köylüler" }],
+  medya: [{ tur: "foto", src: "img/sanat/koylu-yeni.jpg", alt: "Gün batımında buğday tarlasında dimdik duran yaşlı bir köylü çift" }],
   anlam: "Türkçede <b>“beli bükülmek / kıvrılmak”</b> yaşlılık, yorgunluk, ağır yük altında ezilme ya da boyun eğme anlamına gelir. <b>“Kıvrılmayan bel”</b> ise dimdik duran, yıkılmayan, onurunu koruyan insanı anlatır.",
   metin: "“Biz duyarız en büyük zevkini ruhumuzun / Görünce bir köylünün kıvrılmayan belini...” Muhatap güzelliği taştan bir heykelde bulur; “biz” ise <b>en büyük estetik zevki</b> ağır şartlara rağmen dimdik duran Anadolu köylüsünde duyarız. Şaire göre yaşayan insanın direnci, en güzel heykelden daha güzeldir. Burada “sen süzersin” (göz) ile “biz duyarız” (ruh) karşıtlığı en açık hâlini alır.",
   arka: "Şiirin yazıldığı yıllarda Türkiye nüfusunun dörtte üçünden fazlası köylerde yaşıyordu (1927 sayımı). Köylü, Kurtuluş Savaşı’nın yükünü taşımış, cepheye asker ve erzak göndermişti. <b>Millî Edebiyat</b> ve Cumhuriyet’in ilk yıllarının edebiyatı, köylüyü ve Anadolu insanını edebiyatın merkezine taşıdı. “Kıvrılmayan bel”, yoksulluğa ve savaşa rağmen <b>boyun eğmeyen bir milletin</b> simgesine dönüşür.",
@@ -185,7 +181,7 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "yol", ifade: "Ayrılıyor yolumuz", baslik: "Ayrılıyor yolumuz", tur: "Sonuç · Şiirin son sözü", renk: "sonuc",
-  medya: [{ tur: "yol" }],
+  medya: [{ tur: "foto", src: "img/sanat/yol-yeni.jpg", alt: "Bir yol ayrımında “Batı” ve “Doğu” yönlerini gösteren tabela; iki yolcu farklı yönlere yürüyor" }],
   anlam: "<b>“Yolları ayrılmak”</b>: Farklı yönlere gitmek; düşünce, amaç ya da tercih bakımından birbirinden ayrılmak.",
   metin: "“Sana uğurlar olsun... Ayrılıyor yolumuz!” Şiir bir <b>vedayla</b> biter. Şair muhatabına kızmaz, ona “uğurlar olsun” (yolun açık olsun) der. Ama kararı kesindir: Kendi sanat yolunu Anadolu’da seçmiştir. <b>Üç nokta</b> vedadaki hüznü, <b>ünlem</b> ise kararlılığı gösterir.",
   arka: "Şiir, dönemin önemli bir tartışmasına katılır: <b>Sanatçı Batı’yı mı örnek almalı, yoksa kendi toprağından ve halkından mı beslenmeli?</b> Millî Edebiyat döneminin cevabı “halka ve memlekete dönüş” idi. Bu tartışma sonraki yıllarda da sürdü. Örneğin Ahmet Hamdi Tanpınar, bu platformdaki <i>Huzur</i>’da iki dünyayı birleştirmeyi önerir: “Debussy’yi, Wagner’i sevmek ve Mahur Beste’yi yaşamak, bu bizim talihimizdi.” Faruk Nafiz ise bu şiirde iki yolun <b>ayrıldığını</b> söyler.",
@@ -196,23 +192,22 @@ window.SANAT_KELIMELER = [
 
 /* Sanat görselleri: alt yazı ve lisans (Wikimedia Commons) */
 window.SANAT_GORSEL = {
+  "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/binbir-bahar-yeni.jpg": { dik: true, alt_yazi: "Çiçeklerle kaplı bir yayla yamacı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/mabed-yeni.jpg": { dik: true, alt_yazi: "Altın süslemeli eski bir mabedin iç mekânı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/sulus-yeni.jpg": { dik: true, alt_yazi: "Bir caminin duvarındaki büyük boyutlu hat levhası.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/cini-yeni.jpg": { dik: true, alt_yazi: "Turkuaz çiniler ve desenli bir çini madalyon.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/raks-yeni.jpg": { dik: true, alt_yazi: "Sahnede dans eden bir dansçı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/beyaz-kelebek-yeni.jpg": { dik: true, alt_yazi: "Beyaz tütüsüyle sahnede süzülen bir balerin: şiirdeki “beyaz kelebek”.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/zeybek-yeni.jpg": { dik: true, alt_yazi: "Toprağa diz vuran bir zeybek figürü.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/koylu-yeni.jpg": { dik: true, alt_yazi: "Anadolu’da yaşlı bir köylü çift.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/yol-yeni.jpg": { dik: true, alt_yazi: "Yol ayrımı: “Batı” ve “Doğu”.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/camlibel.jpg": { alt_yazi: "Faruk Nafiz Çamlıbel", lisans: "Temsilî görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir; gerçek bir fotoğraf değildir." },
-  "img/sanat/bahce.jpg": { alt_yazi: "Versay (Versailles) Sarayı bahçeleri, Fransa. 17. yüzyılda geometrik bir düzenle tasarlanmıştır.", lisans: "Fotoğraf: Paolo Costa Baldi · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/cicek.jpg": { alt_yazi: "Anadolu’da kendiliğinden açan bir gelincik.", lisans: "Fotoğraf: mhasras · CC BY 3.0 · Wikimedia Commons" },
-  "img/sanat/binbir-bahar.jpg": { alt_yazi: "Eski Foça’da bir tepede, mart ayında açmış gelincik. Anadolu’nun “saklı” baharlarından biri.", lisans: "Fotoğraf: Ferit Baycuman · CC BY-SA 4.0 · Wikimedia Commons" },
   "img/sanat/mozaik-zeugma.jpg": { alt_yazi: "“Çingene Kızı” mozaiği, Zeugma antik kenti (Roma dönemi). Zeugma Mozaik Müzesi, Gaziantep.", lisans: "Fotoğraf: Dosseman · CC BY-SA 4.0 · Wikimedia Commons" },
   "img/sanat/mozaik-ayasofya.jpg": { alt_yazi: "Ayasofya’daki Deesis mozaiği (13. yüzyıl), İstanbul.", lisans: "Fotoğraf: Myrabella · CC BY-SA 3.0 · Wikimedia Commons" },
-  "img/sanat/mabed.jpg": { dik: true, alt_yazi: "Partenon, Atina (MÖ 5. yüzyıl). Antik Yunan’ın en ünlü tapınağı.", lisans: "Fotoğraf: Thermos · CC BY-SA 2.5 · Wikimedia Commons" },
-  "img/sanat/sulus.jpg": { alt_yazi: "Sultan II. Mahmud imzalı hat levhası: “Ve mâ tevfîkî illâ billâh” (Başarım ancak Allah’ın yardımıyladır).", lisans: "Kamuya açık (public domain) · Google Art Project · Wikimedia Commons" },
-  "img/sanat/cini-yesilturbe.jpg": { alt_yazi: "Bursa Yeşil Türbe (1421). Yapı, dış cephesini kaplayan yeşil-turkuaz çiniler yüzünden bu adı almıştır.", lisans: "Fotoğraf: Dosseman · CC BY-SA 4.0 · Wikimedia Commons" },
-  "img/sanat/cini-detay.jpg": { alt_yazi: "Yeşil Türbe’nin içindeki 15. yüzyıl çini panolarından ayrıntı.", lisans: "Fotoğraf: Dosseman · CC BY-SA 4.0 · Wikimedia Commons" },
-  "img/sanat/raks.jpg": { alt_yazi: "Edgar Degas, “Sahnede bale provası” (1874). Musée d’Orsay, Paris.", lisans: "Kamuya açık (public domain) · Wikimedia Commons" },
-  "img/sanat/beyaz-kelebek.jpg": { dik: true, alt_yazi: "Edgar Degas, “L’Étoile” (Yıldız dansçı), 1878 dolayı. Beyaz tütüsüyle sahnede süzülen balerin.", lisans: "Kamuya açık (public domain) · Wikimedia Commons" },
-  "img/sanat/zeybek.jpg": { alt_yazi: "Zeybek oynayan bir çocuk.", lisans: "Fotoğraf: Arjety · GFDL / CC BY-SA · Wikimedia Commons" },
-  "img/sanat/zeybek-1936.jpg": { dik: true, alt_yazi: "Atatürk, Balkan Festivali’nde zeybek oynarken (Eylül 1936).", lisans: "Kamuya açık (Türkiye) · Wikimedia Commons" },
   "img/sanat/orkestra.jpg": { alt_yazi: "BBC Senfoni Orkestrası, Royal Albert Hall, Londra (2025).", lisans: "Fotoğraf: Cbusram · CC BY 4.0 · Wikimedia Commons" },
   "img/sanat/duduk.jpg": { alt_yazi: "Düdük (duduk) ya da mey: kayısı ağacından gövdesi ve geniş kamışıyla nefesli bir halk çalgısı.", lisans: "Fotoğraf: Arent · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/kadin-heykeli.jpg": { dik: true, alt_yazi: "Milo Venüsü (MÖ 2. yüzyıl), Louvre Müzesi, Paris.", lisans: "Fotoğraf: Jastrow · Kamuya açık (public domain) · Wikimedia Commons" },
-  "img/sanat/koylu-hasat.jpg": { alt_yazi: "Sivas Suşehri’nin Solak köyünde buğday hasadı (2021).", lisans: "Fotoğraf: Maurice Flesier · CC BY-SA 4.0 · Wikimedia Commons" },
   "img/sanat/baglama.jpg": { dik: true, alt_yazi: "Âşık Veysel’in bağlaması (müzede).", lisans: "Fotoğraf: Buzancar · CC BY-SA 4.0 · Wikimedia Commons" }
 };
