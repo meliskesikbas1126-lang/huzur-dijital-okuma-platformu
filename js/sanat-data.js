@@ -1,4 +1,4 @@
-/* Sanat (Faruk Nafiz Çamlıbel) – 19 seçili ifadenin içerikleri, şiirdeki sıraya göre.
+/* Sanat (Faruk Nafiz Çamlıbel) – 22 seçili ifadenin içerikleri, şiirdeki sıraya göre.
    renk: "sen"/"biz" anlatıcılar (mor), "bati" Batı'ya ait imgeler (mavi),
          "anadolu" Anadolu'ya ait imgeler (kırmızı), "sonuc" son dörtlük (yeşil).
    medya türleri: foto, kart, ses, karsit (sen–biz tablosu), yol (ayrılan yollar), zamir (şiirde göster düğmesi) */
@@ -47,6 +47,24 @@ window.SANAT_KELIMELER = [
   arka: "“Saklı güzellik” düşüncesi şiirin sonunda yeniden karşımıza çıkar: Anadolu “<b>söylenmemiş bir masal</b>” gibidir. Yani şaire göre Anadolu’nun güzelliğini anlatmak sanatçının görevidir. Millî Edebiyat döneminde birçok yazar ve şair bu düşünceyle İstanbul dışına, Anadolu’ya yöneldi. Faruk Nafiz’in “Han Duvarları” şiiri de bir Anadolu yolculuğunu anlatır.",
   dusun: "Birinci dörtlükteki “saklar” fiili ile son dörtlükteki “söylenmemiş bir masal” benzetmesi arasında nasıl bir bağ var?",
   kaynak: "TDK Güncel Türkçe Sözlük, “binbir”, “bahar”."
+},
+{
+  id: "cadde", ifade: "düz caddede", baslik: "Düz cadde", tur: "İmge · Batı", renk: "bati", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  medya: [{ tur: "foto", src: "img/sanat/duz-cadde.jpg", alt: "İki yanı ağaçlarla çevrili, ucunda bir zafer takı görünen dümdüz ve geniş bir cadde" }],
+  anlam: "<b>Cadde</b>: Şehirde iki yanında yapılar bulunan, geniş ve işlek yol. <b>Düz cadde</b>; engebesiz, pürüzsüz, önceden planlanıp yapılmış şehir yoludur.",
+  metin: "“Kolumuzdan tutarak sen istersen bizi çek, / İncinir düz caddede dağda gezen ayaklar.” Şair muhatabına şunu söyler: Bizi kolumuzdan tutup kendi yoluna çekmeye çalışabilirsin ama bu yol bize göre değildir. Buradaki düz cadde, <b>Batı’nın düzenli ve kurallı sanat anlayışını</b> ve onun yaşam biçimini temsil eder. Şair Batı’yı doğrudan söylemez; onu bir şehir caddesi imgesiyle anlatır. Bu, ilk dizedeki “bahçe” imgesiyle aynı çizgidedir: İkisi de insan eliyle düzenlenmiş, sınırları belli yerlerdir.",
+  arka: "Düz cadde ilk bakışta yürümesi en kolay yol gibi görünür. Şiirdeki ince nokta da buradadır: Kolay görünen yol, dağa alışmış ayakları <b>incitir</b>. Böylece “düz” kelimesi, rahatlığın yanında <b>yapaylığı, tekdüzeliği ve yabancılığı</b> da çağrıştırır. Dizede “düz cadde” ile “dağ” arasında bir <b>tezat (karşıtlık)</b> kurulur: bir yanda şehir, düzen ve taş kaldırım; öbür yanda doğa, engebe ve özgürlük. Görseldeki iki yanı ağaçlı, ucunda zafer takı yükselen dümdüz bulvar, Batı şehirlerinin bu planlı görünümünü somutlaştırır.",
+  dusun: "Bir yolun “düz” olması neden her zaman iyi bir şey değildir? Size kolay gelen ama içinizde yabancılık duyduğunuz bir ortamı düşünün.",
+  kaynak: "TDK Güncel Türkçe Sözlük, “cadde”, “düz”; Faruk Nafiz Çamlıbel, “Sanat”."
+},
+{
+  id: "dagda", ifade: "dağda gezen ayaklar", baslik: "Dağda gezen ayaklar", tur: "İmge · Anadolu insanı", renk: "anadolu", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  medya: [{ tur: "foto", src: "img/sanat/dagda-gezen-ayaklar.jpg", alt: "Gün batımında taşlı bir dağ patikasında yürüyen, eski ayakkabılı ayaklar" }],
+  anlam: "<b>Dağda gezen ayaklar</b>: Engebeli, taşlı dağ yollarında yürümeye alışmış ayaklar. Mecaz olarak <b>dağa, doğaya ve zorluğa alışmış insan</b>.",
+  metin: "Şair burada “biz”i, yani <b>Anadolu insanını</b> ve kendisi gibi düşünen sanatçıları “dağda gezen ayaklar” olarak anlatır. Bu ayaklar zor yollara alışkındır ama düz caddede incinir. Şairin demek istediği şudur: Biz kendi toprağımızın sanatıyla büyüdük; bize yabancı bir sanat anlayışına zorla uyamayız. Bu dize, ilk dörtlüğü bir sonuca bağlar ve şiirin geri kalanında “biz”in neden Anadolu’nun sanatını seçtiğini haber verir.",
+  arka: "Şair insanın tamamını söylemek yerine yalnızca <b>ayaklarını</b> söyler. Parça söylenip bütün kastedildiği için bu bir <b>mecaz-ı mürsel (ad aktarması)</b> örneğidir. Ayak; yolu, yolculuğu ve bir yere ait olmayı çağrıştırır. “Dağ” ise Anadolu’nun sert ama özgür doğasını, <b>dayanıklılığı ve köklülüğü</b> akla getirir. İlginç bir tersine çevirme vardır: Dağda incinmeyen ayaklar, düz caddede incinir. Yani insanı yoran şey yolun zorluğu değil, <b>alışık olmadığı ve benimsemediği</b> bir yolda yürümektir. Görseldeki tozlu, eski ayakkabılarla taşlı patikada yürüyen ayaklar bu alışkanlığı ve kararlılığı somutlaştırır.",
+  dusun: "Şair neden “dağda gezen insanlar” demek yerine yalnızca “ayaklar” demiş olabilir? Bu seçim dizeye ne kazandırıyor?",
+  kaynak: "TDK Güncel Türkçe Sözlük, “ad aktarması”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
   id: "mozaik", ifade: "mozaik", baslik: "Mozaik", tur: "Sanat tarihi · Batı imgesi", renk: "bati",
@@ -167,6 +185,15 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Türkçe Sözlük, “beli bükülmek”; TÜİK, 1927 Genel Nüfus Sayımı."
 },
 {
+  id: "anadolumuz", ifade: "Anadolu'muz", baslik: "Anadolu’muz", tur: "İmge · Anadolu", renk: "anadolu", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  medya: [{ tur: "foto", src: "img/sanat/anadolumuz.jpg", alt: "Anadolu’nun farklı bölgelerindeki tarihî yapıların ve kültürel değerlerin çizildiği resimli Türkiye haritası" }],
+  anlam: "<b>Anadolu</b>: Türkiye topraklarının Asya’da kalan büyük bölümü. Sondaki <b>-muz</b> eki (bizim Anadolu’muz) bu toprağın “biz”e ait olduğunu, sahiplenildiğini gösterir.",
+  metin: "“Başka san’at bilmeyiz, karşımızda dururken / Söylenmemiş bir masal gibi Anadolu’muz.” Şiirin son dörtlüğünde şair, bütün karşılaştırmalardan sonra vardığı sonucu söyler: Önümüzde Anadolu gibi bir kaynak dururken başka bir sanat aramaya gerek yoktur. Anadolu burada yalnızca bir coğrafya değil; insanıyla, türküsüyle, oyunuyla, mimarisiyle <b>sanatın asıl kaynağıdır</b>. Şiir boyunca “biz”e ait bütün imgeler (binbir bahar, sülüs yazı, yeşil çini, zeybek, türkü, köylü) bu tek kelimede birleşir.",
+  arka: "Şair Anadolu’yu “söylenmemiş bir masal”a benzetir. Bu bir <b>teşbih (benzetme)</b>dir ve iki çağrışım taşır. Masal; zenginliği, büyüyü ve bitmeyen anlatıları akla getirir. “Söylenmemiş” olması ise bu zenginliğin <b>henüz keşfedilmediğini</b>, sanatçıların onu anlatmayı beklediğini gösterir. Böylece şiir, okura bir görev de verir: Bu masalı anlatmak bizim işimizdir. Görseldeki resimli harita, Anadolu’nun farklı bölgelerindeki tarihî yapıları ve kültürel değerleri bir arada göstererek ilk dörtlükteki “binbir bahar” sözünü somutlaştırır.",
+  dusun: "Anadolu’nun henüz “söylenmemiş” bir masalı sizce ne olabilir? Yaşadığınız yerden, bir sanat eserine konu olabilecek bir hikâye, yapı ya da gelenek düşünün.",
+  kaynak: "TDK Güncel Türkçe Sözlük, “Anadolu”, “benzetme”; Faruk Nafiz Çamlıbel, “Sanat”."
+},
+{
   id: "turku", ifade: "türküler tuttururken", baslik: "Türkü tutturmak", tur: "Halk müziği · Anadolu imgesi", renk: "anadolu",
   medya: [
     { tur: "ses", src: "ses/saz.mp3", baslik: "Dinleyin: Bağlamanın (sazın) sesi",
@@ -192,6 +219,9 @@ window.SANAT_KELIMELER = [
 
 /* Sanat görselleri: alt yazı ve lisans (Wikimedia Commons) */
 window.SANAT_GORSEL = {
+  "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/dagda-gezen-ayaklar.jpg": { dik: true, alt_yazi: "Taşlı bir dağ patikasında yürüyen ayaklar.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/anadolumuz.jpg": { dik: true, alt_yazi: "Anadolu’nun kültürel zenginliklerini gösteren resimli harita.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/binbir-bahar-yeni.jpg": { dik: true, alt_yazi: "Çiçeklerle kaplı bir yayla yamacı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/mabed-yeni.jpg": { dik: true, alt_yazi: "Altın süslemeli eski bir mabedin iç mekânı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },

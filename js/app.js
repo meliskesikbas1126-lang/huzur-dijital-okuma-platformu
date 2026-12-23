@@ -199,9 +199,9 @@
           <button class="kapat" id="${on}kapat" aria-label="Açıklamayı kapat">×</button></div>
         <div class="panel-ic">
           <div class="medya">${k.medya.map(m => medyaHTML(m, k)).join('')}</div>
-          <div class="blok"><h4>${B[0]}</h4><p>${k.anlam}</p></div>
-          <div class="blok"><h4>${B[1]}</h4><p>${k.metin}</p></div>
-          <div class="blok"><h4>${B[2]}</h4><p>${k.arka}</p></div>
+          <div class="blok"><h4>${(k.basliklar || B)[0]}</h4><p>${k.anlam}</p></div>
+          <div class="blok"><h4>${(k.basliklar || B)[1]}</h4><p>${k.metin}</p></div>
+          <div class="blok"><h4>${(k.basliklar || B)[2]}</h4><p>${k.arka}</p></div>
           <div class="dusun"><h4>Düşün</h4><p>${k.dusun}</p></div>
           <p class="kaynak">Kaynak: ${esc(k.kaynak)}</p>
           <div class="panel-nav"><button class="onceki" id="${on}onceki" ${i === 0 ? 'disabled' : ''}>‹ Önceki ifade</button><button class="sonraki" id="${on}sonraki" ${i === K.length - 1 ? 'disabled' : ''}>Sonraki ifade ›</button></div>
