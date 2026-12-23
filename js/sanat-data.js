@@ -196,6 +196,7 @@ window.SANAT_KELIMELER = [
 
 /* Sanat görselleri: alt yazı ve lisans (Wikimedia Commons) */
 window.SANAT_GORSEL = {
+  "img/camlibel.jpg": { alt_yazi: "Faruk Nafiz Çamlıbel", lisans: "Temsilî görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir; gerçek bir fotoğraf değildir." },
   "img/sanat/bahce.jpg": { alt_yazi: "Versay (Versailles) Sarayı bahçeleri, Fransa. 17. yüzyılda geometrik bir düzenle tasarlanmıştır.", lisans: "Fotoğraf: Paolo Costa Baldi · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/cicek.jpg": { alt_yazi: "Anadolu’da kendiliğinden açan bir gelincik.", lisans: "Fotoğraf: mhasras · CC BY 3.0 · Wikimedia Commons" },
   "img/sanat/binbir-bahar.jpg": { alt_yazi: "Eski Foça’da bir tepede, mart ayında açmış gelincik. Anadolu’nun “saklı” baharlarından biri.", lisans: "Fotoğraf: Ferit Baycuman · CC BY-SA 4.0 · Wikimedia Commons" },
