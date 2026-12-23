@@ -143,7 +143,7 @@
   }
   const sesleriDurdur = kap => {
     $$('audio', kap).forEach(a => a.pause());
-    $$('.video.oynuyor', kap).forEach(v => { v.querySelector('iframe')?.remove(); v.classList.remove('oynuyor'); }); // gömülü videoyu durdur
+    $$('.video.oynuyor', kap).forEach(v => { const f = v.querySelector('iframe'); if (f) f.remove(); v.classList.remove('oynuyor'); }); // gömülü videoyu durdur
   };
   /* YouTube videosu: dokununca yüklenir (sayfa açılışını yavaşlatmaz, izlenmeden YouTube'a bağlanmaz) */
   const videoHTML = m => `<div class="video-kutu"><p class="ses-bas">${esc(m.baslik)}</p>
@@ -164,7 +164,7 @@
   const RENK = { altin: 'altinr', zamir: 'mor', bati: 'mavi', anadolu: 'kirmizi', sonuc: 'yesilkoyu' };
   function okuyucu(cfg) {
     const root = cfg.kok, K = cfg.kelimeler, G = cfg.gorseller, on = cfg.on || '';
-    const byId = Object.fromEntries(K.map(k => [k.id, k]));
+    const byId = {}; K.forEach(k => { byId[k.id] = k; });
     const st = depo(cfg.depo);
     const panel = root.querySelector('.panel'), okuma = root.querySelector('.okuma');
     const kelimeler = $$('.w', root);
