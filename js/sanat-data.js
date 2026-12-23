@@ -148,8 +148,7 @@ window.SANAT_KELIMELER = [
   id: "nefes", ifade: "acıklı nefesleri", baslik: "Acıklı nefesler", tur: "Müzik · Anadolu imgesi", renk: "anadolu",
   medya: [
     { tur: "video", yt: "HS125xrsrvs", baslik: "İzleyin ve dinleyin: “Şu Yüce Dağı Duman Kaplamış” (uzun hava)",
-      aciklama: "Seslendiren: Aysun Gültekin. Uzun hava, belli bir ritme bağlı olmadan, serbestçe ve içli bir sesle söylenen halk ezgisidir. Videoyu proje ekibi seçti." },
-    { tur: "foto", src: "img/sanat/duduk.jpg", alt: "Ahşap gövdeli, kamışlı nefesli çalgı düdük (mey)" }],
+      aciklama: "Seslendiren: Aysun Gültekin. Uzun hava, belli bir ritme bağlı olmadan, serbestçe ve içli bir sesle söylenen halk ezgisidir. Videoyu proje ekibi seçti." }],
   anlam: "<b>Acıklı</b>: Acı veren, hüzünlü, insanın içini sızlatan. <b>Nefes</b>: Soluk; mecazen <b>iç çekiş, “ah”</b>. Ayrıca Alevî-Bektaşî geleneğinde dinî-tasavvufi halk şiirlerine de “nefes” denir.",
   metin: "“Istırap çekenlerin acıklı nefesleri / Bizde geçer en hazin bir musiki yerine!” Batı’nın görkemli orkestrasının karşısına şair <b>acı çeken insanların iç çekişlerini</b> koyar. “Biz” için en etkileyici müzik, halkın acısının sesidir. Sanat, insanın acısını paylaşabildiği ölçüde değerlidir.",
   arka: "Şiir 1920’lerde yazıldı. Anadolu, yıllarca süren savaşlardan (Balkan Savaşları, Birinci Dünya Savaşı, Kurtuluş Savaşı) yeni çıkmıştı; neredeyse her ailenin bir acısı vardı. “Nefes” kelimesi ayrıca <b>nefesli çalgıları</b> da çağrıştırır. Ney, kaval, mey gibi nefesli çalgılar Türk müziğinde hüznü ve özlemi anlatmak için sıkça kullanılır. Mevlânâ’nın Mesnevî’si de sazlıktan koparıldığı için inleyen neyin sesiyle başlar.",
@@ -235,7 +234,6 @@ window.SANAT_GORSEL = {
   "img/sanat/mozaik-zeugma.jpg": { alt_yazi: "“Çingene Kızı” mozaiği, Zeugma antik kenti (Roma dönemi). Zeugma Mozaik Müzesi, Gaziantep.", lisans: "Fotoğraf: Dosseman · CC BY-SA 4.0 · Wikimedia Commons" },
   "img/sanat/mozaik-ayasofya.jpg": { alt_yazi: "Ayasofya’daki Deesis mozaiği (13. yüzyıl), İstanbul.", lisans: "Fotoğraf: Myrabella · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/orkestra.jpg": { alt_yazi: "BBC Senfoni Orkestrası, Royal Albert Hall, Londra (2025).", lisans: "Fotoğraf: Cbusram · CC BY 4.0 · Wikimedia Commons" },
-  "img/sanat/duduk.jpg": { alt_yazi: "Düdük (duduk) ya da mey: kayısı ağacından gövdesi ve geniş kamışıyla nefesli bir halk çalgısı.", lisans: "Fotoğraf: Arent · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/kadin-heykeli.jpg": { dik: true, alt_yazi: "Milo Venüsü (MÖ 2. yüzyıl), Louvre Müzesi, Paris.", lisans: "Fotoğraf: Jastrow · Kamuya açık (public domain) · Wikimedia Commons" },
   "img/sanat/baglama.jpg": { dik: true, alt_yazi: "Âşık Veysel’in bağlaması (müzede).", lisans: "Fotoğraf: Buzancar · CC BY-SA 4.0 · Wikimedia Commons" }
 };
