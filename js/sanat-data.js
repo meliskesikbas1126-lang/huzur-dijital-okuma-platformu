@@ -1,4 +1,4 @@
-/* Sanat (Faruk Nafiz Çamlıbel) – 22 seçili ifadenin içerikleri, şiirdeki sıraya göre.
+/* Sanat (Faruk Nafiz Çamlıbel) – 23 seçili ifadenin içerikleri, şiirdeki sıraya göre.
    renk: "sen"/"biz" anlatıcılar (mor), "bati" Batı'ya ait imgeler (mavi),
          "anadolu" Anadolu'ya ait imgeler (kırmızı), "sonuc" son dörtlük (yeşil).
    medya türleri: foto, kart, ses, karsit (sen–biz tablosu), yol (ayrılan yollar), zamir (şiirde göster düğmesi) */
@@ -49,6 +49,15 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “binbir”, “bahar”."
 },
 {
+  id: "kol", ifade: "Kolumuzdan tutarak sen istersen bizi çek", baslik: "Kolumuzdan tutarak sen istersen bizi çek", tur: "İmge · Sen ile biz", renk: "zamir", basliklar: ["Anlamı", "Şiirdeki bağlamı", "Çağrıştırdığı düşünce"],
+  medya: [{ tur: "foto", src: "img/sanat/kolumuzdan-tutarak.jpg", alt: "Batılı giyimli bir genç, yerel kıyafetli bir gencin kolundan tutup onu kendi tarafına çekiyor" }],
+  anlam: "<b>Birini kolundan tutup çekmek</b>: Onu istemediği hâlde, zorla bir yere götürmeye çalışmak. Mecaz olarak birini <b>kendi düşüncesine ya da yoluna zorla yöneltmek</b>.",
+  metin: "Dize ilk dörtlükte yer alır: “Kolumuzdan tutarak sen istersen bizi çek, / İncinir düz caddede dağda gezen ayaklar.” Şair muhatabına, yani sanatta güzelliği yalnızca Batı’da arayan “sen”e seslenir: İstersen bizi kolumuzdan tutup kendi yoluna çekmeyi dene. Ama hemen ardından sonucu söyler: Dağa alışmış ayaklar o düz caddede incinir. Yani “biz” oraya zorla götürülse bile <b>o yola uyamaz</b>. “Sen istersen” sözü bir meydan okuma gibidir: Deneyebilirsin ama işe yaramaz.",
+  arka: "Bu dize, şiirin <b>“sen” ve “biz” karşıtlığını</b> ilk kez bir hareketle somutlaştırır. Bir yanda çeken, öbür yanda direnen biri vardır. Böylece iki sanat anlayışı arasındaki fark, iki insan arasındaki bir çekişme sahnesine dönüşür. Dize, bir sanat anlayışının <b>dayatılamayacağı</b> düşüncesini çağrıştırır: Sanat zevki, insanın yetiştiği topraktan, alışkanlıklarından ve duygularından beslenir; kol tutup çekmekle değiştirilemez. Görselde Batılı giyimli gencin, yerel kıyafetli gencin kolundan tutup onu şehre doğru çekmesi bu çekişmeyi canlandırır.",
+  dusun: "Birinin sizi, sevmediğiniz bir şeyi sevmeye zorladığını düşünün. Zorlamak işe yarar mı? Şair bu dizeyle muhatabına ne söylemek istiyor?",
+  kaynak: "TDK Güncel Türkçe Sözlük, “çekmek”; Faruk Nafiz Çamlıbel, “Sanat”."
+},
+{
   id: "cadde", ifade: "düz caddede", baslik: "Düz cadde", tur: "İmge · Batı", renk: "bati", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
   medya: [{ tur: "foto", src: "img/sanat/duz-cadde.jpg", alt: "İki yanı ağaçlarla çevrili, ucunda bir zafer takı görünen dümdüz ve geniş bir cadde" }],
   anlam: "<b>Cadde</b>: Şehirde iki yanında yapılar bulunan, geniş ve işlek yol. <b>Düz cadde</b>; engebesiz, pürüzsüz, önceden planlanıp yapılmış şehir yoludur.",
@@ -68,9 +77,7 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "mozaik", ifade: "mozaik", baslik: "Mozaik", tur: "Sanat tarihi · Batı imgesi", renk: "bati",
-  medya: [
-    { tur: "foto", src: "img/sanat/mozaik-zeugma.jpg", alt: "Zeugma antik kentinden Çingene Kızı mozaiği" },
-    { tur: "foto", src: "img/sanat/mozaik-ayasofya.jpg", alt: "Ayasofya’daki Deesis mozaiği" }],
+  medya: [{ tur: "foto", src: "img/sanat/mozaik-yeni.jpg", alt: "Kubbesi ve duvarları küçük renkli parçalarla süslenmiş kemerli bir iç mekân" }],
   anlam: "<b>Mozaik</b>: Küçük renkli taş, cam ya da pişmiş toprak parçalarının yan yana dizilip yapıştırılmasıyla yapılan resim veya süsleme.",
   metin: "“Sen kubbesinde ince bir mozaik arar da / Gezersin kırk asırlık mabedin içini” Muhatap, çok eski yapıların kubbelerinde <b>ince işçilikli mozaikler</b> arayan, eski çağların sanatına hayran bir sanatseverdir. Şair mozaiği “sen”in, yani Batı’ya ve antik çağa yönelen sanat anlayışının tarafına koyar.",
   arka: "Mozaik <b>tek bir medeniyetin icadı değildir</b>. Bilinen en eski örnekler Mezopotamya’dadır. Antik Yunan ve Roma’da evlerin tabanları, Bizans’ta kilise kubbeleri ve duvarları mozaikle süslendi. İslam mimarisinde de (Kudüs’teki Kubbetü’s-Sahra, Şam’daki Emevi Camii gibi) önemli mozaik örnekleri vardır. Anadolu ise dünyanın en zengin mozaik bölgelerinden biridir. Gaziantep’teki <b>Zeugma</b> antik kentinden çıkan Roma dönemi “Çingene Kızı” mozaiği ile İstanbul <b>Ayasofya</b>’daki Bizans mozaikleri bunun örnekleridir.",
@@ -166,10 +173,10 @@ window.SANAT_KELIMELER = [
 },
 {
   id: "heykel", ifade: "kadın heykelini", baslik: "Kadın heykeli", tur: "Heykel sanatı · Batı imgesi", renk: "bati",
-  medya: [{ tur: "foto", src: "img/sanat/kadin-heykeli.jpg", alt: "Paris’teki Louvre Müzesi’nde sergilenen Milo Venüsü heykeli" }],
+  medya: [{ tur: "foto", src: "img/sanat/kadin-heykeli-yeni.jpg", alt: "Elinde çiçekler tutan, mermerden bir kadın heykeli" }],
   anlam: "<b>Heykel</b>: Taş, mermer, bronz veya ahşap gibi malzemeden biçimlendirilmiş üç boyutlu sanat eseri.",
   metin: "“Sen anlayan bir gözle süzersin uzun uzun / Yabancı bir şehirde bir kadın heykelini” Muhatap, Avrupa’nın bir şehrinde, belki bir müzede, bir kadın heykelini <b>uzman bir gözle</b> uzun uzun inceler. Şair onun sanattan anladığını kabul eder (“anlayan bir gözle”). Ama bu güzellik <b>“yabancı” bir şehirdedir</b>; muhatabın kendi hayatının ve toprağının dışındadır.",
-  arka: "Heykel, Antik Yunan’dan Rönesans’a kadar <b>Batı sanatının merkezinde</b> yer aldı. Görseldeki <b>Milo Venüsü</b> (MÖ 2. yüzyıl), bugün Paris’teki Louvre Müzesi’ndedir ve Batı’da kadın güzelliği idealinin simgelerinden biri olmuştur. Osmanlı-İslam sanat geleneğinde ise insan heykeli yaygın değildi; hat, çini ve süsleme öne çıkıyordu. Bu yüzden 1920’lerde “heykel” kelimesi okura hemen Batı’yı hatırlatırdı. Türkiye’de açık alana dikilen ilk Atatürk heykeli 1926’da İstanbul Sarayburnu’nda açıldı.",
+  arka: "Heykel, Antik Yunan’dan Rönesans’a kadar <b>Batı sanatının merkezinde</b> yer aldı. Örneğin bugün Paris’teki Louvre Müzesi’nde bulunan <b>Milo Venüsü</b> (MÖ 2. yüzyıl), Batı’da kadın güzelliği idealinin simgelerinden biri olmuştur. Osmanlı-İslam sanat geleneğinde ise insan heykeli yaygın değildi; hat, çini ve süsleme öne çıkıyordu. Bu yüzden 1920’lerde “heykel” kelimesi okura hemen Batı’yı hatırlatırdı. Türkiye’de açık alana dikilen ilk Atatürk heykeli 1926’da İstanbul Sarayburnu’nda açıldı.",
   dusun: "Bir sonraki dizede heykelin karşısına “köylünün kıvrılmayan beli” konuyor. Taştan yapılmış bir insan ile yaşayan bir insan arasındaki farkı şair nasıl kullanıyor?",
   kaynak: "TDK Güncel Türkçe Sözlük, “heykel”; Musée du Louvre, “Aphrodite, dite Vénus de Milo”."
 },
@@ -216,6 +223,9 @@ window.SANAT_KELIMELER = [
 
 /* Sanat görselleri: alt yazı ve lisans (Wikimedia Commons) */
 window.SANAT_GORSEL = {
+  "img/sanat/mozaik-yeni.jpg": { dik: true, alt_yazi: "Küçük renkli parçalarla süslenmiş kubbe ve duvarlar.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/kadin-heykeli-yeni.jpg": { dik: true, alt_yazi: "Mermerden bir kadın heykeli.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/kolumuzdan-tutarak.jpg": { dik: true, alt_yazi: "“Kolumuzdan tutarak sen istersen bizi çek”", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/dagda-gezen-ayaklar.jpg": { dik: true, alt_yazi: "Taşlı bir dağ patikasında yürüyen ayaklar.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/anadolumuz.jpg": { dik: true, alt_yazi: "Anadolu’nun kültürel zenginliklerini gösteren resimli harita.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
@@ -231,9 +241,6 @@ window.SANAT_GORSEL = {
   "img/sanat/yol-yeni.jpg": { dik: true, alt_yazi: "Yol ayrımı: “Batı” ve “Doğu”.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/camlibel.jpg": { alt_yazi: "Faruk Nafiz Çamlıbel", lisans: "Temsilî görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir; gerçek bir fotoğraf değildir." },
   "img/sanat/cicek.jpg": { alt_yazi: "Anadolu’da kendiliğinden açan bir gelincik.", lisans: "Fotoğraf: mhasras · CC BY 3.0 · Wikimedia Commons" },
-  "img/sanat/mozaik-zeugma.jpg": { alt_yazi: "“Çingene Kızı” mozaiği, Zeugma antik kenti (Roma dönemi). Zeugma Mozaik Müzesi, Gaziantep.", lisans: "Fotoğraf: Dosseman · CC BY-SA 4.0 · Wikimedia Commons" },
-  "img/sanat/mozaik-ayasofya.jpg": { alt_yazi: "Ayasofya’daki Deesis mozaiği (13. yüzyıl), İstanbul.", lisans: "Fotoğraf: Myrabella · CC BY-SA 3.0 · Wikimedia Commons" },
   "img/sanat/orkestra.jpg": { alt_yazi: "BBC Senfoni Orkestrası, Royal Albert Hall, Londra (2025).", lisans: "Fotoğraf: Cbusram · CC BY 4.0 · Wikimedia Commons" },
-  "img/sanat/kadin-heykeli.jpg": { dik: true, alt_yazi: "Milo Venüsü (MÖ 2. yüzyıl), Louvre Müzesi, Paris.", lisans: "Fotoğraf: Jastrow · Kamuya açık (public domain) · Wikimedia Commons" },
   "img/sanat/baglama.jpg": { dik: true, alt_yazi: "Âşık Veysel’in bağlaması (müzede).", lisans: "Fotoğraf: Buzancar · CC BY-SA 4.0 · Wikimedia Commons" }
 };
