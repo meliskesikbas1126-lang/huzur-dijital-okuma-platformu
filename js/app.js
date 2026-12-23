@@ -10,7 +10,7 @@
   const store = depo('huzur.'); // yazı boyu gibi ortak ayarlar eski anahtarlarla kalır
 
   /* ---------------- sayfa yönlendirme ---------------- */
-  const GORUNUMLER = ['giris', 'yazar', 'donem', 'ozet', 'okuma', 'sanat-sair', 'sanat-donem', 'sanat-okuma'];
+  const GORUNUMLER = ['giris', 'yazar', 'donem', 'ozet', 'okuma', 'sanat-sair', 'sanat-hececiler', 'sanat-donem', 'sanat-okuma'];
   const BASLIK = { huzur: 'Huzur – Etkileşimli Okuma', sanat: 'Sanat – Etkileşimli Okuma', ana: 'Yeni Nesil Okuma – Etkileşimli Edebî Metinler' };
   const okuyucular = [];
   function goster() {

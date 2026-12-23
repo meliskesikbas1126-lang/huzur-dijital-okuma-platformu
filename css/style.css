@@ -375,39 +375,31 @@ body:not([data-eser=huzur]) [data-icin=huzur],body:not([data-eser=sanat]) [data-
 @media print{.yan,.ust,.araclar,.panel,.perde,.ipucu{display:none!important}main{margin:0}.zemin{background:#fff}}
 
 /* ---------- Beş Hececiler bölümü ---------- */
-.hece-perde{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:200;background:rgba(8,20,38,.72);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}
-.hece-perde[hidden]{display:none}
-.hece{position:relative;width:min(1500px,100%);background:radial-gradient(ellipse at 50% 30%,#fbf3df,#f1e0b9 75%,#e6cc96);border:6px solid var(--lac);outline:2px solid var(--altin);outline-offset:-14px;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);padding:28px 36px 0;color:#1d1a16;overflow:hidden;font-family:var(--serif)}
-.hece-kapat{position:absolute;top:14px;right:20px;width:52px;height:52px;border:0;background:none;color:var(--lac);font-size:52px;line-height:1;cursor:pointer;z-index:2}
+.parsomen.hece{--hp:clamp(20px,3.4vw,48px);max-width:1500px;padding:var(--hp) var(--hp) 0;overflow:hidden;background-color:#f6ead0;outline:2px solid rgba(184,138,46,.55);outline-offset:-12px}
 .hece-firca{display:block;margin:0 auto 18px;width:fit-content;padding:.18em 1.6em .22em;color:#fff;font-family:var(--serif);font-weight:700;letter-spacing:.03em;text-align:center;
   background:linear-gradient(90deg,transparent,var(--lac) 9%,var(--lac2) 50%,var(--lac) 91%,transparent);border-bottom:3px solid var(--altin2);border-radius:4px;font-size:clamp(26px,3.4vw,52px)}
 .hece-ust{display:grid;grid-template-columns:minmax(240px,1fr) 2.3fr;gap:24px;align-items:center}
 .hece-kutu{background:rgba(251,243,223,.75);border:2px solid #c9a96a;border-radius:16px;padding:18px 22px;box-shadow:0 4px 12px rgba(90,60,20,.15)}
 .hece-kim{background:#f5e6c4;border-color:#d7b97c;transform:rotate(-.6deg)}
 .hece-kim .hece-firca{font-size:clamp(22px,2.4vw,38px);margin-bottom:10px}
-.hece-kim p{margin:0;font-size:clamp(17px,1.6vw,26px);line-height:1.45;text-align:justify}
+.hece-kim p{margin:0;font-size:clamp(17px,1.6vw,26px);line-height:1.45;text-align:left}
 .hece-sairler{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .hece-sair{margin:0;background:#f3e2bd;border:2px solid #c9a96a;border-radius:20px;padding:6px;box-shadow:0 4px 10px rgba(90,60,20,.25);text-align:center}
 .hece-sair img{display:block;width:100%;aspect-ratio:21/22;object-fit:cover;border-radius:16px 16px 6px 6px}
 .hece-sair figcaption{margin-top:-14px;position:relative;background:#f7ead0;border:2px solid #c9a96a;border-radius:16px;padding:4px 2px;font-family:var(--baslik);font-weight:700;color:var(--lac);line-height:1.1;font-size:clamp(13px,1.35vw,22px)}
 .hece-alt{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
-.hece-serit{display:flex;align-items:center;gap:.5em;margin:-38px 0 12px -6px;width:fit-content;max-width:100%;padding:.15em 1.2em .15em .2em;background:linear-gradient(180deg,var(--lac2),var(--lac));color:#fff;border-radius:999px;border:2px solid var(--altin);font-family:var(--serif);font-size:clamp(20px,2.3vw,38px);letter-spacing:.02em}
+.hece-serit{display:flex;align-items:center;gap:.5em;margin:-38px 0 12px -6px;width:fit-content;max-width:100%;padding:.15em 1.2em .15em .2em;background:linear-gradient(180deg,var(--lac2),var(--lac));color:#fff;border-radius:999px;border:2px solid var(--altin);font-family:var(--serif);font-size:clamp(18px,1.9vw,34px);letter-spacing:.02em;white-space:nowrap}
 .hece-ikon{display:inline-flex;align-items:center;justify-content:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--lac);border:3px solid var(--altin2);color:var(--altin2);font-size:.9em;flex:none}
 .hece-ikon svg{width:1.1em;height:auto}
 .hece-alt ul{list-style:none;margin:0;padding:0;font-size:clamp(16px,1.5vw,24px);line-height:1.5}
 .hece-alt li{position:relative;padding-left:1.5em;margin:.25em 0}
 .hece-yildiz li::before{content:"✦";position:absolute;left:0;color:var(--lac)}
 .hece-tik li::before{content:"✔";position:absolute;left:0;color:var(--lac)}
-.hece-manzara{display:block;width:calc(100% + 72px);margin:18px -36px 0;max-width:none;height:auto}
+.hece .devam{margin:26px 0 6px}
+.hece-manzara{display:block;width:calc(100% + 2 * var(--hp));margin:14px calc(-1 * var(--hp)) 0;max-width:none;height:auto}
 @media (max-width:900px){
-  .hece-perde{padding:0}
-  .hece{border-radius:0;padding:20px 14px 0;border-width:4px;outline-offset:-10px}
-  .hece-kapat{top:6px;right:8px;width:40px;height:40px;font-size:40px}
-  .hece{padding-top:56px}
-  .hece-kim p{text-align:left}
   .hece-sairler{gap:8px}
   .hece-ust,.hece-alt{grid-template-columns:1fr}
   .hece-sairler{grid-template-columns:repeat(3,1fr)}
   .hece-alt{gap:44px}
-  .hece-manzara{width:calc(100% + 28px);margin:18px -14px 0}
 }
