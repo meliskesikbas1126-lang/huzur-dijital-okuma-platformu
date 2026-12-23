@@ -147,9 +147,8 @@ window.SANAT_KELIMELER = [
 {
   id: "nefes", ifade: "acıklı nefesleri", baslik: "Acıklı nefesler", tur: "Müzik · Anadolu imgesi", renk: "anadolu",
   medya: [
-    { tur: "ses", src: "ses/duduk.mp3", baslik: "Dinleyin: Nefesli bir halk çalgısından hüzünlü bir ezgi",
-      aciklama: "Kayıttaki çalgı düdüktür (duduk). Kayısı ağacından yapılan, kamışlı bu çalgı, Anadolu’da “mey” adıyla bilinen çalgıyla aynı ailedendir. Doğu Anadolu ve Kafkasya’nın en içli seslerinden biri sayılır.",
-      lisans: "Çalan ve kaydeden: I. Mazia · CC BY-SA 4.0 · Wikimedia Commons" },
+    { tur: "video", yt: "HS125xrsrvs", baslik: "İzleyin ve dinleyin: Acıklı nefesler",
+      aciklama: "Videoyu proje ekibi seçti." },
     { tur: "foto", src: "img/sanat/duduk.jpg", alt: "Ahşap gövdeli, kamışlı nefesli çalgı düdük (mey)" }],
   anlam: "<b>Acıklı</b>: Acı veren, hüzünlü, insanın içini sızlatan. <b>Nefes</b>: Soluk; mecazen <b>iç çekiş, “ah”</b>. Ayrıca Alevî-Bektaşî geleneğinde dinî-tasavvufi halk şiirlerine de “nefes” denir.",
   metin: "“Istırap çekenlerin acıklı nefesleri / Bizde geçer en hazin bir musiki yerine!” Batı’nın görkemli orkestrasının karşısına şair <b>acı çeken insanların iç çekişlerini</b> koyar. “Biz” için en etkileyici müzik, halkın acısının sesidir. Sanat, insanın acısını paylaşabildiği ölçüde değerlidir.",
@@ -196,9 +195,8 @@ window.SANAT_KELIMELER = [
 {
   id: "turku", ifade: "türküler tuttururken", baslik: "Türkü tutturmak", tur: "Halk müziği · Anadolu imgesi", renk: "anadolu",
   medya: [
-    { tur: "ses", src: "ses/saz.mp3", baslik: "Dinleyin: Bağlamanın (sazın) sesi",
-      aciklama: "Türküler çoğunlukla bağlama eşliğinde söylenir. Bu kısa kayıtta bağlamanın tellerinden çıkan sesi dinleyebilirsiniz.",
-      lisans: "Kayıt: Poniol · CC BY-SA 3.0 · Wikimedia Commons" },
+    { tur: "video", yt: "CtNROARrRCM", baslik: "Dinleyin: Neşet Ertaş – “Yolcu”",
+      aciklama: "Türküler çoğunlukla bağlama eşliğinde söylenir. Bozkırın Tezenesi Neşet Ertaş’ın (1938–2012) sesinden ve bağlamasından “Yolcu”. Kaydı proje ekibi seçti." },
     { tur: "foto", src: "img/sanat/baglama.jpg", alt: "Âşık Veysel’in müzede sergilenen bağlaması" }],
   anlam: "<b>Türkü</b>: Halkın ortak malı olan, çoğunlukla söyleyeni bilinmeyen (anonim) ya da âşıklar tarafından söylenmiş halk şarkısı. <b>Tutturmak</b>: Bir şeye başlayıp sürdürmek. <b>“Türkü tutturmak”</b>: Coşkuyla, yüksek sesle türkü söylemeye başlamak ve devam etmek.",
   metin: "“Arkadaş, biz bu yolda türküler tuttururken” “Biz” kendi yolunda <b>türkü söyleyerek</b> yürür. Bu, Anadolu yollarında türkü söyleyerek yürüyen yolcuların görüntüsünü hatırlatır. Türkü burada “biz”in sanat anlayışının özetidir: <b>Halktan doğan, halkla birlikte söylenen</b> bir sanat.",

@@ -147,14 +147,14 @@
   };
   /* YouTube videosu: dokununca yüklenir (sayfa açılışını yavaşlatmaz, izlenmeden YouTube'a bağlanmaz) */
   const videoHTML = m => `<div class="video-kutu"><p class="ses-bas">${esc(m.baslik)}</p>
-      <div class="video" data-yt="${esc(m.yt)}"><button type="button" class="video-oynat" aria-label="Videoyu oynat"><span>▶</span>Videoyu oynat</button></div>
+      <div class="video" data-yt="${esc(m.yt)}" data-baslik="${esc(m.baslik)}"><button type="button" class="video-oynat" aria-label="Videoyu oynat"><span>▶</span>Videoyu oynat</button></div>
       <p class="ses-not">${esc(m.aciklama)} <a href="https://www.youtube.com/watch?v=${esc(m.yt)}" target="_blank" rel="noopener">YouTube’da aç ↗</a></p></div>`;
   function videoBagla(kap) {
     $$('.video', kap).forEach(v => v.querySelector('.video-oynat').onclick = () => {
       $$('audio').forEach(a => a.pause());
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1&rel=0`;
-      f.title = 'Mahur makamında bir eser (YouTube videosu)';
+      f.title = (v.dataset.baslik || 'Video') + ' (YouTube videosu)';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
       v.appendChild(f); v.classList.add('oynuyor');
     });
