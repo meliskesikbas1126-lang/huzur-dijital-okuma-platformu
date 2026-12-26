@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body data-gorunum="giris" data-eser="ana">
 
@@ -579,6 +579,7 @@
     <aside class="panel" id="sanat-panel" aria-label="Açıklama paneli" aria-live="polite" tabindex="-1"></aside>
     <div class="perde"></div>
     <article class="metin-kagit">
+      <button type="button" class="odak-ac" data-odak-ac aria-label="Şiir odak modunu aç" title="Şiir odak modu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Odak modu</span></button>
       <header><h3>Sanat</h3><p>Faruk Nafiz Çamlıbel · Renkli ifadelere dokunun</p><svg class="ss"><use href="#susleme"/></svg></header>
       <p class="ipucu"><svg><use href="#i-dokun"/></svg><span>Renkli ve altı noktalı ifadelere dokunun ya da tıklayın. Açıklama, görsel ve bazı ifadelerde <b>ses kaydı</b> <b>solda</b> (telefonda <b>alttan</b>) açılır. Okuduğunuz ifadelerin yanında küçük bir nokta belirir.</span></p>
       <div class="siir" id="siir">
@@ -662,6 +663,8 @@
 <script src="js/data.js?v=6"></script>
 <script src="js/gorseller.js?v=5"></script>
 <script src="js/sanat-data.js?v=13"></script>
+<button type="button" class="odak-kapat" data-odak-kapat aria-label="Odak modundan çık" title="Odak modundan çık (Esc)">×</button>
 <script src="js/app.js?v=13"></script>
+<script src="js/odak.js?v=1"></script>
 </body>
 </html>
