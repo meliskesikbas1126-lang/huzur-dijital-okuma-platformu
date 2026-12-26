@@ -400,22 +400,22 @@ body:not([data-eser=huzur]) [data-icin=huzur],body:not([data-eser=sanat]) [data-
 }
 
 /* ---------- Şiir Odak Modu ---------- */
-#s-sanat-okuma .metin-kagit{position:relative}
+.odak-bolum .metin-kagit{position:relative}
 .odak-ac{position:absolute;top:14px;right:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--par3);border-radius:999px;background:#fffaf0;color:var(--lac);font:600 14px/1 var(--serif);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
 .odak-ac:hover{background:var(--lac);color:var(--par)}
 .odak-ac svg{width:18px;height:18px}
 .odak-kapat{display:none}
 body.odak .yan,body.odak .ust,body.odak .odak-ac,
-body.odak #s-sanat-okuma .okuma-ust,body.odak #s-sanat-okuma .anahtar,body.odak #s-sanat-okuma .tebrik,
-body.odak #s-sanat-okuma .ipucu,body.odak #s-sanat-okuma .butun,body.odak #s-sanat-okuma .altbilgi{display:none!important}
+body.odak .sayfa.acik.odak-bolum .okuma-ust,body.odak .sayfa.acik.odak-bolum .anahtar,body.odak .sayfa.acik.odak-bolum .tebrik,
+body.odak .sayfa.acik.odak-bolum .ipucu,body.odak .sayfa.acik.odak-bolum .butun,body.odak .sayfa.acik.odak-bolum .altbilgi{display:none!important}
 body.odak main{margin-left:0}
-body.odak #s-sanat-okuma .zemin{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(80px,8vh,100px);padding-bottom:clamp(20px,4vh,48px)}
-body.odak #s-sanat-okuma .okuma{width:100%}
+body.odak .sayfa.acik.odak-bolum .zemin{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(80px,8vh,100px);padding-bottom:clamp(20px,4vh,48px)}
+body.odak .sayfa.acik.odak-bolum .okuma{width:100%}
 body.odak .odak-kapat{display:grid;place-items:center;position:fixed;top:clamp(10px,2vh,20px);right:clamp(10px,2vw,24px);z-index:70;width:52px;height:52px;border-radius:50%;border:2px solid var(--altin2);background:var(--lac);color:var(--par);font:400 34px/1 var(--serif);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 body.odak .odak-kapat:hover{background:var(--lac2)}
 @media (max-width:900px){
   .odak-ac span{display:none}
   .odak-ac{padding:7px 8px;top:10px;right:10px}
   body.odak .odak-kapat{width:44px;height:44px;font-size:30px}
-  body.odak #s-sanat-okuma .zemin{padding-top:66px}
+  body.odak .sayfa.acik.odak-bolum .zemin{padding-top:66px}
 }

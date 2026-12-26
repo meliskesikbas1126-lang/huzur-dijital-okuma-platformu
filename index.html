@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/style.css?v=15">
 </head>
 <body data-gorunum="giris" data-eser="ana">
 
@@ -309,7 +309,7 @@
 </section>
 
 <!-- ============ 4. ETKİLEŞİMLİ OKUMA ============ -->
-<section class="sayfa" id="s-okuma" aria-label="Etkileşimli okuma">
+<section class="sayfa odak-bolum" id="s-okuma" aria-label="Etkileşimli okuma">
  <div class="zemin">
   <div class="okuma-ust">
     <h2>Huzur <small>Ahmet Hamdi Tanpınar · Seçilen bölüm</small></h2>
@@ -334,6 +334,7 @@
     <aside class="panel" id="panel" aria-label="Açıklama paneli" aria-live="polite" tabindex="-1"></aside>
     <div class="perde" id="perde"></div>
     <article class="metin-kagit">
+      <button type="button" class="odak-ac" data-odak-ac aria-label="Metin odak modunu aç" title="Metin odak modu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Odak modu</span></button>
       <header><h3>Huzur</h3><p>Seçilen bölüm · Renkli ifadelere dokunun</p><svg class="ss"><use href="#susleme"/></svg></header>
       <p class="ipucu"><svg><use href="#i-dokun"/></svg><span>Renkli ve altı noktalı ifadelere dokunun ya da tıklayın. Açıklama, görsel ve düşünme sorusu <b>solda</b> (telefonda <b>alttan</b>) açılır. Okuduğunuz ifadelerin yanında küçük bir nokta belirir.</span></p>
       <div class="roman" id="roman">
@@ -556,7 +557,7 @@
 </section>
 
 <!-- ============ 7. SANAT: ETKİLEŞİMLİ OKUMA ============ -->
-<section class="sayfa" id="s-sanat-okuma" aria-label="Sanat şiiri etkileşimli okuma">
+<section class="sayfa odak-bolum" id="s-sanat-okuma" aria-label="Sanat şiiri etkileşimli okuma">
  <div class="zemin">
   <div class="okuma-ust">
     <h2>Sanat <small>Faruk Nafiz Çamlıbel · Şiir</small></h2>
@@ -665,6 +666,6 @@
 <script src="js/sanat-data.js?v=13"></script>
 <button type="button" class="odak-kapat" data-odak-kapat aria-label="Odak modundan çık" title="Odak modundan çık (Esc)">×</button>
 <script src="js/app.js?v=13"></script>
-<script src="js/odak.js?v=1"></script>
+<script src="js/odak.js?v=2"></script>
 </body>
 </html>
