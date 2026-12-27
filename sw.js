@@ -1,7 +1,7 @@
 /* Yeni Nesil Okuma – service worker
    İlke: İnternet varken her şey her zaman internetten gelir (site bugünkü gibi çalışır).
    Kayıtlı kopya yalnızca bağlantı yoksa kullanılır. YouTube gibi dış adreslere dokunulmaz. */
-const SURUM = 'yno-v1';
+const SURUM = 'yno-v2';
 const DOSYALAR = [
 "./",
 "index.html",
@@ -64,9 +64,13 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const r = e.request;
-  if (r.method !== 'GET' || r.headers.has('range')) return;
+  if (r.method !== 'GET') return;
   const url = new URL(r.url);
   const ayni = url.origin === self.location.origin;
+  if (r.headers.has('range')) { // ses dosyaları parça parça istenir: internet yoksa kayıtlı kopyadan parça üret
+    if (ayni) e.respondWith(fetch(r).catch(() => parca(r)));
+    return;
+  }
   if (!ayni && !YAZI_TIPI.test(r.url)) return; // YouTube vb. tarayıcıya bırakılır
   e.respondWith(
     /* cache: 'no-cache' → her istekte sunucuya sorulur; değişiklik varsa yenisi gelir */
@@ -76,3 +80,18 @@ self.addEventListener('fetch', e => {
     }).catch(() => caches.match(r, { ignoreSearch: ayni }).then(k => k || (r.mode === 'navigate' ? caches.match('index.html') : Response.error())))
   );
 });
+
+function parca(r) {
+  return caches.match(r.url, { ignoreSearch: true }).then(k => {
+    if (!k) return Response.error();
+    return k.arrayBuffer().then(buf => {
+      const m = /bytes=(\d*)-(\d*)/.exec(r.headers.get('range') || '');
+      const top = buf.byteLength;
+      let bas = m && m[1] ? parseInt(m[1], 10) : 0, son = m && m[2] ? parseInt(m[2], 10) : top - 1;
+      if (m && !m[1] && m[2]) { bas = Math.max(0, top - parseInt(m[2], 10)); son = top - 1; }
+      son = Math.min(son, top - 1);
+      return new Response(buf.slice(bas, son + 1), { status: 206, statusText: 'Partial Content',
+        headers: { 'Content-Type': k.headers.get('Content-Type') || 'audio/mpeg', 'Content-Range': 'bytes ' + bas + '-' + son + '/' + top, 'Content-Length': String(son - bas + 1), 'Accept-Ranges': 'bytes' } });
+    });
+  });
+}
