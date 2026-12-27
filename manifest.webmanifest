@@ -1,0 +1,16 @@
+{
+  "name": "Yeni Nesil Okuma – Etkileşimli Edebî Metinler",
+  "short_name": "Yeni Nesil Okuma",
+  "description": "Huzur ve Sanat için etkileşimli, bütüncül anlamaya dayalı dijital okuma platformu.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e2747",
+  "theme_color": "#0e2747",
+  "icons": [
+    { "src": "img/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
