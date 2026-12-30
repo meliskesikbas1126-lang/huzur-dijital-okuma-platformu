@@ -1,11 +1,12 @@
 /* Yeni Nesil Okuma – service worker
    İlke: İnternet varken her şey her zaman internetten gelir (site bugünkü gibi çalışır).
    Kayıtlı kopya yalnızca bağlantı yoksa kullanılır. YouTube gibi dış adreslere dokunulmaz. */
-const SURUM = 'yno-v2';
+const SURUM = 'yno-v3';
 const DOSYALAR = [
 "./",
 "index.html",
 "manifest.webmanifest",
+"kaynakca.html",
 "css/style.css",
 "img/abbasi.jpg",
 "img/bogaz.jpg",
