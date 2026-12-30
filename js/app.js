@@ -26,6 +26,12 @@
     window.scrollTo(0, 0);
   }
   addEventListener('hashchange', goster);
+  /* Ana ekrana kurulan uygulama (PWA) her açılışta ana sayfayla başlar */
+  try {
+    if ((matchMedia('(display-mode: standalone)').matches || navigator.standalone) && location.hash && !sessionStorage.getItem('yno-acildi'))
+      history.replaceState(null, '', location.pathname + location.search);
+    sessionStorage.setItem('yno-acildi', '1');
+  } catch (e) { }
 
   /* ---------------- şematik harita ---------------- */
   const YER = {
