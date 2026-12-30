@@ -1,10 +1,11 @@
 /* Sanat (Faruk Nafiz Çamlıbel) – 23 seçili ifadenin içerikleri, şiirdeki sıraya göre.
-   renk: "sen"/"biz" anlatıcılar (mor), "bati" Batı'ya ait imgeler (mavi),
-         "anadolu" Anadolu'ya ait imgeler (kırmızı), "sonuc" son dörtlük (yeşil).
+   renk (Renk Rehberi): "mekan" mekân ve yer (mavi), "mecaz" mecaz ve imgesel ifadeler (bordo),
+         "kultur" kültür ve sanat (yeşil), "dilb" dil bilgisel unsurlar (mor),
+         "muzik" müzik ve ses (turuncu), "hareket" hareket ve eylem (turkuaz).
    medya türleri: foto, kart, ses, karsit (sen–biz tablosu), yol (ayrılan yollar), zamir (şiirde göster düğmesi) */
 window.SANAT_KELIMELER = [
 {
-  id: "sen", ifade: "senin", baslik: "Sen", tur: "Anlatım · Seslenilen kişi", renk: "zamir",
+  id: "sen", ifade: "senin", baslik: "Sen", tur: "Anlatım · Seslenilen kişi", renk: "dilb",
   medya: [{ tur: "zamir", hedef: "sen" }, { tur: "karsit" }],
   anlam: "<b>Sen</b>, ikinci tekil kişi zamiridir: Konuşanın karşısındaki kişiyi gösterir.",
   metin: "Şair şiir boyunca bir kişiye seslenir. Son dörtlükte ona “<b>Arkadaş</b>” der. Bu “sen”, sanatta güzelliği yalnızca Batı’da arayan bir sanatçı ya da aydındır. Şiirde “sen”e ait her şey Batı’nın veya antik çağın sanatıdır: <b>bahçe, mozaik, mabet, raks, beyaz kelebek, orkestra, kadın heykeli</b>. Bu yüzden “sen” tek bir kişiden çok, bir <b>sanat anlayışının temsilcisidir</b>.",
@@ -13,7 +14,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “sen”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
-  id: "bahce", ifade: "bahçede", baslik: "Bahçe", tur: "İmge · Batı", renk: "bati",
+  id: "bahce", ifade: "bahçede", baslik: "Bahçe", tur: "İmge · Batı", renk: "mekan",
   medya: [{ tur: "foto", src: "img/sanat/bahce-yeni.jpg", alt: "Versay Sarayı ve önündeki geometrik düzenli çiçek tarhları" }],
   anlam: "<b>Bahçe</b>: Çiçek, ağaç ya da sebze yetiştirilen, çevresi belirli, çoğu zaman insan eliyle düzenlenmiş alan.",
   metin: "“Yalnız senin gezdiğin bahçede açmaz çiçek” dizesinde bahçe, <b>Batı’nın kültür ve sanat dünyasını</b> temsil eder. Şair muhatabına şunu söyler: Güzellik yalnızca senin hayran olduğun o bahçede açmaz. Batı’yı doğrudan söylemek yerine bahçe imgesini kullanır. Bu bir <b>istiare (eğretileme)</b> örneğidir.",
@@ -22,7 +23,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “bahçe”; Encyclopaedia Britannica, “Versailles, Palace of”."
 },
 {
-  id: "cicek", ifade: "çiçek", baslik: "Çiçek", tur: "İmge · Güzellik", renk: "bati",
+  id: "cicek", ifade: "çiçek", baslik: "Çiçek", tur: "İmge · Güzellik", renk: "mecaz",
   medya: [{ tur: "foto", src: "img/sanat/cicek.jpg", alt: "Anadolu’da kendiliğinden açmış bir gelincik çiçeği" }],
   anlam: "<b>Çiçek</b>: Bitkilerin renkli, çoğu zaman güzel kokulu üreme organı. Mecaz anlamıyla <b>güzellik, güzel ve değerli şey</b>.",
   metin: "Dizede çiçek, <b>güzelliğin ve sanat eserinin</b> karşılığıdır. “Yalnız senin gezdiğin bahçede açmaz çiçek” demek, güzelliğin yalnızca Batı’ya ait olmadığını söylemektir. Çiçek, bakımlı bir bahçede açabildiği gibi Anadolu’nun dağında, tarlasında da kendiliğinden açar.",
@@ -31,7 +32,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “çiçek”; TDV İslâm Ansiklopedisi, “Çini”."
 },
 {
-  id: "biz", ifade: "Bizim", baslik: "Biz", tur: "Anlatım · Konuşan topluluk", renk: "zamir",
+  id: "biz", ifade: "Bizim", baslik: "Biz", tur: "Anlatım · Konuşan topluluk", renk: "dilb",
   medya: [{ tur: "zamir", hedef: "biz" }, { tur: "karsit" }],
   anlam: "<b>Biz</b>, birinci çoğul kişi zamiridir: Konuşanı ve onunla aynı tarafta olanları birlikte gösterir.",
   metin: "Şair “ben” değil “<b>biz</b>” der. Böylece kendi zevkini değil, aynı sanat anlayışını paylaşan bir topluluğun sesini dile getirir: Sanatını Anadolu’dan besleyen sanatçılar ve onların anlattığı halk. “Biz”e ait imgeler şunlardır: <b>binbir bahar, sülüs yazı, yeşil çini, zeybek, acıklı nefesler, köylünün kıvrılmayan beli, türküler</b>.",
@@ -40,7 +41,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “biz”; İnci Enginün, Yeni Türk Edebiyatı (1839–2000)."
 },
 {
-  id: "binbir", ifade: "binbir baharı", baslik: "Binbir bahar", tur: "İmge · Anadolu", renk: "anadolu",
+  id: "binbir", ifade: "binbir baharı", baslik: "Binbir bahar", tur: "İmge · Anadolu", renk: "mecaz",
   medya: [{ tur: "foto", src: "img/sanat/binbir-bahar-yeni.jpg", alt: "Karlı dağların eteğinde rengârenk çiçeklerle kaplı bir yayla yamacı" }],
   anlam: "<b>Binbir</b>, Türkçede kesin bir sayı değil, <b>“sayısız, pek çok”</b> anlamı taşır (Binbir Gece Masalları, Binbirkilise). <b>Bahar</b> ilkbahar demektir; mecazen tazelik, güzellik ve canlılık dönemini anlatır.",
   metin: "“Bizim diyarımız da binbir baharı saklar!” Anadolu, sayısız güzelliği içinde taşır. Buradaki önemli fiil “<b>saklar</b>”dır: Bu güzellikler vardır ama gizlidir, henüz keşfedilmemiştir. Ünlem işareti, şairin bu konudaki coşkusunu ve kararlılığını gösterir.",
@@ -49,7 +50,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “binbir”, “bahar”."
 },
 {
-  id: "kol", ifade: "Kolumuzdan tutarak sen istersen bizi çek", baslik: "Kolumuzdan tutarak sen istersen bizi çek", tur: "İmge · Sen ile biz", renk: "zamir", basliklar: ["Anlamı", "Şiirdeki bağlamı", "Çağrıştırdığı düşünce"],
+  id: "kol", ifade: "Kolumuzdan tutarak sen istersen bizi çek", baslik: "Kolumuzdan tutarak sen istersen bizi çek", tur: "İmge · Sen ile biz", renk: "mecaz", basliklar: ["Anlamı", "Şiirdeki bağlamı", "Çağrıştırdığı düşünce"],
   medya: [{ tur: "foto", src: "img/sanat/kolumuzdan-tutarak.jpg", alt: "Batılı giyimli bir genç, yerel kıyafetli bir gencin kolundan tutup onu kendi tarafına çekiyor" }],
   anlam: "<b>Birini kolundan tutup çekmek</b>: Onu istemediği hâlde, zorla bir yere götürmeye çalışmak. Mecaz olarak birini <b>kendi düşüncesine ya da yoluna zorla yöneltmek</b>.",
   metin: "Dize ilk dörtlükte yer alır: “Kolumuzdan tutarak sen istersen bizi çek, / İncinir düz caddede dağda gezen ayaklar.” Şair muhatabına, yani sanatta güzelliği yalnızca Batı’da arayan “sen”e seslenir: İstersen bizi kolumuzdan tutup kendi yoluna çekmeyi dene. Ama hemen ardından sonucu söyler: Dağa alışmış ayaklar o düz caddede incinir. Yani “biz” oraya zorla götürülse bile <b>o yola uyamaz</b>. “Sen istersen” sözü bir meydan okuma gibidir: Deneyebilirsin ama işe yaramaz.",
@@ -58,7 +59,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “çekmek”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
-  id: "cadde", ifade: "düz caddede", baslik: "Düz cadde", tur: "İmge · Batı", renk: "bati", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  id: "cadde", ifade: "düz caddede", baslik: "Düz cadde", tur: "İmge · Batı", renk: "mekan", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
   medya: [{ tur: "foto", src: "img/sanat/duz-cadde.jpg", alt: "İki yanı ağaçlarla çevrili, ucunda bir zafer takı görünen dümdüz ve geniş bir cadde" }],
   anlam: "<b>Cadde</b>: Şehirde iki yanında yapılar bulunan, geniş ve işlek yol. <b>Düz cadde</b>; engebesiz, pürüzsüz, önceden planlanıp yapılmış şehir yoludur.",
   metin: "“Kolumuzdan tutarak sen istersen bizi çek, / İncinir düz caddede dağda gezen ayaklar.” Şair muhatabına şunu söyler: Bizi kolumuzdan tutup kendi yoluna çekmeye çalışabilirsin ama bu yol bize göre değildir. Buradaki düz cadde, <b>Batı’nın düzenli ve kurallı sanat anlayışını</b> ve onun yaşam biçimini temsil eder. Şair Batı’yı doğrudan söylemez; onu bir şehir caddesi imgesiyle anlatır. Bu, ilk dizedeki “bahçe” imgesiyle aynı çizgidedir: İkisi de insan eliyle düzenlenmiş, sınırları belli yerlerdir.",
@@ -67,7 +68,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “cadde”, “düz”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
-  id: "dagda", ifade: "dağda gezen ayaklar", baslik: "Dağda gezen ayaklar", tur: "İmge · Anadolu insanı", renk: "anadolu", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  id: "dagda", ifade: "dağda gezen ayaklar", baslik: "Dağda gezen ayaklar", tur: "İmge · Anadolu insanı", renk: "hareket", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
   medya: [{ tur: "foto", src: "img/sanat/dagda-gezen-ayaklar.jpg", alt: "Gün batımında taşlı bir dağ patikasında yürüyen, eski ayakkabılı ayaklar" }],
   anlam: "<b>Dağda gezen ayaklar</b>: Engebeli, taşlı dağ yollarında yürümeye alışmış ayaklar. Mecaz olarak <b>dağa, doğaya ve zorluğa alışmış insan</b>.",
   metin: "Şair burada “biz”i, yani <b>Anadolu insanını</b> ve kendisi gibi düşünen sanatçıları “dağda gezen ayaklar” olarak anlatır. Bu ayaklar zor yollara alışkındır ama düz caddede incinir. Şairin demek istediği şudur: Biz kendi toprağımızın sanatıyla büyüdük; bize yabancı bir sanat anlayışına zorla uyamayız. Bu dize, ilk dörtlüğü bir sonuca bağlar ve şiirin geri kalanında “biz”in neden Anadolu’nun sanatını seçtiğini haber verir.",
@@ -76,7 +77,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “ad aktarması”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
-  id: "mozaik", ifade: "mozaik", baslik: "Mozaik", tur: "Sanat tarihi · Batı imgesi", renk: "bati",
+  id: "mozaik", ifade: "mozaik", baslik: "Mozaik", tur: "Sanat tarihi · Batı imgesi", renk: "kultur",
   medya: [{ tur: "foto", src: "img/sanat/mozaik-yeni.jpg", alt: "Kubbesi ve duvarları küçük renkli parçalarla süslenmiş kemerli bir iç mekân" }],
   anlam: "<b>Mozaik</b>: Küçük renkli taş, cam ya da pişmiş toprak parçalarının yan yana dizilip yapıştırılmasıyla yapılan resim veya süsleme.",
   metin: "“Sen kubbesinde ince bir mozaik arar da / Gezersin kırk asırlık mabedin içini” Muhatap, çok eski yapıların kubbelerinde <b>ince işçilikli mozaikler</b> arayan, eski çağların sanatına hayran bir sanatseverdir. Şair mozaiği “sen”in, yani Batı’ya ve antik çağa yönelen sanat anlayışının tarafına koyar.",
@@ -85,7 +86,7 @@ window.SANAT_KELIMELER = [
   kaynak: "Encyclopaedia Britannica, “Mosaic”; T.C. Kültür ve Turizm Bakanlığı, Zeugma Mozaik Müzesi."
 },
 {
-  id: "mabed", ifade: "kırk asırlık mabedin", baslik: "Mabet (mabed)", tur: "Mimari · Batı imgesi", renk: "bati",
+  id: "mabed", ifade: "kırk asırlık mabedin", baslik: "Mabet (mabed)", tur: "Mimari · Batı imgesi", renk: "mekan",
   medya: [{ tur: "foto", src: "img/sanat/mabed-yeni.jpg", alt: "Altın süslemeli, avizeli eski bir mabedin iç mekânı" }],
   anlam: "<b>Mabet</b> (eski yazılışıyla mabed): Tapınak, ibadethane, ibadet edilen yer. Arapça “ibadet” kelimesiyle aynı köktendir. <b>Kırk asır</b> ise kırk yüzyıl, yani dört bin yıl demektir.",
   metin: "Muhatap, “kırk asırlık” bir tapınağın içini gezer. Kırk asır kesin bir yaş değil, <b>çok eski</b> anlamında bir abartıdır (mübalağa). Şair, “sen”in güzelliği yaşayan hayatta değil, <b>geçmişin büyük anıtlarında</b> aradığını söyler.",
@@ -94,7 +95,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “mabet”, “asır”; Encyclopaedia Britannica, “Parthenon”."
 },
 {
-  id: "sulus", ifade: "sülüs yazı", baslik: "Sülüs yazı", tur: "Hat sanatı · Anadolu imgesi", renk: "anadolu",
+  id: "sulus", ifade: "sülüs yazı", baslik: "Sülüs yazı", tur: "Hat sanatı · Anadolu imgesi", renk: "kultur",
   medya: [{ tur: "foto", src: "img/sanat/sulus-yeni.jpg", alt: "Bir caminin duvarında yeşil zemin üzerine altın renkli büyük hat levhası" }],
   anlam: "<b>Sülüs</b>: İslam hat (güzel yazı) sanatının en önemli yazı türlerinden biri. Kelime Arapçada “üçte bir” demektir. Harfleri yuvarlak, gösterişli ve dengelidir. Büyük boyutta yazılan türüne <b>celî sülüs</b> denir.",
   metin: "“Bizi sarsar bir sülüs yazı görsek duvarda” Bir cami, türbe ya da çeşme duvarındaki yazı, “biz”i derinden etkiler. “<b>Sarsmak</b>” çok güçlü bir fiildir: Muhatap mozaiği “arar”, biz ise yazıyı görünce sarsılırız. Şair kendi medeniyetinin sanatına karşı duyulan <b>coşkulu bağlılığı</b> anlatır.",
@@ -103,7 +104,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDV İslâm Ansiklopedisi, “Sülüs” ve “Hat” maddeleri."
 },
 {
-  id: "cini", ifade: "yeşil çini", baslik: "Çini", tur: "Süsleme sanatı · Anadolu imgesi", renk: "anadolu",
+  id: "cini", ifade: "yeşil çini", baslik: "Çini", tur: "Süsleme sanatı · Anadolu imgesi", renk: "kultur",
   medya: [{ tur: "foto", src: "img/sanat/cini-yeni.jpg", alt: "Altıgen turkuaz çiniler arasında desenli bir çini madalyon" }],
   anlam: "<b>Çini</b>: Yüzeyi desenlenip sırlanarak yüksek ısıda pişirilen seramik levha veya kap. Özellikle duvarları kaplamak için kullanılır.",
   metin: "“Bize heyecan verir bir parça yeşil çini...” Dikkat edin: Koca bir tapınak değil, <b>“bir parça”</b> çini yeter. Küçük bir çini parçası bile “biz”e bütün bir medeniyeti hatırlatır. Dizenin sonundaki <b>üç nokta</b>, heyecanın sözle anlatılamayıp sürdüğünü hissettirir.",
@@ -112,7 +113,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDV İslâm Ansiklopedisi, “Çini”; Bursa Büyükşehir Belediyesi, Yeşil Türbe."
 },
 {
-  id: "raks", ifade: "raksına", baslik: "Raks", tur: "Dans · Batı imgesi", renk: "bati",
+  id: "raks", ifade: "raksına", baslik: "Raks", tur: "Dans · Batı imgesi", renk: "hareket",
   medya: [{ tur: "foto", src: "img/sanat/raks-yeni.jpg", alt: "Işıklı bir sahnede uçuşan beyaz elbisesiyle dönerek dans eden bir dansçı" }],
   anlam: "<b>Raks</b>: Dans, oyun. Arapça kökenli bir kelimedir. “Raksa dalmak”, dansı kendinden geçerek izlemek ya da dansa kapılmak demektir.",
   metin: "“Sen raksına dalarken için titrer derinden, / Çiçekli bir sahnede bir beyaz kelebeğin” Burada raks, <b>sahnede yapılan Batı dansı</b>, yani bale anlamındadır. Muhatap, süslü bir sahnede dans eden balerini izlerken “içi titrer”, derinden etkilenir. Şair onun duygusunu küçümsemez; aynı duyguyu “biz”in zeybekte yaşadığını söyler.",
@@ -121,7 +122,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “raks”; Encyclopaedia Britannica, “Ballet”, “Edgar Degas”."
 },
 {
-  id: "kelebek", ifade: "beyaz kelebeğin", baslik: "Beyaz kelebek", tur: "İmge · Eğretileme", renk: "bati",
+  id: "kelebek", ifade: "beyaz kelebeğin", baslik: "Beyaz kelebek", tur: "İmge · Eğretileme", renk: "mecaz",
   medya: [{ tur: "foto", src: "img/sanat/beyaz-kelebek-yeni.jpg", alt: "Beyaz tütüsüyle sahnede dans eden bir balerin" }],
   anlam: "Gerçek anlamıyla <b>kelebek</b>, renkli kanatlı bir böcektir. Şiirde ise bu kelime <b>mecaz anlamda</b> kullanılmıştır.",
   metin: "Şiirdeki “beyaz kelebek”, <b>beyaz tütüsüyle sahnede süzülen bir balerindir</b>. Şair balerine adıyla seslenmez, onu bir kelebeğe benzetir. Benzetilen (balerin) söylenmeyip yalnızca benzeyen (kelebek) söylendiği için bu bir <b>istiare (eğretileme)</b> örneğidir. “Çiçekli bir sahne” de bu benzetmeyi tamamlar: Kelebek çiçekler arasında uçar.",
@@ -130,7 +131,7 @@ window.SANAT_KELIMELER = [
   kaynak: "Faruk Nafiz Çamlıbel, “Sanat”; TDK Güncel Türkçe Sözlük, “kelebek”, “istiare”."
 },
 {
-  id: "zeybek", ifade: "zeybeğin", baslik: "Zeybek", tur: "Halk oyunu · Anadolu imgesi", renk: "anadolu",
+  id: "zeybek", ifade: "zeybeğin", baslik: "Zeybek", tur: "Halk oyunu · Anadolu imgesi", renk: "hareket",
   medya: [{ tur: "foto", src: "img/sanat/zeybek-yeni.jpg", alt: "Gün batımında, kollarını açıp diz çökerek zeybek figürü yapan bir oyuncunun silueti" }],
   anlam: "<b>Zeybek</b>: Ege Bölgesi’ne özgü, ağır ve ağırbaşlı bir halk oyunu. Kelime aynı zamanda tarihte Ege’nin dağlık bölgelerinde yaşayan, <b>efe</b> denen liderlerin çevresinde toplanan yiğit topluluklarını da anlatır.",
   metin: "“Bizim de kalbimizi kımıldatır yerinden / Toprağa diz vuruşu dağ gibi bir zeybeğin.” Zeybek oyununda oyuncu dizini yere vurur. Bu figür <b>güç, cesaret ve vakarı</b> gösterir. “Dağ gibi” benzetmesi zeybeği büyük, sağlam ve sarsılmaz gösterir. Balerin seyirciyi “içten titretir”, zeybek ise “kalbi yerinden kımıldatır”.",
@@ -139,7 +140,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDV İslâm Ansiklopedisi, “Zeybek”; Kültür ve Turizm Bakanlığı, Türk Halk Oyunları."
 },
 {
-  id: "orkestra", ifade: "orkestra sesleri", baslik: "Orkestra sesleri", tur: "Müzik · Batı imgesi", renk: "bati",
+  id: "orkestra", ifade: "orkestra sesleri", baslik: "Orkestra sesleri", tur: "Müzik · Batı imgesi", renk: "muzik",
   medya: [
     { tur: "ses", src: "ses/orkestra-firtina.mp3", baslik: "Dinleyin: Beethoven, 6. Senfoni (“Pastoral”), 4. bölüm “Fırtına”",
       aciklama: "Kaydın ilk 2,5 dakikası. Sessiz başlangıca, ilk yağmur damlalarını anlatan yaylı çalgılara, gök gürültüsünü taklit eden timpaniye (davul) ve fırtınanın yavaş yavaş dinmesine dikkat edin.",
@@ -152,7 +153,7 @@ window.SANAT_KELIMELER = [
   kaynak: "Encyclopaedia Britannica, “Orchestra”, “Symphony No. 6 in F Major”; kayıt: Musopen."
 },
 {
-  id: "nefes", ifade: "acıklı nefesleri", baslik: "Acıklı nefesler", tur: "Müzik · Anadolu imgesi", renk: "anadolu",
+  id: "nefes", ifade: "acıklı nefesleri", baslik: "Acıklı nefesler", tur: "Müzik · Anadolu imgesi", renk: "muzik",
   medya: [
     { tur: "video", yt: "HS125xrsrvs", baslik: "İzleyin ve dinleyin: “Şu Yüce Dağı Duman Kaplamış” (uzun hava)",
       aciklama: "Seslendiren: Aysun Gültekin. Uzun hava, belli bir ritme bağlı olmadan, serbestçe ve içli bir sesle söylenen halk ezgisidir. Videoyu proje ekibi seçti." }],
@@ -163,7 +164,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “nefes”, “acıklı”; TDV İslâm Ansiklopedisi, “Nefes”."
 },
 {
-  id: "musiki", ifade: "musiki", baslik: "Musiki", tur: "Kelime · Müzik", renk: "anadolu",
+  id: "musiki", ifade: "musiki", baslik: "Musiki", tur: "Kelime · Müzik", renk: "muzik",
   medya: [{ tur: "kart", osm: "موسيقى", okunus: "mûsikî", koken: "Yunanca mousikē (“Musaların sanatı”) → Arapça mûsîkî → Türkçe musiki" }],
   anlam: "<b>Musiki</b>: Müzik. Bugün daha çok “Türk musikisi”, “musiki meclisi” gibi geleneksel müziği anlatan söyleyişlerde kullanılır.",
   metin: "Şair aynı dörtlükte iki farklı kelime kullanır: “sen” için <b>orkestra</b>, “biz” için <b>musiki</b>. İlki Batı dillerinden gelen yeni bir kelimedir, ikincisi Türkçede yüzyıllardır kullanılan eski bir kelimedir. Böylece kelime seçimi bile karşıtlığı güçlendirir. “En hazin bir musiki”: Acı çekenlerin iç çekişi, “biz” için <b>en hüzünlü müzik yerine</b> geçer.",
@@ -172,7 +173,7 @@ window.SANAT_KELIMELER = [
   kaynak: "Nişanyan Sözlük, “musiki”; TDV İslâm Ansiklopedisi, “Mûsiki”."
 },
 {
-  id: "heykel", ifade: "kadın heykelini", baslik: "Kadın heykeli", tur: "Heykel sanatı · Batı imgesi", renk: "bati",
+  id: "heykel", ifade: "kadın heykelini", baslik: "Kadın heykeli", tur: "Heykel sanatı · Batı imgesi", renk: "kultur",
   medya: [{ tur: "foto", src: "img/sanat/kadin-heykeli-yeni.jpg", alt: "Elinde çiçekler tutan, mermerden bir kadın heykeli" }],
   anlam: "<b>Heykel</b>: Taş, mermer, bronz veya ahşap gibi malzemeden biçimlendirilmiş üç boyutlu sanat eseri.",
   metin: "“Sen anlayan bir gözle süzersin uzun uzun / Yabancı bir şehirde bir kadın heykelini” Muhatap, Avrupa’nın bir şehrinde, belki bir müzede, bir kadın heykelini <b>uzman bir gözle</b> uzun uzun inceler. Şair onun sanattan anladığını kabul eder (“anlayan bir gözle”). Ama bu güzellik <b>“yabancı” bir şehirdedir</b>; muhatabın kendi hayatının ve toprağının dışındadır.",
@@ -181,7 +182,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “heykel”; Musée du Louvre, “Aphrodite, dite Vénus de Milo”."
 },
 {
-  id: "koylu", ifade: "köylünün kıvrılmayan belini", baslik: "Köylünün kıvrılmayan beli", tur: "İmge · Anadolu insanı", renk: "anadolu",
+  id: "koylu", ifade: "köylünün kıvrılmayan belini", baslik: "Köylünün kıvrılmayan beli", tur: "İmge · Anadolu insanı", renk: "mecaz",
   medya: [{ tur: "foto", src: "img/sanat/koylu-yeni.jpg", alt: "Gün batımında buğday tarlasında dimdik duran yaşlı bir köylü çift" }],
   anlam: "Türkçede <b>“beli bükülmek / kıvrılmak”</b> yaşlılık, yorgunluk, ağır yük altında ezilme ya da boyun eğme anlamına gelir. <b>“Kıvrılmayan bel”</b> ise dimdik duran, yıkılmayan, onurunu koruyan insanı anlatır.",
   metin: "“Biz duyarız en büyük zevkini ruhumuzun / Görünce bir köylünün kıvrılmayan belini...” Muhatap güzelliği taştan bir heykelde bulur; “biz” ise <b>en büyük estetik zevki</b> ağır şartlara rağmen dimdik duran Anadolu köylüsünde duyarız. Şaire göre yaşayan insanın direnci, en güzel heykelden daha güzeldir. Burada “sen süzersin” (göz) ile “biz duyarız” (ruh) karşıtlığı en açık hâlini alır.",
@@ -190,7 +191,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Türkçe Sözlük, “beli bükülmek”; TÜİK, 1927 Genel Nüfus Sayımı."
 },
 {
-  id: "anadolumuz", ifade: "Anadolu'muz", baslik: "Anadolu’muz", tur: "İmge · Anadolu", renk: "anadolu", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
+  id: "anadolumuz", ifade: "Anadolu'muz", baslik: "Anadolu’muz", tur: "İmge · Anadolu", renk: "mekan", basliklar: ["Anlamı", "Şiirdeki kullanım amacı ve bağlamı", "İmge ve çağrışımlar"],
   medya: [{ tur: "foto", src: "img/sanat/anadolumuz.jpg", alt: "Anadolu’nun farklı bölgelerindeki tarihî yapıların ve kültürel değerlerin çizildiği resimli Türkiye haritası" }],
   anlam: "<b>Anadolu</b>: Türkiye topraklarının Asya’da kalan büyük bölümü. Sondaki <b>-muz</b> eki (bizim Anadolu’muz) bu toprağın “biz”e ait olduğunu, sahiplenildiğini gösterir.",
   metin: "“Başka san’at bilmeyiz, karşımızda dururken / Yazılmamış bir destan gibi Anadolu’muz.” Şiirin son dörtlüğünde şair, bütün karşılaştırmalardan sonra vardığı sonucu söyler: Önümüzde Anadolu gibi bir kaynak dururken başka bir sanat aramaya gerek yoktur. Anadolu burada yalnızca bir coğrafya değil; insanıyla, türküsüyle, oyunuyla, mimarisiyle <b>sanatın asıl kaynağıdır</b>. Şiir boyunca “biz”e ait bütün imgeler (binbir bahar, sülüs yazı, yeşil çini, zeybek, türkü, köylü) bu tek kelimede birleşir.",
@@ -199,7 +200,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “Anadolu”, “benzetme”; Faruk Nafiz Çamlıbel, “Sanat”."
 },
 {
-  id: "turku", ifade: "türküler tuttururken", baslik: "Türkü tutturmak", tur: "Halk müziği · Anadolu imgesi", renk: "anadolu",
+  id: "turku", ifade: "türküler tuttururken", baslik: "Türkü tutturmak", tur: "Halk müziği · Anadolu imgesi", renk: "muzik",
   medya: [
     { tur: "video", yt: "CtNROARrRCM", baslik: "Dinleyin: Neşet Ertaş – “Yolcu”",
       aciklama: "Türküler çoğunlukla bağlama eşliğinde söylenir. “Bozkırın Tezenesi” Neşet Ertaş’ın (1938–2012) sesinden ve bağlamasından “Yolcu”. Kaydı proje ekibi seçti." },
@@ -211,7 +212,7 @@ window.SANAT_KELIMELER = [
   kaynak: "TDK Güncel Türkçe Sözlük, “türkü”, “tutturmak”; TDV İslâm Ansiklopedisi, “Türkü”."
 },
 {
-  id: "yol", ifade: "Ayrılıyor yolumuz", baslik: "Ayrılıyor yolumuz", tur: "Sonuç · Şiirin son sözü", renk: "sonuc",
+  id: "yol", ifade: "Ayrılıyor yolumuz", baslik: "Ayrılıyor yolumuz", tur: "Sonuç · Şiirin son sözü", renk: "mecaz",
   medya: [{ tur: "foto", src: "img/sanat/yol-yeni.jpg", alt: "Bir yol ayrımında “Batı” ve “Doğu” yönlerini gösteren tabela; iki yolcu farklı yönlere yürüyor" }],
   anlam: "<b>“Yolları ayrılmak”</b>: Farklı yönlere gitmek; düşünce, amaç ya da tercih bakımından birbirinden ayrılmak.",
   metin: "“Sana uğurlar olsun... Ayrılıyor yolumuz!” Şiir bir <b>vedayla</b> biter. Şair muhatabına kızmaz, ona “uğurlar olsun” (yolun açık olsun) der. Ama kararı kesindir: Kendi sanat yolunu Anadolu’da seçmiştir. <b>Üç nokta</b> vedadaki hüznü, <b>ünlem</b> ise kararlılığı gösterir.",

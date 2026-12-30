@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=15">
+<link rel="stylesheet" href="css/style.css?v=16">
 </head>
 <body data-gorunum="giris" data-eser="ana">
 
@@ -51,6 +51,7 @@
     <a href="#sanat-sair"><svg><use href="#i-kisi"/></svg>Şair Hakkında</a>
     <a href="#sanat-hececiler"><svg><use href="#i-ozet"/></svg>Beş Hececiler</a>
     <a href="#sanat-donem"><svg><use href="#i-donem"/></svg>Dönem ve Şiir</a>
+    <a href="#sanat-nasil"><svg><use href="#i-dokun"/></svg>Nasıl Kullanılır?</a>
     <a href="#sanat-okuma"><svg><use href="#i-oku"/></svg>Etkileşimli Okuma</a>
     <a class="diger" href="#okuma"><svg><use href="#i-oku"/></svg>Diğer eser: Huzur</a>
   </nav>
@@ -501,6 +502,26 @@
 </section>
 
 <!-- ============ SANAT: BEŞ HECECİLER ============ -->
+<section class="sayfa" id="s-sanat-nasil" aria-label="Nasıl kullanılır">
+ <div class="zemin">
+  <article class="parsomen">
+    <div class="sayfa-bas">
+      <h2>Nasıl Kullanılır?</h2>
+      <p>“Sanat” şiirini etkileşimli okumak için dört adım</p>
+      <svg class="ss"><use href="#susleme"/></svg>
+    </div>
+    <div class="nk-adimlar">
+      <div class="nk-adim"><div class="nk-bas"><span class="nk-ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5c3-1 6-1 10 1.5C16 4 19 4 22 5v14c-3-1-6-1-10 1.5C8 18 5 18 2 19z"/><path d="M12 6.5v14"/></svg></span><span class="nk-no">1</span></div><h3>Oku</h3><p>Şiirin dörtlüklerini sırayla oku.</p></div>
+      <div class="nk-adim"><div class="nk-bas"><span class="nk-ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 7-6 2-2 6z"/><path d="M13 12l6 6"/></svg></span><span class="nk-no">2</span></div><h3>Dokun</h3><p>Renkli kelimelere dokun. Temel anlam, bir görsel ya da ses ve şiirdeki olası anlam karşına çıkar.</p></div>
+      <div class="nk-adim"><div class="nk-bas"><span class="nk-ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg></span><span class="nk-no">3</span></div><h3>Karşılaştır</h3><p>Renkler farklı anlam gruplarını gösterir. Aşağıdaki renk rehberine göz at.</p></div>
+      <div class="nk-adim"><div class="nk-bas"><span class="nk-ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span class="nk-no">4</span></div><h3>Düşün</h3><p>Açıklamalar olası bir yoruma işaret eder. Sen farklı bir yorum da bulabilirsin.</p></div>
+    </div>
+    <div class="nk-rehber"><h3>RENK REHBERİ</h3><div class="nk-renkler"><span style="color:var(--mekan)"><i style="background:var(--mekan)"></i>Mekân ve yer</span><span style="color:var(--mecaz)"><i style="background:var(--mecaz)"></i>Mecaz ve imgesel ifadeler</span><span style="color:var(--kultur)"><i style="background:var(--kultur)"></i>Kültür ve sanat</span><span style="color:var(--dilb)"><i style="background:var(--dilb)"></i>Dil bilgisel unsurlar</span><span style="color:var(--muzik)"><i style="background:var(--muzik)"></i>Müzik ve ses</span><span style="color:var(--hareket)"><i style="background:var(--hareket)"></i>Hareket ve eylem</span></div></div>
+    <div class="nk-gec"><a class="dugme" href="#sanat-okuma">Şiire Geç »</a></div>
+  </article>
+ </div>
+</section>
+
 <section class="sayfa" id="s-sanat-hececiler" aria-label="Beş Hececiler">
  <div class="zemin">
   <article class="parsomen">
@@ -575,11 +596,14 @@
       <button class="arac" data-arac="tamekran" aria-label="Tam ekran">⛶</button>
     </div>
   </div>
-  <div class="anahtar" aria-label="Renk anahtarı">
-    <span><i style="background:var(--mor)"></i>Sen ve biz</span>
-    <span><i style="background:var(--mavi)"></i>“Sen”in dünyası: Batı ve antik çağ</span>
-    <span><i style="background:var(--kirmizi)"></i>“Biz”im dünyamız: Anadolu</span>
-    <span><i style="background:var(--yesilkoyu)"></i>Sonuç</span>
+  <div class="anahtar" aria-label="Renk rehberi">
+    <span><i style="background:var(--mekan)"></i>Mekân ve yer</span>
+    <span><i style="background:var(--mecaz)"></i>Mecaz ve imgesel ifadeler</span>
+    <span><i style="background:var(--kultur)"></i>Kültür ve sanat</span>
+    <span><i style="background:var(--dilb)"></i>Dil bilgisel unsurlar</span>
+    <span><i style="background:var(--muzik)"></i>Müzik ve ses</span>
+    <span><i style="background:var(--hareket)"></i>Hareket ve eylem</span>
+    <span><a href="#sanat-nasil" style="color:inherit">Nasıl kullanılır?</a></span>
   </div>
   <p class="tebrik">Tebrikler! 23 ifadenin tamamını keşfettiniz. Şimdi aşağıdaki “Bütüncül anlama” sorularıyla şiiri bir bütün olarak düşünün.</p>
 
@@ -670,9 +694,9 @@
 
 <script src="js/data.js?v=6"></script>
 <script src="js/gorseller.js?v=5"></script>
-<script src="js/sanat-data.js?v=13"></script>
+<script src="js/sanat-data.js?v=14"></script>
 <button type="button" class="odak-kapat" data-odak-kapat aria-label="Odak modundan çık" title="Odak modundan çık (Esc)">×</button>
-<script src="js/app.js?v=13"></script>
+<script src="js/app.js?v=14"></script>
 <script src="js/odak.js?v=2"></script>
 <script src="js/pwa.js?v=1"></script>
 </body>
