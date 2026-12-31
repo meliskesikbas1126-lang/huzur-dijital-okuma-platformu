@@ -227,7 +227,7 @@ window.SANAT_GORSEL = {
   "img/sanat/mozaik-yeni.jpg": { dik: true, alt_yazi: "Küçük renkli parçalarla süslenmiş kubbe ve duvarlar.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/kadin-heykeli-yeni.jpg": { dik: true, alt_yazi: "Mermerden bir kadın heykeli.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/kolumuzdan-tutarak.jpg": { dik: true, alt_yazi: "“Kolumuzdan tutarak sen istersen bizi çek”", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
-  "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Enuygun (enuygun.com), Şanzelize Caddesi sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.enuygun.com/bilgi/sanzelize-caddesi/" },
   "img/sanat/dagda-gezen-ayaklar.jpg": { dik: true, alt_yazi: "Taşlı bir dağ patikasında yürüyen ayaklar.", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
   "img/sanat/anadolumuz.jpg": { dik: true, alt_yazi: "Anadolu’nun kültürel zenginliklerini gösteren resimli harita.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Paris Tickets (paristickets.com), Versay bahçeleri sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.paristickets.com/tr/versailles-palace/gardens/" },
