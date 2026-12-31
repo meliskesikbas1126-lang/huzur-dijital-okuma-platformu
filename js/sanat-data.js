@@ -230,7 +230,7 @@ window.SANAT_GORSEL = {
   "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/dagda-gezen-ayaklar.jpg": { dik: true, alt_yazi: "Taşlı bir dağ patikasında yürüyen ayaklar.", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
   "img/sanat/anadolumuz.jpg": { dik: true, alt_yazi: "Anadolu’nun kültürel zenginliklerini gösteren resimli harita.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
-  "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Paris Tickets (paristickets.com), Versay bahçeleri sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.paristickets.com/tr/versailles-palace/gardens/" },
   "img/sanat/binbir-bahar-yeni.jpg": { dik: true, alt_yazi: "Çiçeklerle kaplı bir yayla yamacı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/mabed-yeni.jpg": { dik: true, alt_yazi: "Altın süslemeli eski bir mabedin iç mekânı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/sulus-yeni.jpg": { dik: true, alt_yazi: "Bir caminin duvarındaki büyük boyutlu hat levhası.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
