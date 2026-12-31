@@ -224,7 +224,7 @@ window.SANAT_KELIMELER = [
 
 /* Sanat görselleri: alt yazı ve lisans (Wikimedia Commons) */
 window.SANAT_GORSEL = {
-  "img/sanat/mozaik-yeni.jpg": { dik: true, alt_yazi: "Küçük renkli parçalarla süslenmiş kubbe ve duvarlar.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/mozaik-yeni.jpg": { dik: true, alt_yazi: "Küçük renkli parçalarla süslenmiş kubbe ve duvarlar.", lisans: "Görsel: Fikriyat (fikriyat.com), “Osmanlı ve Selçuklu camileri arasındaki farklar nelerdir?” galerisi. Telif hakkı sahibine aittir.", kaynak_url: "https://www.fikriyat.com/galeri/kultur-sanat/osmanli-ve-selcuklu-camileri-arasindaki-farklar-nelerdir" },
   "img/sanat/kadin-heykeli-yeni.jpg": { dik: true, alt_yazi: "Mermerden bir kadın heykeli.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/kolumuzdan-tutarak.jpg": { dik: true, alt_yazi: "“Kolumuzdan tutarak sen istersen bizi çek”", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
   "img/sanat/duz-cadde.jpg": { dik: true, alt_yazi: "Ağaçlarla çevrili düz bir cadde ve ucunda zafer takı.", lisans: "Görsel: Enuygun (enuygun.com), Şanzelize Caddesi sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.enuygun.com/bilgi/sanzelize-caddesi/" },
@@ -232,9 +232,9 @@ window.SANAT_GORSEL = {
   "img/sanat/anadolumuz.jpg": { dik: true, alt_yazi: "Anadolu’nun kültürel zenginliklerini gösteren resimli harita.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
   "img/sanat/bahce-yeni.jpg": { dik: true, alt_yazi: "Versay (Versailles) Sarayı ve bahçeleri, Fransa.", lisans: "Görsel: Paris Tickets (paristickets.com), Versay bahçeleri sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.paristickets.com/tr/versailles-palace/gardens/" },
   "img/sanat/binbir-bahar-yeni.jpg": { dik: true, alt_yazi: "Çiçeklerle kaplı bir yayla yamacı.", lisans: "Görsel: Horon Tur (horontur.com.tr), Artvin sayfası. Telif hakkı sahibine aittir.", kaynak_url: "https://www.horontur.com.tr/location/artvin" },
-  "img/sanat/mabed-yeni.jpg": { dik: true, alt_yazi: "Altın süslemeli eski bir mabedin iç mekânı.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/mabed-yeni.jpg": { dik: true, alt_yazi: "Altın süslemeli eski bir mabedin iç mekânı: Smolensk’teki Meryem’in Göğe Yükselişi Katedrali (1912).", lisans: "Fotoğraf: Sergey Prokudin-Gorski, 1912 (Library of Congress koleksiyonu) · Kamuya açık (public domain) · Wikimedia Commons: Gorskii 03982u.jpg", kaynak_url: "https://commons.wikimedia.org/wiki/File:Gorskii_03982u.jpg" },
   "img/sanat/sulus-yeni.jpg": { dik: true, alt_yazi: "Bir caminin duvarındaki büyük boyutlu hat levhası.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
-  "img/sanat/cini-yeni.jpg": { dik: true, alt_yazi: "Turkuaz çiniler ve desenli bir çini madalyon.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
+  "img/sanat/cini-yeni.jpg": { dik: true, alt_yazi: "Turkuaz çiniler ve desenli bir çini madalyon.", lisans: "Görsel: Instagram gönderisi. Telif hakkı sahibine aittir.", kaynak_url: "https://www.instagram.com/p/DJrLyLkicW1/" },
   "img/sanat/raks-yeni.jpg": { dik: true, alt_yazi: "Sahnede dans eden bir dansçı.", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
   "img/sanat/beyaz-kelebek-yeni.jpg": { dik: true, alt_yazi: "Beyaz tütüsüyle sahnede süzülen bir balerin: şiirdeki “beyaz kelebek”.", lisans: "Görsel: Proje ekibi tarafından yapay zekâ ile üretilmiştir." },
   "img/sanat/zeybek-yeni.jpg": { dik: true, alt_yazi: "Toprağa diz vuran bir zeybek figürü.", lisans: "Görsel: Proje ekibi tarafından sağlanmıştır." },
